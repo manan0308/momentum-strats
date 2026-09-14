@@ -1,0 +1,137 @@
+{
+  "strategy": "cpd_lite_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2018-01-01",
+  "end": "2026-07-24",
+  "universe": "all_market_top1000(top500+501_750+751_1000);turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/db/all_market_adjusted.parquet",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "monthly",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 9,
+  "grid": "cpd_quantile=0.7,0.85;top_n=15,25",
+  "select_by": "sharpe",
+  "train_start": "2016-01-01",
+  "first_test_start": "2018-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2018-01-01",
+      "cpd_quantile": 0.85,
+      "top_n": 25
+    },
+    {
+      "fold": 2,
+      "test_start": "2019-01-01",
+      "cpd_quantile": 0.85,
+      "top_n": 15
+    },
+    {
+      "fold": 3,
+      "test_start": "2020-01-01",
+      "cpd_quantile": 0.85,
+      "top_n": 15
+    },
+    {
+      "fold": 4,
+      "test_start": "2021-01-01",
+      "cpd_quantile": 0.85,
+      "top_n": 15
+    },
+    {
+      "fold": 5,
+      "test_start": "2022-01-01",
+      "cpd_quantile": 0.85,
+      "top_n": 25
+    },
+    {
+      "fold": 6,
+      "test_start": "2023-01-01",
+      "cpd_quantile": 0.85,
+      "top_n": 25
+    },
+    {
+      "fold": 7,
+      "test_start": "2024-01-01",
+      "cpd_quantile": 0.85,
+      "top_n": 25
+    },
+    {
+      "fold": 8,
+      "test_start": "2025-01-01",
+      "cpd_quantile": 0.85,
+      "top_n": 25
+    },
+    {
+      "fold": 9,
+      "test_start": "2026-01-01",
+      "cpd_quantile": 0.85,
+      "top_n": 25
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 2,
+    "cpd_quantile_values": [
+      0.85
+    ],
+    "top_n_values": [
+      15,
+      25
+    ]
+  },
+  "oos_fold_returns_pct": [
+    -32.08,
+    -7.14,
+    33.6,
+    87.22,
+    -6.76,
+    77.47,
+    16.42,
+    1.97,
+    15.91
+  ],
+  "oos_fold_hit_rate_pct": 66.7,
+  "cagr_pct": 16.1149,
+  "sharpe": 0.7429,
+  "sortino": 1.0022,
+  "max_drawdown_pct": -62.8678,
+  "calmar": 0.2563,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 36.4703,
+    "sharpe": 1.4512,
+    "sortino": 2.0062,
+    "max_drawdown_pct": -28.9005,
+    "calmar": 1.2619
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "cpd_quantile": 0.85,
+      "top_n": 25
+    },
+    "start": "2016-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": 17.844,
+    "sharpe": 0.8307,
+    "sortino": 1.1195,
+    "max_drawdown_pct": -65.283,
+    "calmar": 0.2733
+  },
+  "universe_name": "top1000",
+  "strategy_file": "/Users/mananagarwal/Desktop/consolidated momentum/strategies/changepoint_momentum/strategy.py",
+  "strategy_mode": "portfolio",
+  "strategy_kind": "weight",
+  "pipeline": "backtest/pipeline/run.py",
+  "description": "12-1 momentum with the names in a 63-day regime break stood aside from."
+}

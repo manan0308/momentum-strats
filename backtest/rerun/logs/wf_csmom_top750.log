@@ -1,0 +1,26 @@
+# wf_csmom_top750
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest
+# argv: python3 wf_all_market.py --family csmom --universe top750 --out outputs/wf_csmom_top750_rerun3
+# started: 2026-08-01T20:51:52+00:00
+
+loading 3760 ever-members of top750 (top500+501_750) from all_market_adjusted.parquet
+  store: 2344 symbols with bars in window
+  eligible names/day: min 575 median 745 max 750
+  sessions 2016-01-01 -> 2026-07-24 (2612)
+8 parameter combos x 9 folds (expanding train from 2016-01-01, 12m tests, objective sharpe)
+  fold 1/9 [2018-01-01..2018-12-31]: chose lb252_skip0_n25 (train sharpe 2.34) -> OOS -26.8%
+  fold 2/9 [2019-01-01..2019-12-31]: chose lb252_skip0_n25 (train sharpe 0.74) -> OOS -1.9%
+  fold 3/9 [2020-01-01..2020-12-31]: chose lb252_skip0_n25 (train sharpe 0.53) -> OOS +37.9%
+  fold 4/9 [2021-01-01..2021-12-31]: chose lb126_skip0_n25 (train sharpe 0.75) -> OOS +36.9%
+  fold 5/9 [2022-01-01..2022-12-31]: chose lb252_skip0_n25 (train sharpe 1.17) -> OOS -15.4%
+  fold 6/9 [2023-01-01..2023-12-31]: chose lb252_skip0_n25 (train sharpe 0.92) -> OOS +63.6%
+  fold 7/9 [2024-01-01..2024-12-31]: chose lb252_skip0_n25 (train sharpe 1.07) -> OOS +15.2%
+  fold 8/9 [2025-01-01..2025-12-31]: chose lb252_skip0_n25 (train sharpe 1.10) -> OOS -9.0%
+  fold 9/9 [2026-01-01..2026-07-24]: chose lb252_skip0_n50 (train sharpe 0.90) -> OOS +23.4%
+hindsight reference: best single parameter set over the whole span
+  lb252_skip0_n50: CAGR 19.5679%  Sharpe 0.9107  MaxDD -57.9424%
+
+Stitched OOS 2018-01-01 -> 2026-07-24: CAGR 10.91%  Sharpe 0.55  MaxDD -57.7%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 25.45%  Sharpe 1.07  MaxDD -30.7%
+wrote outputs/wf_csmom_top750_rerun3  (24854s)
+total 24876s

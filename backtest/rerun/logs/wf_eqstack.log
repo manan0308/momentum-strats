@@ -1,0 +1,32 @@
+# wf_eqstack
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest
+# argv: python3 wf_classical_overlays.py --study eqstack --out outputs/wf_eqstack_rerun3
+# started: 2026-08-02T05:02:54+00:00
+
+  MOM sleeve : backtest/outputs/wf_ram15/equity_curve.csv (blind walk-forward)
+  VCP [blind] : backtest/outputs/wf_swing_vcp/equity_curve.csv
+               posture: BLIND - ten 12-month walk-forward folds on our engine. CAVEAT: sig_vcp is transcribed exactly, but sw.py's chandelier 3.0xATR trail and EMA50-break exit have no event-mode equivalent and are replaced by a searched profit target plus a 60-session hold cap (see that run's summary.json, exit_policy.not_represented_by_engine). The 2.0xATR initial stop is faithful. Exits are what let a VCP winner run, so this sleeve's return is understated by an unknown amount relative to the sleeve fable actually specified.
+  VCP [fable] : strategies/fable15/results/nav_stack_vcp_full.csv
+               posture: NOT BLIND - fable15 in-sample export; exits and slot count were tuned on the window it covers
+
+eqstack_70_30_blind  [2017-01-02 -> 2026-07-24]  (MOM sleeve blind; VCP sleeve: BLIND - ten 12-month walk-forward folds on our engine. CAVEAT: sig_vcp is transcribed exactly, but sw.py's chandelier 3.0xATR trail and EMA50-break exit have no event-mode equivalent and are replaced by a searched profit target plus a 60-session hold cap (see that run's summary.json, exit_policy.not_represented_by_engine). The 2.0xATR initial stop is faithful. Exits are what let a VCP winner run, so this sleeve's return is understated by an unknown amount relative to the sleeve fable actually specified.)
+  book   CAGR  13.65%  Sharpe  0.90  MaxDD  -32.1%  Calmar 0.42
+  stack  CAGR  16.66%  Sharpe  1.02  MaxDD  -29.9%  Calmar 0.56
+
+momonly_window_blind  [2017-01-02 -> 2026-07-24]  (BLIND)
+  book   CAGR  19.05%  Sharpe  0.93  MaxDD  -38.4%  Calmar 0.50
+  stack  CAGR  22.19%  Sharpe  1.02  MaxDD  -36.4%  Calmar 0.61
+
+eqstack_70_30_fable  [2020-07-01 -> 2026-07-10]  (MOM sleeve blind; VCP sleeve: NOT BLIND - fable15 in-sample export; exits and slot count were tuned on the window it covers)
+  book   CAGR  24.93%  Sharpe  1.32  MaxDD  -25.0%  Calmar 1.00
+  stack  CAGR  28.13%  Sharpe  1.39  MaxDD  -26.2%  Calmar 1.07
+
+momonly_window_fable  [2020-07-01 -> 2026-07-10]  (BLIND)
+  book   CAGR  30.17%  Sharpe  1.28  MaxDD  -32.4%  Calmar 0.93
+  stack  CAGR  33.46%  Sharpe  1.34  MaxDD  -33.5%  Calmar 1.00
+
+momonly_100_0  [2017-01-02 -> 2026-07-24]  (BLIND - every component walk-forwarded on this engine)
+  book   CAGR  19.05%  Sharpe  0.93  MaxDD  -38.4%  Calmar 0.50
+  stack  CAGR  22.19%  Sharpe  1.02  MaxDD  -36.4%  Calmar 0.61
+
+wrote outputs/wf_eqstack_rerun3

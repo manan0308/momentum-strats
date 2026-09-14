@@ -1,0 +1,501 @@
+{
+  "argv": [
+    "--sleeve",
+    "stage2",
+    "--out",
+    "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/.canonical_g15_weinstein_literal_sma_top500_wf_2012_2026.staging-mqsitvdg",
+    "--universe",
+    "top500",
+    "--train-start",
+    "2007-01-31",
+    "--first-test-start",
+    "2012-01-02",
+    "--end",
+    "2026-07-24",
+    "--warmup-start",
+    "2004-01-01"
+  ],
+  "artifact_contract_version": 2,
+  "coverage": {
+    "bands": [
+      "top500"
+    ],
+    "ca_risk_entities_quarantined": [
+      "INE268L01020",
+      "INE676A01019",
+      "INE694C01018",
+      "INE749A01030",
+      "INE926K01017",
+      "INE999A01015"
+    ],
+    "ca_risk_events_in_window": 6,
+    "ca_risk_policy": "known_only",
+    "data_generation_id": "20260810T062449.687895Z-c32ea3375bf1",
+    "data_generation_legacy": false,
+    "data_manifest_sha256": "6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70",
+    "glitch_filter_mode": "off",
+    "loaded_from": "1994-11-03",
+    "min_history_days": 200,
+    "price_path": "/Users/mananagarwal/Desktop/consolidated momentum/data/db/generations/20260810T062449.687895Z-c32ea3375bf1/all_market_adjusted.parquet",
+    "run_start": "2007-01-31",
+    "symbols": 3051,
+    "universe_name": "top500"
+  },
+  "data_generation_id": "20260810T062449.687895Z-c32ea3375bf1",
+  "data_generation_legacy": false,
+  "data_manifest_sha256": "6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70",
+  "folds": [
+    {
+      "chosen_rs_lookback": 126.0,
+      "chosen_target_r": 1.0,
+      "chosen_vol_x": 1.3,
+      "fold": 1,
+      "is_complete": true,
+      "oos_max_drawdown_pct": -5.2,
+      "oos_return_pct": 23.92,
+      "scheduled_test_end": "2013-01-01",
+      "test_end": "2013-01-01",
+      "test_sessions": 248,
+      "test_start": "2012-01-02",
+      "train_end": "2012-01-01",
+      "train_sharpe": -0.168,
+      "train_sharpe_worst": -0.599,
+      "train_start": "2007-01-31"
+    },
+    {
+      "chosen_rs_lookback": 126.0,
+      "chosen_target_r": 1.0,
+      "chosen_vol_x": 1.3,
+      "fold": 2,
+      "is_complete": true,
+      "oos_max_drawdown_pct": -20.17,
+      "oos_return_pct": -8.75,
+      "scheduled_test_end": "2014-01-01",
+      "test_end": "2014-01-01",
+      "test_sessions": 249,
+      "test_start": "2013-01-02",
+      "train_end": "2013-01-01",
+      "train_sharpe": 0.037,
+      "train_sharpe_worst": -0.281,
+      "train_start": "2007-01-31"
+    },
+    {
+      "chosen_rs_lookback": 126.0,
+      "chosen_target_r": 1.0,
+      "chosen_vol_x": 1.3,
+      "fold": 3,
+      "is_complete": true,
+      "oos_max_drawdown_pct": -7.92,
+      "oos_return_pct": 4.64,
+      "scheduled_test_end": "2015-01-01",
+      "test_end": "2015-01-01",
+      "test_sessions": 243,
+      "test_start": "2014-01-02",
+      "train_end": "2014-01-01",
+      "train_sharpe": -0.067,
+      "train_sharpe_worst": -0.34,
+      "train_start": "2007-01-31"
+    },
+    {
+      "chosen_rs_lookback": 126.0,
+      "chosen_target_r": 1.0,
+      "chosen_vol_x": 1.3,
+      "fold": 4,
+      "is_complete": true,
+      "oos_max_drawdown_pct": -19.69,
+      "oos_return_pct": -11.61,
+      "scheduled_test_end": "2016-01-01",
+      "test_end": "2016-01-01",
+      "test_sessions": 247,
+      "test_start": "2015-01-02",
+      "train_end": "2015-01-01",
+      "train_sharpe": -0.004,
+      "train_sharpe_worst": -0.34,
+      "train_start": "2007-01-31"
+    },
+    {
+      "chosen_rs_lookback": 63.0,
+      "chosen_target_r": 1.0,
+      "chosen_vol_x": 1.3,
+      "fold": 5,
+      "is_complete": true,
+      "oos_max_drawdown_pct": -13.2,
+      "oos_return_pct": -3.24,
+      "scheduled_test_end": "2017-01-01",
+      "test_end": "2017-01-01",
+      "test_sessions": 246,
+      "test_start": "2016-01-02",
+      "train_end": "2016-01-01",
+      "train_sharpe": -0.006,
+      "train_sharpe_worst": -0.233,
+      "train_start": "2007-01-31"
+    },
+    {
+      "chosen_rs_lookback": 63.0,
+      "chosen_target_r": 1.0,
+      "chosen_vol_x": 1.3,
+      "fold": 6,
+      "is_complete": true,
+      "oos_max_drawdown_pct": -8.76,
+      "oos_return_pct": 9.38,
+      "scheduled_test_end": "2018-01-01",
+      "test_end": "2018-01-01",
+      "test_sessions": 249,
+      "test_start": "2017-01-02",
+      "train_end": "2017-01-01",
+      "train_sharpe": -0.066,
+      "train_sharpe_worst": -0.235,
+      "train_start": "2007-01-31"
+    },
+    {
+      "chosen_rs_lookback": 63.0,
+      "chosen_target_r": 1.0,
+      "chosen_vol_x": 1.2,
+      "fold": 7,
+      "is_complete": true,
+      "oos_max_drawdown_pct": -22.48,
+      "oos_return_pct": -19.64,
+      "scheduled_test_end": "2019-01-01",
+      "test_end": "2019-01-01",
+      "test_sessions": 246,
+      "test_start": "2018-01-02",
+      "train_end": "2018-01-01",
+      "train_sharpe": 0.027,
+      "train_sharpe_worst": -0.089,
+      "train_start": "2007-01-31"
+    },
+    {
+      "chosen_rs_lookback": 63.0,
+      "chosen_target_r": 1.0,
+      "chosen_vol_x": 1.3,
+      "fold": 8,
+      "is_complete": true,
+      "oos_max_drawdown_pct": -15.91,
+      "oos_return_pct": -0.01,
+      "scheduled_test_end": "2020-01-01",
+      "test_end": "2020-01-01",
+      "test_sessions": 245,
+      "test_start": "2019-01-02",
+      "train_end": "2019-01-01",
+      "train_sharpe": -0.115,
+      "train_sharpe_worst": -0.243,
+      "train_start": "2007-01-31"
+    },
+    {
+      "chosen_rs_lookback": 63.0,
+      "chosen_target_r": 1.0,
+      "chosen_vol_x": 1.3,
+      "fold": 9,
+      "is_complete": true,
+      "oos_max_drawdown_pct": -19.3,
+      "oos_return_pct": 22.82,
+      "scheduled_test_end": "2021-01-01",
+      "test_end": "2021-01-01",
+      "test_sessions": 251,
+      "test_start": "2020-01-02",
+      "train_end": "2020-01-01",
+      "train_sharpe": -0.096,
+      "train_sharpe_worst": -0.201,
+      "train_start": "2007-01-31"
+    },
+    {
+      "chosen_rs_lookback": 63.0,
+      "chosen_target_r": 1.0,
+      "chosen_vol_x": 1.3,
+      "fold": 10,
+      "is_complete": true,
+      "oos_max_drawdown_pct": -15.16,
+      "oos_return_pct": 42.59,
+      "scheduled_test_end": "2022-01-01",
+      "test_end": "2022-01-01",
+      "test_sessions": 247,
+      "test_start": "2021-01-02",
+      "train_end": "2021-01-01",
+      "train_sharpe": 0.051,
+      "train_sharpe_worst": -0.169,
+      "train_start": "2007-01-31"
+    },
+    {
+      "chosen_rs_lookback": 63.0,
+      "chosen_target_r": 1.0,
+      "chosen_vol_x": 1.3,
+      "fold": 11,
+      "is_complete": true,
+      "oos_max_drawdown_pct": -19.39,
+      "oos_return_pct": -13.67,
+      "scheduled_test_end": "2023-01-01",
+      "test_end": "2023-01-01",
+      "test_sessions": 248,
+      "test_start": "2022-01-02",
+      "train_end": "2022-01-01",
+      "train_sharpe": 0.256,
+      "train_sharpe_worst": -0.13,
+      "train_start": "2007-01-31"
+    },
+    {
+      "chosen_rs_lookback": 63.0,
+      "chosen_target_r": 1.0,
+      "chosen_vol_x": 1.3,
+      "fold": 12,
+      "is_complete": true,
+      "oos_max_drawdown_pct": -8.97,
+      "oos_return_pct": 49.7,
+      "scheduled_test_end": "2024-01-01",
+      "test_end": "2024-01-01",
+      "test_sessions": 247,
+      "test_start": "2023-01-02",
+      "train_end": "2023-01-01",
+      "train_sharpe": 0.165,
+      "train_sharpe_worst": -0.131,
+      "train_start": "2007-01-31"
+    },
+    {
+      "chosen_rs_lookback": 63.0,
+      "chosen_target_r": 1.0,
+      "chosen_vol_x": 1.3,
+      "fold": 13,
+      "is_complete": true,
+      "oos_max_drawdown_pct": -19.75,
+      "oos_return_pct": 3.73,
+      "scheduled_test_end": "2025-01-01",
+      "test_end": "2025-01-01",
+      "test_sessions": 248,
+      "test_start": "2024-01-02",
+      "train_end": "2024-01-01",
+      "train_sharpe": 0.355,
+      "train_sharpe_worst": 0.05,
+      "train_start": "2007-01-31"
+    },
+    {
+      "chosen_rs_lookback": 63.0,
+      "chosen_target_r": 1.0,
+      "chosen_vol_x": 1.3,
+      "fold": 14,
+      "is_complete": true,
+      "oos_max_drawdown_pct": -18.55,
+      "oos_return_pct": -18.16,
+      "scheduled_test_end": "2026-01-01",
+      "test_end": "2026-01-01",
+      "test_sessions": 248,
+      "test_start": "2025-01-02",
+      "train_end": "2025-01-01",
+      "train_sharpe": 0.342,
+      "train_sharpe_worst": 0.137,
+      "train_start": "2007-01-31"
+    },
+    {
+      "chosen_rs_lookback": 63.0,
+      "chosen_target_r": 1.0,
+      "chosen_vol_x": 1.3,
+      "fold": 15,
+      "is_complete": false,
+      "oos_max_drawdown_pct": -11.14,
+      "oos_return_pct": -0.13,
+      "scheduled_test_end": "2027-01-01",
+      "test_end": "2026-07-24",
+      "test_sessions": 136,
+      "test_start": "2026-01-02",
+      "train_end": "2026-01-01",
+      "train_sharpe": 0.246,
+      "train_sharpe_worst": 0.068,
+      "train_start": "2007-01-31"
+    }
+  ],
+  "glitch_dropped": [],
+  "oos_execution": "continuous-live",
+  "oos_normalization": {
+    "first_visible_seed_normalized_nav_before_anchor": 1.0,
+    "hidden_seed_date": "2011-12-30",
+    "hidden_seed_nav_raw": 1.0,
+    "initial_purchase_cost_treatment": "first visible row is anchored at 1.0; subsequent seed-normalized levels therefore charge first-fill friction in the first published return and retain it in first-fold and total performance",
+    "method": "divide entire seeded curve by hidden prior-session NAV",
+    "published_first_nav": 1.0,
+    "seed_row_published": false
+  },
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/db/generations/20260810T062449.687895Z-c32ea3375bf1/all_market_adjusted.parquet",
+  "provenance": {
+    "argv": [
+      "--sleeve",
+      "stage2",
+      "--out",
+      "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/.canonical_g15_weinstein_literal_sma_top500_wf_2012_2026.staging-mqsitvdg",
+      "--universe",
+      "top500",
+      "--train-start",
+      "2007-01-31",
+      "--first-test-start",
+      "2012-01-02",
+      "--end",
+      "2026-07-24",
+      "--warmup-start",
+      "2004-01-01"
+    ],
+    "code": {
+      "aggregate_sha256": "dcec32d5060254e96f1483e7130b557fb8062ccae96cc031139e0cd30d83ca57",
+      "inputs": {
+        "code_00": {
+          "bytes": 28314,
+          "files": 1,
+          "kind": "file",
+          "path": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/all_market_data.py",
+          "sha256": "7819a0335ef4acfd6fd568120c407663101fe6815365fc991f9f32f642817798"
+        },
+        "code_01": {
+          "bytes": 2615,
+          "files": 1,
+          "kind": "file",
+          "path": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/canonical_data.py",
+          "sha256": "e746bddc37c5f6fa2c0495cb6caa4c8a14a609c3a24efd8d64525711abb45ba5"
+        },
+        "code_02": {
+          "bytes": 7536,
+          "files": 1,
+          "kind": "file",
+          "path": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/costs.py",
+          "sha256": "ee8c0a92419cc8ef12f1b3a39d25e3cb3713f688ae275aa71ab4ceddac116461"
+        },
+        "code_03": {
+          "bytes": 45953,
+          "files": 1,
+          "kind": "file",
+          "path": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/data_api.py",
+          "sha256": "c2baa04f0b332e5757b604e2a976c0ddfd76cc442d9d14d4cccd4cc94698b8a7"
+        },
+        "code_04": {
+          "bytes": 26259,
+          "files": 1,
+          "kind": "file",
+          "path": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/data_sources.py",
+          "sha256": "fa0abe3b5d6da1ec0d729a4b8a2fe618dd113e30d0094204a32a51b5efa5616d"
+        },
+        "code_05": {
+          "bytes": 98989,
+          "files": 1,
+          "kind": "file",
+          "path": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/engine.py",
+          "sha256": "59f2fafdd251a7d0b6016fc52285a65157fd312ec5ef6a7c181797d9b3971858"
+        },
+        "code_06": {
+          "bytes": 10709,
+          "files": 1,
+          "kind": "file",
+          "path": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/metrics_contract.py",
+          "sha256": "664f627a915e5e33c195f42be1b197e660abceba85dc18beadae99fdc1a5096e"
+        },
+        "code_07": {
+          "bytes": 879,
+          "files": 1,
+          "kind": "file",
+          "path": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/pipeline/__init__.py",
+          "sha256": "7205636db1bd6be5ffcf2205f38f6d450f47ad75ced1aea450383db811c1535a"
+        },
+        "code_08": {
+          "bytes": 17039,
+          "files": 1,
+          "kind": "file",
+          "path": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/pipeline/data.py",
+          "sha256": "bfdf76c3b829adec9cc2e92b9cbed7697a38036e443e509b5a8704011b35d0eb"
+        },
+        "code_09": {
+          "bytes": 7689,
+          "files": 1,
+          "kind": "file",
+          "path": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/pipeline/provenance.py",
+          "sha256": "5c9380cb4ed38fe52d6a9165613f29cf518d74ddcd62e89b8b89905786aa0fb8"
+        },
+        "code_10": {
+          "bytes": 5830,
+          "files": 1,
+          "kind": "file",
+          "path": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/research_protocol.py",
+          "sha256": "407cdaac68467d5cc7a4b17b42e67daef608034a445977b1231db8cc601917be"
+        },
+        "code_11": {
+          "bytes": 45090,
+          "files": 1,
+          "kind": "file",
+          "path": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/wf_family.py",
+          "sha256": "f0b7bfb4997cd8ac86867ac28e4a9d144825644e0398ca9729cbf7221f5fef75"
+        },
+        "code_12": {
+          "bytes": 40540,
+          "files": 1,
+          "kind": "file",
+          "path": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/wf_ram15.py",
+          "sha256": "f31ee478da5ce16a8f9462353a366e7c29c0486cfb8784720700c95882ba450e"
+        },
+        "code_13": {
+          "bytes": 21864,
+          "files": 1,
+          "kind": "file",
+          "path": "/Users/mananagarwal/Desktop/consolidated momentum/data/ops_safety.py",
+          "sha256": "0eaa13c6817543274c9b004863e82a298194f9bf7d98f70b04deed09ff1b1c67"
+        }
+      },
+      "version": "sha256-tree-v1"
+    },
+    "data": {
+      "aggregate_sha256": "fbf513afde33f3c5b9177ace5032ae62b91fd730597182c3b990a30eafdf5eda",
+      "inputs": {
+        "data_00": {
+          "bytes": 331347767,
+          "files": 1,
+          "kind": "file",
+          "path": "/Users/mananagarwal/Desktop/consolidated momentum/data/db/generations/20260810T062449.687895Z-c32ea3375bf1/all_market_adjusted.parquet",
+          "sha256": "6f58f1957278a0172f8cf5cdba624e2d13a058c6f90a117aec69d3e1b23f0ded"
+        },
+        "data_01": {
+          "bytes": 3421414,
+          "files": 1,
+          "kind": "file",
+          "path": "/Users/mananagarwal/Desktop/consolidated momentum/data/db/generations/20260810T062449.687895Z-c32ea3375bf1/all_market_universes.parquet",
+          "sha256": "01b9c3d5688f1450bfc24b305f12a03469d6e83d69c77b75c10b49195514a130"
+        },
+        "data_02": {
+          "bytes": 632035,
+          "files": 1,
+          "kind": "file",
+          "path": "/Users/mananagarwal/Desktop/consolidated momentum/data/db/all_market_ca_risk_events.csv",
+          "sha256": "786af668978a07107f99a8b5141fc46cfc9c8624eff904002b28e8c444ba0642"
+        },
+        "data_03": {
+          "bytes": 3561268,
+          "files": 1,
+          "kind": "file",
+          "path": "/Users/mananagarwal/Desktop/consolidated momentum/data/db/generations/20260810T062449.687895Z-c32ea3375bf1/indices.parquet",
+          "sha256": "3a58022b2dc442a2f07e19dbf0abbad1ca146fd4ed2914ddd3f4dd7871d23aa4"
+        }
+      },
+      "version": "sha256-tree-v1"
+    },
+    "data_generation": {
+      "generation_id": "20260810T062449.687895Z-c32ea3375bf1",
+      "legacy": false,
+      "manifest_sha256": "6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70"
+    },
+    "strategy": {
+      "aggregate_sha256": "b6569f58307c8a87a46e88b1020762e87fd1817f27048e3ca10213573888cc62",
+      "inputs": {
+        "strategy_file": {
+          "bytes": 35176,
+          "files": 1,
+          "kind": "file",
+          "path": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/wf_fable_swings.py",
+          "sha256": "9f19d4ea03424f3011d67dae52007daac36c726422a63580a4c7b62c13bde98a"
+        }
+      },
+      "version": "sha256-tree-v1"
+    }
+  },
+  "research_protocol": {
+    "historical_label": "fold-causal, research-selected walk-forward estimate",
+    "holdout_label": "prospective untouched holdout",
+    "locked_at": "2026-08-09",
+    "minimum_holdout_sessions": 252,
+    "prospective_holdout_start": "2026-07-27",
+    "research_cutoff": "2026-07-24"
+  },
+  "run_type": "walkforward",
+  "universe": "all_market_top500(top500);turnover_median>=1cr/63d;history>=200bars;identity=entity_id;ca_risk=known_only",
+  "universe_name": "top500"
+}

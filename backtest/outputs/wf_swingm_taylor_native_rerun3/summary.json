@@ -1,0 +1,193 @@
+{
+  "strategy": "swing_method_taylor_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2017-01-02",
+  "end": "2026-07-24",
+  "universe": "pit_nifty500;turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "event-swing",
+  "n_trades": 4728,
+  "win_rate_pct": 62.77,
+  "profit_factor": 1.135,
+  "exposure_avg": 0.9163,
+  "n_folds": 10,
+  "grid": "down_days=2,3;max_hold=4,8",
+  "select_by": "sharpe",
+  "train_start": "2014-01-01",
+  "first_test_start": "2017-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2017-01-01",
+      "down_days": 3,
+      "max_hold": 8
+    },
+    {
+      "fold": 2,
+      "test_start": "2018-01-01",
+      "down_days": 3,
+      "max_hold": 8
+    },
+    {
+      "fold": 3,
+      "test_start": "2019-01-01",
+      "down_days": 3,
+      "max_hold": 8
+    },
+    {
+      "fold": 4,
+      "test_start": "2020-01-01",
+      "down_days": 3,
+      "max_hold": 8
+    },
+    {
+      "fold": 5,
+      "test_start": "2021-01-01",
+      "down_days": 3,
+      "max_hold": 8
+    },
+    {
+      "fold": 6,
+      "test_start": "2022-01-01",
+      "down_days": 3,
+      "max_hold": 8
+    },
+    {
+      "fold": 7,
+      "test_start": "2023-01-01",
+      "down_days": 3,
+      "max_hold": 8
+    },
+    {
+      "fold": 8,
+      "test_start": "2024-01-01",
+      "down_days": 3,
+      "max_hold": 8
+    },
+    {
+      "fold": 9,
+      "test_start": "2025-01-01",
+      "down_days": 3,
+      "max_hold": 8
+    },
+    {
+      "fold": 10,
+      "test_start": "2026-01-01",
+      "down_days": 3,
+      "max_hold": 8
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 1,
+    "down_days_values": [
+      3
+    ],
+    "max_hold_values": [
+      8
+    ]
+  },
+  "oos_fold_returns_pct": [
+    29.65,
+    -22.1,
+    -6.37,
+    13.08,
+    61.37,
+    -0.61,
+    60.25,
+    12.08,
+    -19.03,
+    -14.66
+  ],
+  "oos_fold_hit_rate_pct": 50.0,
+  "cagr_pct": 8.2275,
+  "sharpe": 0.5006,
+  "sortino": 0.6779,
+  "max_drawdown_pct": -46.6779,
+  "calmar": 0.1763,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 16.4584,
+    "sharpe": 0.8373,
+    "sortino": 1.1615,
+    "max_drawdown_pct": -35.1946,
+    "calmar": 0.4676
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "down_days": 3,
+      "max_hold": 8
+    },
+    "start": "2014-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": 13.4116,
+    "sharpe": 0.7333,
+    "sortino": 1.0063,
+    "max_drawdown_pct": -44.0362,
+    "calmar": 0.3046
+  },
+  "family": "swing_methods",
+  "method": "taylor",
+  "method_number": 3,
+  "source": "strategies/swing_methods/strat_taylor.py",
+  "signal_source": "imported, not transcribed \u2014 build() is the original function",
+  "mode_note": "event replay on entry/exit signal panels: signal at t close, fill at t+1 open, 10 equal-weight 10% slots, candidates ranked by score, member gates new entries only",
+  "slots": 10,
+  "slot_weight": 0.1,
+  "simulator": "port of strategies/swing_methods/sim.py::portfolio_sim",
+  "simulator_equivalence_check": {
+    "window": "2014-01-01..2026-07-24",
+    "params": {
+      "down_days": 2,
+      "max_hold": 4
+    },
+    "reference_total_return_pct": 3.6606,
+    "port_total_return_pct": 3.6606,
+    "max_abs_nav_gap": 0.0,
+    "reference_trades": 8566,
+    "port_trades": 8566,
+    "passed": true
+  },
+  "costs": {
+    "profile": "native",
+    "cost_model": "flat",
+    "slippage_bps": 0.0,
+    "note": "flat 0.2% per side, no slippage \u2014 strategies/swing_methods/sim.py's own COST literal, so this column is comparable with out/REPORT.md",
+    "round_trip_bps_at_1lakh": 40.0
+  },
+  "sector_map": null,
+  "entry_signals_built": {
+    "down_days2_max_hold4": 255501,
+    "down_days2_max_hold8": 255501,
+    "down_days3_max_hold4": 107408,
+    "down_days3_max_hold8": 107408
+  },
+  "cache": {
+    "signal_panels_built": 4,
+    "reused": 50
+  },
+  "published_full_period_pit_cagr_pct": -0.5,
+  "published_note": "strategies/swing_methods/out/REPORT.md, full-period PIT 2014-2026 at default parameters and 0.2%/side \u2014 in-sample, no selection protocol",
+  "blind_trade_stats": {
+    "n_trades": 4728,
+    "trades_per_year": 494.7,
+    "win_rate_pct": 62.77,
+    "avg_net_return_pct": 0.228,
+    "median_net_return_pct": 1.052,
+    "profit_factor": 1.135,
+    "avg_hold_sessions": 4.6,
+    "exit_reason_pct": {
+      "signal": 100.0,
+      "delist": 0.0
+    },
+    "exposure_avg": 0.9163
+  }
+}

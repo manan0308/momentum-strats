@@ -1,0 +1,26 @@
+# wf_leap_cagrfirst_bull_sharpe_cash
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest
+# argv: python3 leap_cagrfirst/run_leap.py --family bullscore --objective sharpe --cash-yield 0.065 --out outputs/wf_leap_cagrfirst_bull_sharpe_cash_rerun3
+# started: 2026-08-01T20:40:32+00:00
+
+loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+9 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests, objective sharpe)
+  fold 1/10 [2017-01-01..2017-12-31]: chose s8_sec8 (train sharpe 1.29) -> OOS +29.6%
+  fold 2/10 [2018-01-01..2018-12-31]: chose s8_sec8 (train sharpe 1.37) -> OOS -24.1%
+  fold 3/10 [2019-01-01..2019-12-31]: chose s8_sec10 (train sharpe 0.97) -> OOS -2.8%
+  fold 4/10 [2020-01-01..2020-12-31]: chose s8_sec10 (train sharpe 0.84) -> OOS +31.2%
+  fold 5/10 [2021-01-01..2021-12-31]: chose s8_sec10 (train sharpe 0.96) -> OOS +44.6%
+  fold 6/10 [2022-01-01..2022-12-31]: chose s8_sec10 (train sharpe 1.13) -> OOS -5.7%
+  fold 7/10 [2023-01-01..2023-12-31]: chose s8_sec10 (train sharpe 1.00) -> OOS +27.2%
+  fold 8/10 [2024-01-01..2024-12-31]: chose s8_sec10 (train sharpe 1.07) -> OOS +5.1%
+  fold 9/10 [2025-01-01..2025-12-31]: chose s8_sec10 (train sharpe 1.01) -> OOS -12.3%
+  fold 10/10 [2026-01-01..2026-07-24]: chose s8_sec10 (train sharpe 0.89) -> OOS -7.8%
+hindsight reference: best single parameter set over the whole span
+  s8_sec10: CAGR 13.8453%  Sharpe 0.8355  MaxDD -33.6373%
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR 6.66%  Sharpe 0.48  MaxDD -38.3%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 10.96%  Sharpe 0.74  MaxDD -30.3%
+wrote outputs/wf_leap_cagrfirst_bull_sharpe_cash_rerun3  (133s)
+blind books were 69.2% invested on average; idle cash earned 6.5%/yr

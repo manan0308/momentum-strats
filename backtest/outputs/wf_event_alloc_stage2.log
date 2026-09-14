@@ -1,0 +1,72 @@
+loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+building stage2 panels over 1023 symbols
+  frozen signal: rs_lookback=63 vol_x=1.3 target_r=2 (10 of 10 folds in the published run)
+  783 signal rows; ranking columns ['rank_momentum126', 'rank_signal_score', 'rank_fifo', 'rank_random0', 'rank_random1', 'rank_random2']
+  rank correlation between the allocation orderings:
+                   rank_momentum126  rank_signal_score  rank_fifo  rank_random0  rank_random1  rank_random2
+rank_momentum126              1.000             -0.033      0.036         0.003        -0.050         0.088
+rank_signal_score            -0.033              1.000      0.041        -0.018        -0.046         0.060
+rank_fifo                     0.036              0.041      1.000         0.054        -0.032         0.006
+rank_random0                  0.003             -0.018      0.054         1.000        -0.022         0.033
+rank_random1                 -0.050             -0.046     -0.032        -0.022         1.000        -0.023
+rank_random2                  0.088              0.060      0.006         0.033        -0.023         1.000
+  baseline cell agrees with run_event_backtest to 0.0e+00 on fold 1
+
+surface: 36 cells x 10 blind windows (18 grid + 18 no-skill controls)
+  fold 1/10 [2017-01-01..2017-12-31]: 42 plans
+  fold 2/10 [2018-01-01..2018-12-31]: 109 plans
+  fold 3/10 [2019-01-01..2019-12-31]: 84 plans
+  fold 4/10 [2020-01-01..2020-12-31]: 32 plans
+  fold 5/10 [2021-01-01..2021-12-31]: 14 plans
+  fold 6/10 [2022-01-01..2022-12-31]: 73 plans
+  fold 7/10 [2023-01-01..2023-12-31]: 56 plans
+  fold 8/10 [2024-01-01..2024-12-31]: 51 plans
+  fold 9/10 [2025-01-01..2025-12-31]: 127 plans
+  fold 10/10 [2026-01-01..2026-07-24]: 70 plans
+
+allocation surface, blind 10-fold stitch, ranked by Sharpe:
+                 label  cagr_pct  sharpe  max_drawdown_pct  taken_pct  trades_per_year  taken_profit_factor  population_profit_factor
+        s10_fifo_equal     12.95   1.018             -20.7       51.8             36.0                1.708                     1.564
+s10_signal_score_equal     12.18   0.961             -21.3       51.4             35.0                1.681                     1.564
+ s10_momentum126_equal     11.22   0.891             -23.6       52.4             36.0                1.589                     1.564
+         s10_fifo_risk      8.03   0.849             -20.6       51.8             36.0                1.708                     1.564
+         s20_fifo_risk      8.69   0.820             -23.2       60.9             42.0                1.671                     1.564
+         s40_fifo_risk      8.69   0.820             -23.2       60.9             42.0                1.671                     1.564
+ s40_signal_score_risk      8.38   0.795             -23.2       61.9             43.0                1.659                     1.564
+ s20_signal_score_risk      8.38   0.795             -23.2       61.9             43.0                1.659                     1.564
+ s10_signal_score_risk      7.29   0.778             -21.0       51.4             35.0                1.681                     1.564
+        s20_fifo_equal      6.68   0.762             -19.8       74.5             51.0                1.489                     1.564
+  s20_momentum126_risk      7.82   0.744             -23.7       61.7             42.0                1.645                     1.564
+  s40_momentum126_risk      7.82   0.744             -23.7       61.7             42.0                1.645                     1.564
+ s20_momentum126_equal      6.36   0.723             -19.3       74.8             51.0                1.474                     1.564
+s20_signal_score_equal      6.36   0.722             -19.9       74.8             51.0                1.484                     1.564
+  s10_momentum126_risk      6.47   0.698             -22.7       52.4             36.0                1.589                     1.564
+ s40_momentum126_equal      3.27   0.689             -12.1       79.9             55.0                1.452                     1.564
+s40_signal_score_equal      3.27   0.689             -12.1       79.9             55.0                1.452                     1.564
+        s40_fifo_equal      3.27   0.689             -12.1       79.9             55.0                1.452                     1.564
+
+baseline cell s10_momentum126_risk: CAGR 6.47%  Sharpe 0.698  vs published 6.4707% / 0.6978
+
+18 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests, objective sharpe)
+  fold 1/10 [2017-01-01..2017-12-31]: chose s10_momentum126_risk (train sharpe 0.47) -> OOS +21.5%
+  fold 2/10 [2018-01-01..2018-12-31]: chose s10_momentum126_risk (train sharpe 1.08) -> OOS -3.9%
+  fold 3/10 [2019-01-01..2019-12-31]: chose s10_momentum126_risk (train sharpe 0.66) -> OOS +21.1%
+  fold 4/10 [2020-01-01..2020-12-31]: chose s40_fifo_risk (train sharpe 0.77) -> OOS +26.9%
+  fold 5/10 [2021-01-01..2021-12-31]: chose s40_fifo_risk (train sharpe 1.01) -> OOS -1.9%
+  fold 6/10 [2022-01-01..2022-12-31]: chose s40_fifo_risk (train sharpe 0.92) -> OOS +0.7%
+  fold 7/10 [2023-01-01..2023-12-31]: chose s40_fifo_risk (train sharpe 0.84) -> OOS +11.4%
+  fold 8/10 [2024-01-01..2024-12-31]: chose s40_fifo_risk (train sharpe 0.87) -> OOS +5.8%
+  fold 9/10 [2025-01-01..2025-12-31]: chose s10_signal_score_risk (train sharpe 0.89) -> OOS -4.6%
+  fold 10/10 [2026-01-01..2026-07-24]: chose s10_signal_score_equal (train sharpe 0.78) -> OOS +2.2%
+hindsight reference: best single parameter set over the whole span
+  s10_signal_score_equal: CAGR 9.6022%  Sharpe 0.7443  MaxDD -24.3308%
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR 7.73%  Sharpe 0.78  MaxDD -21.1%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 4.48%  Sharpe 0.50  MaxDD -21.1%
+wrote outputs/wf_event_alloc_stage2  (18s)
+
+blind allocation walk-forward: CAGR 7.7349%  Sharpe 0.7849  vs published 6.4707% / 0.6978
+plan builds: 21 (one per window, shared by every cell)
+total 36s

@@ -1,0 +1,29 @@
+loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+method taylor (swing method 3) from strat_taylor.py
+  eligible names/day: min 0 median 463 max 500
+  costs: flat 0.2% per side, no slippage — strategies/swing_methods/sim.py's own COST literal, so this column is comparable with out/REPORT.md
+         round trip at Rs 1 lakh = 40.0 bps
+  checking the simulator port against strategies/swing_methods/sim.py ...
+    OK: 8566 trades, total return 3.6606% both ways, max NAV gap 0.0e+00
+4 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests, objective sharpe)
+  fold 1/10 [2017-01-01..2017-12-31]: chose down_days3_max_hold8 (train sharpe 1.15) -> OOS +29.7%
+  fold 2/10 [2018-01-01..2018-12-31]: chose down_days3_max_hold8 (train sharpe 1.24) -> OOS -22.1%
+  fold 3/10 [2019-01-01..2019-12-31]: chose down_days3_max_hold8 (train sharpe 0.81) -> OOS -6.4%
+  fold 4/10 [2020-01-01..2020-12-31]: chose down_days3_max_hold8 (train sharpe 0.66) -> OOS +13.1%
+  fold 5/10 [2021-01-01..2021-12-31]: chose down_days3_max_hold8 (train sharpe 0.67) -> OOS +61.4%
+  fold 6/10 [2022-01-01..2022-12-31]: chose down_days3_max_hold8 (train sharpe 0.92) -> OOS -0.6%
+  fold 7/10 [2023-01-01..2023-12-31]: chose down_days3_max_hold8 (train sharpe 0.81) -> OOS +60.3%
+  fold 8/10 [2024-01-01..2024-12-31]: chose down_days3_max_hold8 (train sharpe 0.99) -> OOS +12.1%
+  fold 9/10 [2025-01-01..2025-12-31]: chose down_days3_max_hold8 (train sharpe 0.97) -> OOS -19.0%
+  fold 10/10 [2026-01-01..2026-07-24]: chose down_days3_max_hold8 (train sharpe 0.82) -> OOS -14.7%
+hindsight reference: best single parameter set over the whole span
+  down_days3_max_hold8: CAGR 13.4116%  Sharpe 0.7333  MaxDD -44.0362%
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR 8.23%  Sharpe 0.50  MaxDD -46.7%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 16.46%  Sharpe 0.84  MaxDD -35.2%
+wrote outputs/wf_swingm_taylor_native  (6s)
+
+blind trades: 4728 (494.7/yr)  win 62.77%  avg net 0.228%  avg hold 4.6 sessions  exposure 0.9163
+total 16s

@@ -1,0 +1,156 @@
+{
+  "strategy": "alpha_echo_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2017-01-02",
+  "end": "2026-07-24",
+  "universe": "pit_nifty500;turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "monthly",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 10,
+  "grid": "mode=echo,echo_recent;top_n=8,15,25;vol_split=none,median",
+  "select_by": "sharpe",
+  "train_start": "2014-01-01",
+  "first_test_start": "2017-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2017-01-01",
+      "mode": "echo_recent",
+      "top_n": 15,
+      "vol_split": "median"
+    },
+    {
+      "fold": 2,
+      "test_start": "2018-01-01",
+      "mode": "echo",
+      "top_n": 25,
+      "vol_split": "median"
+    },
+    {
+      "fold": 3,
+      "test_start": "2019-01-01",
+      "mode": "echo_recent",
+      "top_n": 15,
+      "vol_split": "median"
+    },
+    {
+      "fold": 4,
+      "test_start": "2020-01-01",
+      "mode": "echo_recent",
+      "top_n": 15,
+      "vol_split": "median"
+    },
+    {
+      "fold": 5,
+      "test_start": "2021-01-01",
+      "mode": "echo_recent",
+      "top_n": 15,
+      "vol_split": "median"
+    },
+    {
+      "fold": 6,
+      "test_start": "2022-01-01",
+      "mode": "echo_recent",
+      "top_n": 15,
+      "vol_split": "median"
+    },
+    {
+      "fold": 7,
+      "test_start": "2023-01-01",
+      "mode": "echo_recent",
+      "top_n": 15,
+      "vol_split": "median"
+    },
+    {
+      "fold": 8,
+      "test_start": "2024-01-01",
+      "mode": "echo_recent",
+      "top_n": 15,
+      "vol_split": "median"
+    },
+    {
+      "fold": 9,
+      "test_start": "2025-01-01",
+      "mode": "echo_recent",
+      "top_n": 15,
+      "vol_split": "median"
+    },
+    {
+      "fold": 10,
+      "test_start": "2026-01-01",
+      "mode": "echo_recent",
+      "top_n": 15,
+      "vol_split": "median"
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 2,
+    "mode_values": [
+      "echo",
+      "echo_recent"
+    ],
+    "top_n_values": [
+      15,
+      25
+    ],
+    "vol_split_values": [
+      "median"
+    ]
+  },
+  "oos_fold_returns_pct": [
+    35.39,
+    -14.68,
+    12.07,
+    30.21,
+    94.55,
+    6.18,
+    52.67,
+    31.01,
+    3.96,
+    12.55
+  ],
+  "oos_fold_hit_rate_pct": 90.0,
+  "cagr_pct": 24.5529,
+  "sharpe": 1.3538,
+  "sortino": 1.8734,
+  "max_drawdown_pct": -38.0568,
+  "calmar": 0.6452,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 37.3223,
+    "sharpe": 1.9951,
+    "sortino": 2.8804,
+    "max_drawdown_pct": -19.8794,
+    "calmar": 1.8774
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "mode": "echo_recent",
+      "top_n": 15,
+      "vol_split": "median"
+    },
+    "start": "2014-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": 24.9157,
+    "sharpe": 1.3476,
+    "sortino": 1.8583,
+    "max_drawdown_pct": -38.0172,
+    "calmar": 0.6554
+  },
+  "paper": "Novy-Marx (2012), Journal of Financial Economics 103(3)",
+  "panel": "pit",
+  "feature_dates_computed": 151
+}

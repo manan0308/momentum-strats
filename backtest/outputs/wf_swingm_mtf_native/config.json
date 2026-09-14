@@ -1,0 +1,149 @@
+{
+  "argv": [
+    "--method",
+    "mtf",
+    "--costs",
+    "native",
+    "--out",
+    "outputs/wf_swingm_mtf_native"
+  ],
+  "folds": [
+    {
+      "fold": 1,
+      "train_start": "2014-01-01",
+      "train_end": "2016-12-31",
+      "test_start": "2017-01-01",
+      "test_end": "2017-12-31",
+      "chosen_entry_mode": "breakout20",
+      "chosen_exit_mode": "sma50",
+      "train_sharpe": 1.232,
+      "train_sharpe_worst": 0.582,
+      "oos_return_pct": 77.88,
+      "oos_max_drawdown_pct": -9.41
+    },
+    {
+      "fold": 2,
+      "train_start": "2014-01-01",
+      "train_end": "2017-12-31",
+      "test_start": "2018-01-01",
+      "test_end": "2018-12-31",
+      "chosen_entry_mode": "breakout20",
+      "chosen_exit_mode": "sma50",
+      "train_sharpe": 1.77,
+      "train_sharpe_worst": 0.834,
+      "oos_return_pct": -23.57,
+      "oos_max_drawdown_pct": -33.04
+    },
+    {
+      "fold": 3,
+      "train_start": "2014-01-01",
+      "train_end": "2018-12-31",
+      "test_start": "2019-01-01",
+      "test_end": "2019-12-31",
+      "chosen_entry_mode": "breakout20",
+      "chosen_exit_mode": "sma100",
+      "train_sharpe": 1.22,
+      "train_sharpe_worst": 0.386,
+      "oos_return_pct": 6.14,
+      "oos_max_drawdown_pct": -20.75
+    },
+    {
+      "fold": 4,
+      "train_start": "2014-01-01",
+      "train_end": "2019-12-31",
+      "test_start": "2020-01-01",
+      "test_end": "2020-12-31",
+      "chosen_entry_mode": "breakout20",
+      "chosen_exit_mode": "sma100",
+      "train_sharpe": 1.111,
+      "train_sharpe_worst": 0.377,
+      "oos_return_pct": 12.97,
+      "oos_max_drawdown_pct": -32.64
+    },
+    {
+      "fold": 5,
+      "train_start": "2014-01-01",
+      "train_end": "2020-12-31",
+      "test_start": "2021-01-01",
+      "test_end": "2021-12-31",
+      "chosen_entry_mode": "breakout20",
+      "chosen_exit_mode": "sma100",
+      "train_sharpe": 1.127,
+      "train_sharpe_worst": 0.423,
+      "oos_return_pct": 126.4,
+      "oos_max_drawdown_pct": -14.79
+    },
+    {
+      "fold": 6,
+      "train_start": "2014-01-01",
+      "train_end": "2021-12-31",
+      "test_start": "2022-01-01",
+      "test_end": "2022-12-31",
+      "chosen_entry_mode": "breakout20",
+      "chosen_exit_mode": "sma50",
+      "train_sharpe": 1.406,
+      "train_sharpe_worst": 0.676,
+      "oos_return_pct": -25.19,
+      "oos_max_drawdown_pct": -36.29
+    },
+    {
+      "fold": 7,
+      "train_start": "2014-01-01",
+      "train_end": "2022-12-31",
+      "test_start": "2023-01-01",
+      "test_end": "2023-12-31",
+      "chosen_entry_mode": "breakout20",
+      "chosen_exit_mode": "sma100",
+      "train_sharpe": 1.1,
+      "train_sharpe_worst": 0.609,
+      "oos_return_pct": 53.38,
+      "oos_max_drawdown_pct": -17.15
+    },
+    {
+      "fold": 8,
+      "train_start": "2014-01-01",
+      "train_end": "2023-12-31",
+      "test_start": "2024-01-01",
+      "test_end": "2024-12-31",
+      "chosen_entry_mode": "breakout20",
+      "chosen_exit_mode": "sma50",
+      "train_sharpe": 1.213,
+      "train_sharpe_worst": 0.693,
+      "oos_return_pct": 4.9,
+      "oos_max_drawdown_pct": -22.01
+    },
+    {
+      "fold": 9,
+      "train_start": "2014-01-01",
+      "train_end": "2024-12-31",
+      "test_start": "2025-01-01",
+      "test_end": "2025-12-31",
+      "chosen_entry_mode": "breakout20",
+      "chosen_exit_mode": "sma100",
+      "train_sharpe": 1.156,
+      "train_sharpe_worst": 0.708,
+      "oos_return_pct": -23.14,
+      "oos_max_drawdown_pct": -29.11
+    },
+    {
+      "fold": 10,
+      "train_start": "2014-01-01",
+      "train_end": "2025-12-31",
+      "test_start": "2026-01-01",
+      "test_end": "2026-07-24",
+      "chosen_entry_mode": "breakout20",
+      "chosen_exit_mode": "sma100",
+      "train_sharpe": 0.984,
+      "train_sharpe_worst": 0.605,
+      "oos_return_pct": -14.94,
+      "oos_max_drawdown_pct": -25.07
+    }
+  ],
+  "coverage": {
+    "primary_only": 147,
+    "spliced": 876,
+    "tail_only": 0,
+    "missing": 52
+  },
+  "glitch_dropped": []
+}

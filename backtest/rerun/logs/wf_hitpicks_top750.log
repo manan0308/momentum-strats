@@ -1,0 +1,27 @@
+# wf_hitpicks_top750
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest
+# argv: python3 wf_all_market.py --family hitpicks --universe top750 --out outputs/wf_hitpicks_top750_rerun3
+# started: 2026-08-02T03:46:29+00:00
+
+loading 3760 ever-members of top750 (top500+501_750) from all_market_adjusted.parquet
+  store: 2344 symbols with bars in window
+  eligible names/day: min 575 median 745 max 750
+  sessions 2016-01-01 -> 2026-07-24 (2612)
+  sectors: 11 classified; worst-year classified share 63.7% (bar 60%) -> gate ON
+9 parameter combos x 9 folds (expanding train from 2016-01-01, 12m tests, objective sharpe)
+  fold 1/9 [2018-01-01..2018-12-31]: chose s6_sec8 (train sharpe 0.65) -> OOS -22.9%
+  fold 2/9 [2019-01-01..2019-12-31]: chose s6_sec12 (train sharpe -0.15) -> OOS -17.1%
+  fold 3/9 [2020-01-01..2020-12-31]: chose s6_sec8 (train sharpe -0.45) -> OOS +34.0%
+  fold 4/9 [2021-01-01..2021-12-31]: chose s6_sec8 (train sharpe 0.11) -> OOS +54.2%
+  fold 5/9 [2022-01-01..2022-12-31]: chose s6_sec8 (train sharpe 0.64) -> OOS -0.1%
+  fold 6/9 [2023-01-01..2023-12-31]: chose s6_sec8 (train sharpe 0.56) -> OOS +45.6%
+  fold 7/9 [2024-01-01..2024-12-31]: chose s6_sec8 (train sharpe 0.82) -> OOS +4.9%
+  fold 8/9 [2025-01-01..2025-12-31]: chose s6_sec12 (train sharpe 0.81) -> OOS -3.0%
+  fold 9/9 [2026-01-01..2026-07-24]: chose s6_sec12 (train sharpe 0.72) -> OOS +0.2%
+hindsight reference: best single parameter set over the whole span
+  s6_sec12: CAGR 10.0928%  Sharpe 0.7034  MaxDD -42.7714%
+
+Stitched OOS 2018-01-01 -> 2026-07-24: CAGR 8.17%  Sharpe 0.57  MaxDD -44.1%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 19.74%  Sharpe 1.16  MaxDD -25.8%
+wrote outputs/wf_hitpicks_top750_rerun3  (111s)
+total 133s

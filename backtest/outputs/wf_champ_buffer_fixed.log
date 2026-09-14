@@ -1,0 +1,13 @@
+loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+8 fixed rules over 2017-01-02 -> 2026-07-24 (in-sample by construction; diagnostic only)
+     nobuf_equal: CAGR  29.84%  Sharpe 1.389  MaxDD  -35.7%  turnover 6.97x
+    nobuf_invvol: CAGR  29.51%  Sharpe 1.387  MaxDD  -36.2%  turnover 6.97x
+       k12_equal: CAGR  26.52%  Sharpe 1.252  MaxDD  -42.1%  turnover 5.86x
+      k12_invvol: CAGR  26.47%  Sharpe 1.262  MaxDD  -41.6%  turnover 5.86x
+       k16_equal: CAGR  29.91%  Sharpe 1.380  MaxDD  -45.4%  turnover 5.14x
+      k16_invvol: CAGR  29.61%  Sharpe 1.379  MaxDD  -45.5%  turnover 5.14x
+       k24_equal: CAGR  28.88%  Sharpe 1.358  MaxDD  -40.7%  turnover 4.43x
+      k24_invvol: CAGR  28.27%  Sharpe 1.345  MaxDD  -41.3%  turnover 4.43x
+wrote outputs/wf_champ_buffer_fixed

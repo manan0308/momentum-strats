@@ -1,0 +1,28 @@
+# wf_gold_overlay
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest
+# argv: python3 wf_gold_overlay.py --out outputs/wf_gold_overlay_rerun3
+# started: 2026-08-02T05:01:27+00:00
+
+loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+  GOLDBEES tradable from 2013-01-28
+4 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests, objective sharpe)
+  fold 1/10 [2017-01-01..2017-12-31]: chose gold0.2 (train sharpe 1.94) -> OOS +25.1%
+  fold 2/10 [2018-01-01..2018-12-31]: chose gold0.2 (train sharpe 2.12) -> OOS -11.0%
+  fold 3/10 [2019-01-01..2019-12-31]: chose gold0.3 (train sharpe 1.60) -> OOS +15.5%
+  fold 4/10 [2020-01-01..2020-12-31]: chose gold0.4 (train sharpe 1.69) -> OOS +43.7%
+  fold 5/10 [2021-01-01..2021-12-31]: chose gold0.4 (train sharpe 1.74) -> OOS +18.5%
+  fold 6/10 [2022-01-01..2022-12-31]: chose gold0.4 (train sharpe 1.71) -> OOS +13.4%
+  fold 7/10 [2023-01-01..2023-12-31]: chose gold0.4 (train sharpe 1.64) -> OOS +27.2%
+  fold 8/10 [2024-01-01..2024-12-31]: chose gold0.4 (train sharpe 1.71) -> OOS +15.2%
+  fold 9/10 [2025-01-01..2025-12-31]: chose gold0.4 (train sharpe 1.67) -> OOS +21.8%
+  fold 10/10 [2026-01-01..2026-07-24]: chose gold0.4 (train sharpe 1.62) -> OOS +0.8%
+hindsight reference: best single parameter set over the whole span
+  gold0.4: CAGR 21.3972%  Sharpe 1.4816  MaxDD -25.7002%
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR 16.96%  Sharpe 1.22  MaxDD -25.5%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 21.15%  Sharpe 1.51  MaxDD -14.3%
+wrote outputs/wf_gold_overlay_rerun3  (37s)
+blind selection chose gold > 0 in 10/10 folds: [0.2, 0.2, 0.3, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4]
+cache: 151 cross-sections computed, 4168 reused

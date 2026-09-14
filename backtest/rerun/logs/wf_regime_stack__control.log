@@ -1,0 +1,28 @@
+# wf_regime_stack/control
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest
+# argv: python3 wf_regime_stack.py --grid breadth_off=0.01;gold_w=0.4;mr_dd=20;mr_frac=0.0 --no-full-reference --out outputs/wf_regime_stack_rerun3/control
+# started: 2026-08-01T20:43:28+00:00
+
+loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  equity store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  defensive sleeves tradable from: GOLDBEES 2013-01-28, LTGILTBEES 2019-11-28, SILVERBEES 2022-03-07
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+  breadth over the test span: min 0.04 median 0.56 max 0.98
+1 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests, weekly rebalance, equity names monthly)
+  fold 1/10 [2017-01-01..2017-12-31]: chose boff0.01_gold0.4_mrdd20_mrf0 (train sharpe 1.83) -> OOS +43.9%  risk-OFF 0/248 sessions
+  fold 2/10 [2018-01-01..2018-12-31]: chose boff0.01_gold0.4_mrdd20_mrf0 (train sharpe 1.94) -> OOS -14.8%  risk-OFF 0/246 sessions
+  fold 3/10 [2019-01-01..2019-12-31]: chose boff0.01_gold0.4_mrdd20_mrf0 (train sharpe 1.50) -> OOS +19.6%  risk-OFF 0/245 sessions
+  fold 4/10 [2020-01-01..2020-12-31]: chose boff0.01_gold0.4_mrdd20_mrf0 (train sharpe 1.51) -> OOS +39.6%  risk-OFF 0/252 sessions
+  fold 5/10 [2021-01-01..2021-12-31]: chose boff0.01_gold0.4_mrdd20_mrf0 (train sharpe 1.43) -> OOS +52.2%  risk-OFF 0/248 sessions
+  fold 6/10 [2022-01-01..2022-12-31]: chose boff0.01_gold0.4_mrdd20_mrf0 (train sharpe 1.52) -> OOS -0.2%  risk-OFF 0/248 sessions
+  fold 7/10 [2023-01-01..2023-12-31]: chose boff0.01_gold0.4_mrdd20_mrf0 (train sharpe 1.39) -> OOS +58.0%  risk-OFF 0/246 sessions
+  fold 8/10 [2024-01-01..2024-12-31]: chose boff0.01_gold0.4_mrdd20_mrf0 (train sharpe 1.51) -> OOS +27.2%  risk-OFF 0/249 sessions
+  fold 9/10 [2025-01-01..2025-12-31]: chose boff0.01_gold0.4_mrdd20_mrf0 (train sharpe 1.48) -> OOS -9.4%  risk-OFF 0/249 sessions
+  fold 10/10 [2026-01-01..2026-07-24]: chose boff0.01_gold0.4_mrdd20_mrf0 (train sharpe 1.33) -> OOS -2.2%  risk-OFF 0/138 sessions
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR 19.61%  Sharpe 0.97  MaxDD -42.5%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 27.54%  Sharpe 1.29  MaxDD -28.9%
+risk-OFF on 0/2369 OOS sessions (0.0%), panic re-entry armed on 0
+yearly: 2017 +43.9%  2018 -14.8%  2019 +19.6%  2020 +39.6%  2021 +52.2%  2022 -0.2%  2023 +58.0%  2024 +27.2%  2025 -9.4%  2026 -2.2%
+cache: 151 dates computed, 864 reused
+wrote outputs/wf_regime_stack_rerun3/control  (50s)

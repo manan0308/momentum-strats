@@ -1,0 +1,26 @@
+# wf_csmom_volscaled
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest
+# argv: python3 wf_csmom_variants.py --family csmom_volscaled --out outputs/wf_csmom_volscaled_rerun3
+# started: 2026-08-02T03:48:23+00:00
+
+loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+3 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests, objective sharpe)
+  fold 1/10 [2017-01-01..2017-12-31]: chose n50 (train sharpe 1.09) -> OOS +52.2%
+  fold 2/10 [2018-01-01..2018-12-31]: chose n50 (train sharpe 1.62) -> OOS -17.0%
+  fold 3/10 [2019-01-01..2019-12-31]: chose n50 (train sharpe 1.10) -> OOS +10.6%
+  fold 4/10 [2020-01-01..2020-12-31]: chose n50 (train sharpe 1.06) -> OOS +23.5%
+  fold 5/10 [2021-01-01..2021-12-31]: chose n50 (train sharpe 1.03) -> OOS +69.5%
+  fold 6/10 [2022-01-01..2022-12-31]: chose n50 (train sharpe 1.26) -> OOS -4.9%
+  fold 7/10 [2023-01-01..2023-12-31]: chose n25 (train sharpe 1.15) -> OOS +68.7%
+  fold 8/10 [2024-01-01..2024-12-31]: chose n25 (train sharpe 1.25) -> OOS +24.1%
+  fold 9/10 [2025-01-01..2025-12-31]: chose n25 (train sharpe 1.27) -> OOS +13.0%
+  fold 10/10 [2026-01-01..2026-07-24]: chose n25 (train sharpe 1.14) -> OOS +11.7%
+hindsight reference: best single parameter set over the whole span
+  n25: CAGR 24.655%  Sharpe 1.1084  MaxDD -47.1101%
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR 23.20%  Sharpe 1.12  MaxDD -41.7%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 34.27%  Sharpe 1.51  MaxDD -28.1%
+wrote outputs/wf_csmom_volscaled_rerun3  (35s)
+cache: 151 cross-sections computed, 3117 reused

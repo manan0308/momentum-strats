@@ -1,0 +1,134 @@
+{
+  "strategy": "gold_overlay_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2017-01-02",
+  "end": "2026-07-24",
+  "universe": "pit_nifty500;turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "monthly",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 10,
+  "grid": "gold_w=0.0,0.2,0.3,0.4,0.5,0.6",
+  "select_by": "sharpe",
+  "train_start": "2014-01-01",
+  "first_test_start": "2017-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2017-01-01",
+      "gold_w": 0.2
+    },
+    {
+      "fold": 2,
+      "test_start": "2018-01-01",
+      "gold_w": 0.2
+    },
+    {
+      "fold": 3,
+      "test_start": "2019-01-01",
+      "gold_w": 0.3
+    },
+    {
+      "fold": 4,
+      "test_start": "2020-01-01",
+      "gold_w": 0.4
+    },
+    {
+      "fold": 5,
+      "test_start": "2021-01-01",
+      "gold_w": 0.4
+    },
+    {
+      "fold": 6,
+      "test_start": "2022-01-01",
+      "gold_w": 0.4
+    },
+    {
+      "fold": 7,
+      "test_start": "2023-01-01",
+      "gold_w": 0.4
+    },
+    {
+      "fold": 8,
+      "test_start": "2024-01-01",
+      "gold_w": 0.4
+    },
+    {
+      "fold": 9,
+      "test_start": "2025-01-01",
+      "gold_w": 0.5
+    },
+    {
+      "fold": 10,
+      "test_start": "2026-01-01",
+      "gold_w": 0.5
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 4,
+    "gold_w_values": [
+      0.2,
+      0.3,
+      0.4,
+      0.5
+    ]
+  },
+  "oos_fold_returns_pct": [
+    25.11,
+    -11.0,
+    15.5,
+    43.67,
+    18.46,
+    13.4,
+    27.19,
+    15.22,
+    27.53,
+    0.12
+  ],
+  "oos_fold_hit_rate_pct": 90.0,
+  "cagr_pct": 17.4344,
+  "sharpe": 1.2473,
+  "sortino": 1.7681,
+  "max_drawdown_pct": -25.5221,
+  "calmar": 0.6831,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 21.922,
+    "sharpe": 1.5479,
+    "sortino": 2.2278,
+    "max_drawdown_pct": -14.9649,
+    "calmar": 1.4649
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "gold_w": 0.5
+    },
+    "start": "2014-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": 19.9973,
+    "sharpe": 1.4979,
+    "sortino": 2.159,
+    "max_drawdown_pct": -22.0508,
+    "calmar": 0.9069
+  },
+  "equity_sleeve": {
+    "note": "frozen at wf_rotate3's walk-forward winner; not retuned here",
+    "keep_rank": 40,
+    "max_keep": 5,
+    "book": 10
+  },
+  "gold_symbol": "GOLDBEES",
+  "gold_tradable_from": "2013-01-28"
+}

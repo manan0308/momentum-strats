@@ -1,0 +1,179 @@
+{
+  "strategy": "mlive_weighting_overlays_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2017-01-02",
+  "end": "2026-07-24",
+  "universe": "pit_nifty500;turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "monthly",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 10,
+  "grid": "scheme=equal_weight;floor=0.05;cap=0.15;rotate_n=3;book=15",
+  "select_by": "sharpe",
+  "train_start": "2014-01-01",
+  "first_test_start": "2017-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2017-01-01",
+      "scheme": "equal_weight",
+      "floor": 0.05,
+      "cap": 0.15,
+      "rotate_n": 3,
+      "book": 15
+    },
+    {
+      "fold": 2,
+      "test_start": "2018-01-01",
+      "scheme": "equal_weight",
+      "floor": 0.05,
+      "cap": 0.15,
+      "rotate_n": 3,
+      "book": 15
+    },
+    {
+      "fold": 3,
+      "test_start": "2019-01-01",
+      "scheme": "equal_weight",
+      "floor": 0.05,
+      "cap": 0.15,
+      "rotate_n": 3,
+      "book": 15
+    },
+    {
+      "fold": 4,
+      "test_start": "2020-01-01",
+      "scheme": "equal_weight",
+      "floor": 0.05,
+      "cap": 0.15,
+      "rotate_n": 3,
+      "book": 15
+    },
+    {
+      "fold": 5,
+      "test_start": "2021-01-01",
+      "scheme": "equal_weight",
+      "floor": 0.05,
+      "cap": 0.15,
+      "rotate_n": 3,
+      "book": 15
+    },
+    {
+      "fold": 6,
+      "test_start": "2022-01-01",
+      "scheme": "equal_weight",
+      "floor": 0.05,
+      "cap": 0.15,
+      "rotate_n": 3,
+      "book": 15
+    },
+    {
+      "fold": 7,
+      "test_start": "2023-01-01",
+      "scheme": "equal_weight",
+      "floor": 0.05,
+      "cap": 0.15,
+      "rotate_n": 3,
+      "book": 15
+    },
+    {
+      "fold": 8,
+      "test_start": "2024-01-01",
+      "scheme": "equal_weight",
+      "floor": 0.05,
+      "cap": 0.15,
+      "rotate_n": 3,
+      "book": 15
+    },
+    {
+      "fold": 9,
+      "test_start": "2025-01-01",
+      "scheme": "equal_weight",
+      "floor": 0.05,
+      "cap": 0.15,
+      "rotate_n": 3,
+      "book": 15
+    },
+    {
+      "fold": 10,
+      "test_start": "2026-01-01",
+      "scheme": "equal_weight",
+      "floor": 0.05,
+      "cap": 0.15,
+      "rotate_n": 3,
+      "book": 15
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 1,
+    "scheme_values": [
+      "equal_weight"
+    ],
+    "floor_values": [
+      0.05
+    ],
+    "cap_values": [
+      0.15
+    ],
+    "rotate_n_values": [
+      3
+    ],
+    "book_values": [
+      15
+    ]
+  },
+  "oos_fold_returns_pct": [
+    43.12,
+    -20.0,
+    16.8,
+    32.85,
+    81.82,
+    0.66,
+    46.07,
+    8.7,
+    12.63,
+    1.05
+  ],
+  "oos_fold_hit_rate_pct": 90.0,
+  "cagr_pct": 20.3619,
+  "sharpe": 1.0847,
+  "sortino": 1.4735,
+  "max_drawdown_pct": -40.0112,
+  "calmar": 0.5089,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 30.4701,
+    "sharpe": 1.5444,
+    "sortino": 2.1521,
+    "max_drawdown_pct": -23.4244,
+    "calmar": 1.3008
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "scheme": "equal_weight",
+      "floor": 0.05,
+      "cap": 0.15,
+      "rotate_n": 3,
+      "book": 15
+    },
+    "start": "2014-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": 24.1326,
+    "sharpe": 1.2298,
+    "sortino": 1.6668,
+    "max_drawdown_pct": -41.6673,
+    "calmar": 0.5792
+  }
+}

@@ -1,0 +1,18 @@
+label,kind,cost_regime,cagr_pct,sharpe,sortino,max_drawdown_pct,calmar,ann_vol_pct,cagr_gross_pct,cost_drag_pct,alpha_vs_n500_pct,beta_vs_n500,name_turnover_per_yr
+ml_hgb,strategy,groww,21.3732,1.033,1.4372,-45.5582,0.4691,21.2809,26.2046,31.1316,7.74,1.021,9.85
+ml_hgb,strategy,stress,20.1479,0.9842,1.3672,-46.1727,0.4364,21.2874,26.2046,37.4953,6.72,1.02,9.85
+ml_ridge,strategy,groww,15.9411,1.0889,1.4911,-31.4028,0.5076,14.8341,19.2791,23.7543,5.4,0.771,6.76
+ml_ridge,strategy,stress,15.2846,1.0497,1.4354,-31.4251,0.4864,14.8392,19.2791,27.781,4.83,0.77,6.76
+control_ret126,strategy,groww,18.6158,0.8232,1.0985,-52.0624,0.3576,24.9001,21.3725,19.71,4.78,1.126,5.32
+control_ret126,strategy,stress,18.0911,0.8051,1.0737,-52.2303,0.3464,24.8989,21.3725,23.0397,4.34,1.126,5.32
+control_mom_12_1,strategy,groww,24.7532,1.0525,1.432,-46.9809,0.5269,24.1789,26.9897,15.615,9.55,1.139,3.92
+control_mom_12_1,strategy,stress,24.2986,1.0372,1.4103,-47.123,0.5156,24.1792,26.9897,18.5077,9.18,1.139,3.92
+ml_hgb_quarterly,strategy,groww,15.2417,0.804,1.1156,-52.6362,0.2896,20.5969,16.9427,13.065,3.04,0.969,3.68
+ml_hgb_seed0,seed,groww,20.4719,0.997,1.3757,-51.5579,0.3971,21.2934,,,,,
+ml_hgb_seed1,seed,groww,22.7008,1.0729,1.4857,-47.4411,0.4785,21.586,,,,,
+ml_hgb_seed2,seed,groww,18.6326,0.9256,1.2805,-52.9908,0.3516,21.2253,,,,,
+NIFTY500,benchmark,buy-and-hold,13.2089,0.8578,1.1607,-38.3024,0.3449,16.2669,,,0.0,1.0,
+NIFTY_MIDCAP150,benchmark,buy-and-hold,17.6988,1.0256,1.367,-44.2252,0.4002,17.714,,,4.13,1.006,
+Keep-Winners Rotation (wf_rotate3),benchmark,as-published,18.4843,0.9692,1.3407,-37.5659,0.492,19.8519,,,6.89,0.885,
+"Naive momentum, same protocol (wf_momentum_pit)",benchmark,as-published,21.1027,0.9173,1.2557,-51.6334,0.4087,24.546,,,7.87,1.049,
+RAM-15 risk-adjusted momentum (wf_ram15),benchmark,as-published,19.0546,0.9292,1.2644,-38.387,0.4964,21.6362,,,7.04,0.936,

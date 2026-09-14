@@ -1,0 +1,18 @@
+{
+  "strategy": "NIFTY_MIDCAP150_BUYHOLD_DEMO",
+  "mode": "demo",
+  "start": "2013-01-01",
+  "end": "2026-07-24",
+  "universe": "NIFTY_MIDCAP150 index (single instrument)",
+  "cost_bps": 0.0,
+  "n_trades": 163,
+  "cagr_pct": 16.9985,
+  "sharpe": 1.0069,
+  "sortino": 1.3449,
+  "max_drawdown_pct": 44.2252,
+  "calmar": 0.3844,
+  "win_rate_pct": 65.6442,
+  "profit_factor": 1.9823,
+  "exposure_avg": 1.0,
+  "note": "Demo run built by visualiser/make_demo.py from data/indices/NIFTY_MIDCAP150.csv. Buy-and-hold of the index, zero costs; trades.csv is that exposure sliced into month-long holds at real index closes. net_r assumes a notional 5.0% initial risk per trade."
+}

@@ -1,0 +1,197 @@
+{
+  "strategy": "mtf_trend_allmarket_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2018-01-01",
+  "end": "2026-07-24",
+  "universe": "all_market_top500(top500);turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/db/all_market_adjusted.parquet",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "monthly",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 9,
+  "grid": "top_n=20,40;require_monthly_up=true,false",
+  "select_by": "sharpe",
+  "train_start": "2016-01-01",
+  "first_test_start": "2018-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2018-01-01",
+      "top_n": 20,
+      "require_monthly_up": true
+    },
+    {
+      "fold": 2,
+      "test_start": "2019-01-01",
+      "top_n": 20,
+      "require_monthly_up": true
+    },
+    {
+      "fold": 3,
+      "test_start": "2020-01-01",
+      "top_n": 20,
+      "require_monthly_up": true
+    },
+    {
+      "fold": 4,
+      "test_start": "2021-01-01",
+      "top_n": 20,
+      "require_monthly_up": true
+    },
+    {
+      "fold": 5,
+      "test_start": "2022-01-01",
+      "top_n": 20,
+      "require_monthly_up": true
+    },
+    {
+      "fold": 6,
+      "test_start": "2023-01-01",
+      "top_n": 20,
+      "require_monthly_up": true
+    },
+    {
+      "fold": 7,
+      "test_start": "2024-01-01",
+      "top_n": 20,
+      "require_monthly_up": true
+    },
+    {
+      "fold": 8,
+      "test_start": "2025-01-01",
+      "top_n": 20,
+      "require_monthly_up": true
+    },
+    {
+      "fold": 9,
+      "test_start": "2026-01-01",
+      "top_n": 40,
+      "require_monthly_up": true
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 2,
+    "top_n_values": [
+      20,
+      40
+    ],
+    "require_monthly_up_values": [
+      true
+    ]
+  },
+  "oos_fold_returns_pct": [
+    -27.79,
+    1.17,
+    28.9,
+    40.49,
+    -5.54,
+    77.49,
+    -3.01,
+    -9.63,
+    22.84
+  ],
+  "oos_fold_hit_rate_pct": 55.6,
+  "cagr_pct": 10.7075,
+  "sharpe": 0.5398,
+  "sortino": 0.7093,
+  "max_drawdown_pct": -54.0915,
+  "calmar": 0.198,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 24.5068,
+    "sharpe": 1.0021,
+    "sortino": 1.3395,
+    "max_drawdown_pct": -30.6145,
+    "calmar": 0.8005
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "top_n": 40,
+      "require_monthly_up": true
+    },
+    "start": "2016-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": 15.01,
+    "sharpe": 0.74,
+    "sortino": 0.9667,
+    "max_drawdown_pct": -57.5585,
+    "calmar": 0.2608
+  },
+  "family": "mtf_trend",
+  "universe_name": "top500",
+  "universe_bands": [
+    "top500"
+  ],
+  "eligible_names_median_by_year": {
+    "2016": 497,
+    "2017": 498,
+    "2018": 499,
+    "2019": 498,
+    "2020": 499,
+    "2021": 498,
+    "2022": 498,
+    "2023": 498,
+    "2024": 496,
+    "2025": 497,
+    "2026": 497
+  },
+  "band_median_turnover_cr_by_year": {
+    "2016": {
+      "top500": 8.57
+    },
+    "2017": {
+      "top500": 16.06
+    },
+    "2018": {
+      "top500": 16.7
+    },
+    "2019": {
+      "top500": 10.54
+    },
+    "2020": {
+      "top500": 15.85
+    },
+    "2021": {
+      "top500": 34.02
+    },
+    "2022": {
+      "top500": 34.34
+    },
+    "2023": {
+      "top500": 49.36
+    },
+    "2024": {
+      "top500": 88.06
+    },
+    "2025": {
+      "top500": 74.14
+    },
+    "2026": {
+      "top500": 101.62
+    }
+  },
+  "filter_breadth": {
+    "n_dates": 116,
+    "dw_min": 11,
+    "dw_median": 162,
+    "dw_max": 408,
+    "monthly_removes_median": 0,
+    "monthly_removes_max": 3,
+    "dates_monthly_binds_pct": 8.6
+  },
+  "cache": {
+    "dates_computed": 127,
+    "reused": 3076
+  }
+}

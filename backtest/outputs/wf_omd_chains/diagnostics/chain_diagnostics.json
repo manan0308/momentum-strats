@@ -1,0 +1,330 @@
+{
+  "note": "train_only pools transitions completing before the first blind fold; full_sample uses every transition on the panel and is a description of the data, not something a book could have known",
+  "grid_start": "2010-01-29",
+  "grid_end": "2026-07-24",
+  "n_grid_dates": 199,
+  "train_only": [
+    {
+      "chain": "R",
+      "tau": 126,
+      "window_end": "2017-01-01",
+      "n_transitions": 12600,
+      "diagonal_mass": 0.3385,
+      "diagonal_mass_uniform": 0.1,
+      "stay_top2": 0.7172,
+      "stay_top2_uniform": 0.2,
+      "argmax_accuracy": 0.3389,
+      "argmax_accuracy_uniform": 0.1,
+      "entropy_production": 0.0067,
+      "pi_top2_by_class": [
+        0.8766,
+        0.5504,
+        0.2905,
+        0.1227,
+        0.0585,
+        0.0268,
+        0.0182,
+        0.0119,
+        0.0063,
+        0.0039
+      ],
+      "pi_monotone_decreasing": true,
+      "multistep": {
+        "step1": {
+          "empirical_stay_top2": 0.7172,
+          "markov_prediction": 0.7135
+        },
+        "step2": {
+          "empirical_stay_top2": 0.5987,
+          "markov_prediction": 0.5881
+        },
+        "step3": {
+          "empirical_stay_top2": 0.4923,
+          "markov_prediction": 0.5003
+        }
+      }
+    },
+    {
+      "chain": "R",
+      "tau": 252,
+      "window_end": "2017-01-01",
+      "n_transitions": 11618,
+      "diagonal_mass": 0.4365,
+      "diagonal_mass_uniform": 0.1,
+      "stay_top2": 0.8043,
+      "stay_top2_uniform": 0.2,
+      "argmax_accuracy": 0.4365,
+      "argmax_accuracy_uniform": 0.1,
+      "entropy_production": 0.00546,
+      "pi_top2_by_class": [
+        0.9455,
+        0.6544,
+        0.2489,
+        0.0778,
+        0.0235,
+        0.0103,
+        0.0043,
+        0.0077,
+        0.0034,
+        0.0017
+      ],
+      "pi_monotone_decreasing": false,
+      "multistep": {
+        "step1": {
+          "empirical_stay_top2": 0.8043,
+          "markov_prediction": 0.8
+        },
+        "step2": {
+          "empirical_stay_top2": 0.7163,
+          "markov_prediction": 0.6942
+        },
+        "step3": {
+          "empirical_stay_top2": 0.6507,
+          "markov_prediction": 0.6186
+        }
+      }
+    },
+    {
+      "chain": "V",
+      "tau": 63,
+      "window_end": "2017-01-01",
+      "n_transitions": 13113,
+      "diagonal_mass": 0.4245,
+      "diagonal_mass_uniform": 0.1,
+      "stay_top2": 0.7724,
+      "stay_top2_uniform": 0.2,
+      "argmax_accuracy": 0.4245,
+      "argmax_accuracy_uniform": 0.1,
+      "entropy_production": 0.01021,
+      "pi_top2_by_class": [
+        0.8947,
+        0.6422,
+        0.2936,
+        0.0994,
+        0.0431,
+        0.0251,
+        0.0053,
+        0.0083,
+        0.0053,
+        0.0068
+      ],
+      "pi_monotone_decreasing": false,
+      "multistep": {
+        "step1": {
+          "empirical_stay_top2": 0.7724,
+          "markov_prediction": 0.7684
+        },
+        "step2": {
+          "empirical_stay_top2": 0.6644,
+          "markov_prediction": 0.6536
+        },
+        "step3": {
+          "empirical_stay_top2": 0.5798,
+          "markov_prediction": 0.5734
+        }
+      }
+    },
+    {
+      "chain": "V",
+      "tau": 126,
+      "window_end": "2017-01-01",
+      "n_transitions": 12600,
+      "diagonal_mass": 0.5845,
+      "diagonal_mass_uniform": 0.1,
+      "stay_top2": 0.8726,
+      "stay_top2_uniform": 0.2,
+      "argmax_accuracy": 0.5845,
+      "argmax_accuracy_uniform": 0.1,
+      "entropy_production": 0.0048,
+      "pi_top2_by_class": [
+        0.9669,
+        0.7681,
+        0.207,
+        0.0392,
+        0.0117,
+        0.0071,
+        0.004,
+        0.0032,
+        0.0016,
+        0.0039
+      ],
+      "pi_monotone_decreasing": false,
+      "multistep": {
+        "step1": {
+          "empirical_stay_top2": 0.8726,
+          "markov_prediction": 0.8675
+        },
+        "step2": {
+          "empirical_stay_top2": 0.7964,
+          "markov_prediction": 0.7845
+        },
+        "step3": {
+          "empirical_stay_top2": 0.7431,
+          "markov_prediction": 0.7238
+        }
+      }
+    }
+  ],
+  "full_sample": [
+    {
+      "chain": "R",
+      "tau": 126,
+      "window_end": null,
+      "n_transitions": 66040,
+      "diagonal_mass": 0.331,
+      "diagonal_mass_uniform": 0.1,
+      "stay_top2": 0.7051,
+      "stay_top2_uniform": 0.2,
+      "argmax_accuracy": 0.331,
+      "argmax_accuracy_uniform": 0.1,
+      "entropy_production": 0.0016,
+      "pi_top2_by_class": [
+        0.8621,
+        0.5482,
+        0.2857,
+        0.1306,
+        0.0685,
+        0.0347,
+        0.0179,
+        0.0111,
+        0.0067,
+        0.0039
+      ],
+      "pi_monotone_decreasing": true,
+      "multistep": {
+        "step1": {
+          "empirical_stay_top2": 0.7051,
+          "markov_prediction": 0.7051
+        },
+        "step2": {
+          "empirical_stay_top2": 0.5828,
+          "markov_prediction": 0.5757
+        },
+        "step3": {
+          "empirical_stay_top2": 0.4804,
+          "markov_prediction": 0.4877
+        }
+      }
+    },
+    {
+      "chain": "R",
+      "tau": 252,
+      "window_end": null,
+      "n_transitions": 63839,
+      "diagonal_mass": 0.4296,
+      "diagonal_mass_uniform": 0.1,
+      "stay_top2": 0.8,
+      "stay_top2_uniform": 0.2,
+      "argmax_accuracy": 0.4296,
+      "argmax_accuracy_uniform": 0.1,
+      "entropy_production": 0.00269,
+      "pi_top2_by_class": [
+        0.9482,
+        0.6511,
+        0.2493,
+        0.0747,
+        0.0242,
+        0.0082,
+        0.0052,
+        0.0031,
+        0.0013,
+        0.0005
+      ],
+      "pi_monotone_decreasing": true,
+      "multistep": {
+        "step1": {
+          "empirical_stay_top2": 0.8,
+          "markov_prediction": 0.7997
+        },
+        "step2": {
+          "empirical_stay_top2": 0.7097,
+          "markov_prediction": 0.6955
+        },
+        "step3": {
+          "empirical_stay_top2": 0.6355,
+          "markov_prediction": 0.6206
+        }
+      }
+    },
+    {
+      "chain": "V",
+      "tau": 63,
+      "window_end": null,
+      "n_transitions": 66831,
+      "diagonal_mass": 0.4099,
+      "diagonal_mass_uniform": 0.1,
+      "stay_top2": 0.7617,
+      "stay_top2_uniform": 0.2,
+      "argmax_accuracy": 0.4099,
+      "argmax_accuracy_uniform": 0.1,
+      "entropy_production": 0.00379,
+      "pi_top2_by_class": [
+        0.8944,
+        0.6291,
+        0.2955,
+        0.1059,
+        0.0429,
+        0.0229,
+        0.0084,
+        0.0073,
+        0.0039,
+        0.0036
+      ],
+      "pi_monotone_decreasing": true,
+      "multistep": {
+        "step1": {
+          "empirical_stay_top2": 0.7617,
+          "markov_prediction": 0.7618
+        },
+        "step2": {
+          "empirical_stay_top2": 0.6501,
+          "markov_prediction": 0.648
+        },
+        "step3": {
+          "empirical_stay_top2": 0.5676,
+          "markov_prediction": 0.5684
+        }
+      }
+    },
+    {
+      "chain": "V",
+      "tau": 126,
+      "window_end": null,
+      "n_transitions": 66040,
+      "diagonal_mass": 0.5751,
+      "diagonal_mass_uniform": 0.1,
+      "stay_top2": 0.8668,
+      "stay_top2_uniform": 0.2,
+      "argmax_accuracy": 0.5751,
+      "argmax_accuracy_uniform": 0.1,
+      "entropy_production": 0.00247,
+      "pi_top2_by_class": [
+        0.9759,
+        0.757,
+        0.2177,
+        0.0396,
+        0.0093,
+        0.0056,
+        0.0029,
+        0.0008,
+        0.0005,
+        0.0012
+      ],
+      "pi_monotone_decreasing": false,
+      "multistep": {
+        "step1": {
+          "empirical_stay_top2": 0.8668,
+          "markov_prediction": 0.8665
+        },
+        "step2": {
+          "empirical_stay_top2": 0.7957,
+          "markov_prediction": 0.787
+        },
+        "step3": {
+          "empirical_stay_top2": 0.7411,
+          "markov_prediction": 0.7299
+        }
+      }
+    }
+  ]
+}

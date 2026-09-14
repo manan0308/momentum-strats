@@ -1,0 +1,9 @@
+{
+  "ffill_limit": 10,
+  "membership_gate": "official_pit_nifty500",
+  "price_mtime_ns": 1786342143110839852,
+  "price_size": 331347767,
+  "price_source": "/Users/mananagarwal/Documents/Codex/GitHub/momentum-strats/data/db/generations/20260812T115652.406683Z-cc4c723088b1/all_market_adjusted.parquet",
+  "schema": 2,
+  "sma_window": 200
+}

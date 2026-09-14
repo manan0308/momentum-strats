@@ -1,0 +1,547 @@
+{
+  "strategy": "cpd_throttle_rotation",
+  "mode": "portfolio-walkforward-overlay",
+  "book": "rotation",
+  "book_params": {
+    "keep_rank": 40,
+    "max_keep": 5,
+    "book": 10
+  },
+  "start": "2017-01-01",
+  "end": "2026-07-24",
+  "universe": "pit_nifty500;turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "switch_cost_bps": 20.0,
+  "cash_annual": 0.065,
+  "capital": 1000000.0,
+  "rebalance": "monthly",
+  "cpd_lookback": 63,
+  "cpd_threshold_window": 756,
+  "n_folds": 10,
+  "select_by": "calmar",
+  "train_start": "2014-01-01",
+  "first_test_start": "2017-01-01",
+  "test_months": 12,
+  "grid": {
+    "q_on": [
+      0.85,
+      0.92
+    ],
+    "e_low": [
+      0.5,
+      0.0
+    ],
+    "d_on": [
+      3,
+      5
+    ],
+    "d_off": 10,
+    "q_gap": 0.15,
+    "n_combos": 9,
+    "cells": [
+      "no_throttle",
+      "q0.85_e0.5_don3",
+      "q0.85_e0.5_don5",
+      "q0.85_e0_don3",
+      "q0.85_e0_don5",
+      "q0.92_e0.5_don3",
+      "q0.92_e0.5_don5",
+      "q0.92_e0_don3",
+      "q0.92_e0_don5"
+    ]
+  },
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2017-01-01",
+      "chosen": "no_throttle",
+      "q_on": null,
+      "q_off": null,
+      "e_low": null,
+      "d_on": null,
+      "d_off": null
+    },
+    {
+      "fold": 2,
+      "test_start": "2018-01-01",
+      "chosen": "no_throttle",
+      "q_on": null,
+      "q_off": null,
+      "e_low": null,
+      "d_on": null,
+      "d_off": null
+    },
+    {
+      "fold": 3,
+      "test_start": "2019-01-01",
+      "chosen": "q0.92_e0.5_don5",
+      "q_on": 0.92,
+      "q_off": 0.77,
+      "e_low": 0.5,
+      "d_on": 5,
+      "d_off": 10
+    },
+    {
+      "fold": 4,
+      "test_start": "2020-01-01",
+      "chosen": "q0.92_e0.5_don5",
+      "q_on": 0.92,
+      "q_off": 0.77,
+      "e_low": 0.5,
+      "d_on": 5,
+      "d_off": 10
+    },
+    {
+      "fold": 5,
+      "test_start": "2021-01-01",
+      "chosen": "q0.85_e0.5_don3",
+      "q_on": 0.85,
+      "q_off": 0.7,
+      "e_low": 0.5,
+      "d_on": 3,
+      "d_off": 10
+    },
+    {
+      "fold": 6,
+      "test_start": "2022-01-01",
+      "chosen": "q0.85_e0.5_don3",
+      "q_on": 0.85,
+      "q_off": 0.7,
+      "e_low": 0.5,
+      "d_on": 3,
+      "d_off": 10
+    },
+    {
+      "fold": 7,
+      "test_start": "2023-01-01",
+      "chosen": "q0.85_e0.5_don3",
+      "q_on": 0.85,
+      "q_off": 0.7,
+      "e_low": 0.5,
+      "d_on": 3,
+      "d_off": 10
+    },
+    {
+      "fold": 8,
+      "test_start": "2024-01-01",
+      "chosen": "q0.85_e0.5_don3",
+      "q_on": 0.85,
+      "q_off": 0.7,
+      "e_low": 0.5,
+      "d_on": 3,
+      "d_off": 10
+    },
+    {
+      "fold": 9,
+      "test_start": "2025-01-01",
+      "chosen": "q0.85_e0.5_don3",
+      "q_on": 0.85,
+      "q_off": 0.7,
+      "e_low": 0.5,
+      "d_on": 3,
+      "d_off": 10
+    },
+    {
+      "fold": 10,
+      "test_start": "2026-01-01",
+      "chosen": "q0.85_e0.5_don3",
+      "q_on": 0.85,
+      "q_off": 0.7,
+      "e_low": 0.5,
+      "d_on": 3,
+      "d_off": 10
+    }
+  ],
+  "folds_choosing_no_throttle": 2,
+  "distinct_cells_chosen": 3,
+  "oos_fold_returns_pct": [
+    54.87,
+    -15.36,
+    25.84,
+    63.62,
+    41.35,
+    9.21,
+    28.03,
+    21.16,
+    -7.35,
+    -4.92
+  ],
+  "oos_fold_diff_pp": [
+    0.0,
+    0.0,
+    0.02,
+    0.0,
+    -0.97,
+    -3.15,
+    -11.3,
+    1.73,
+    6.02,
+    1.08
+  ],
+  "oos_fold_hit_rate_pct": 70.0,
+  "oos_folds_beating_book": 4,
+  "exposure_switches_blind": 38,
+  "throttled_sessions_blind": 478,
+  "blind_sessions": 2369,
+  "exposure_avg_blind": 0.8991,
+  "raw_gate_for_contrast": {
+    "q0.85": {
+      "switches": 190,
+      "fired_sessions": 363,
+      "episodes_ge_8": 13,
+      "forward_spread": {
+        "sessions_high": 363,
+        "sessions_low": 2006,
+        "book_annualised_after_high_pct": 8.4,
+        "book_annualised_after_low_pct": 23.03
+      }
+    },
+    "q0.92": {
+      "switches": 108,
+      "fired_sessions": 197,
+      "episodes_ge_8": 9,
+      "forward_spread": {
+        "sessions_high": 197,
+        "sessions_low": 2172,
+        "book_annualised_after_high_pct": 12.11,
+        "book_annualised_after_low_pct": 21.47
+      }
+    }
+  },
+  "forward_spread_on_chosen_state": {
+    "sessions_high": 477,
+    "sessions_low": 1892,
+    "book_annualised_after_high_pct": 5.56,
+    "book_annualised_after_low_pct": 24.81
+  },
+  "paired_fold_test_vs_book_pp": {
+    "n_folds": 10,
+    "mean_pp": -0.657,
+    "std_pp": 4.405,
+    "t_stat": -0.472
+  },
+  "paired_fold_test_vs_constant_pp": {
+    "n_folds": 10,
+    "mean_pp": 1.099,
+    "std_pp": 4.296,
+    "t_stat": 0.809
+  },
+  "throttled": {
+    "cagr_pct": 19.9832,
+    "sharpe": 1.0432,
+    "sortino": 1.4495,
+    "max_drawdown_pct": -39.4051,
+    "calmar": 0.5071
+  },
+  "baseline_unthrottled": {
+    "cagr_pct": 20.294,
+    "sharpe": 0.999,
+    "sortino": 1.3861,
+    "max_drawdown_pct": -39.4051,
+    "calmar": 0.515
+  },
+  "constant_exposure_control": {
+    "exposure": 0.8991,
+    "cagr_pct": 19.0514,
+    "sharpe": 1.0326,
+    "sortino": 1.4346,
+    "max_drawdown_pct": -36.0744,
+    "calmar": 0.5281
+  },
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "throttled": {
+      "cagr_pct": 21.8098,
+      "sharpe": 1.1549,
+      "sortino": 1.6146,
+      "max_drawdown_pct": -28.2224,
+      "calmar": 0.7728
+    },
+    "baseline_unthrottled": {
+      "cagr_pct": 22.3102,
+      "sharpe": 1.0731,
+      "sortino": 1.4949,
+      "max_drawdown_pct": -32.7406,
+      "calmar": 0.6814
+    }
+  },
+  "episodes": [
+    {
+      "start": "2019-04-05",
+      "end": "2019-05-07",
+      "sessions": 19,
+      "exposure": 0.5,
+      "book_return_pct": 0.07,
+      "throttled_return_pct": 0.18,
+      "saved_pp": 0.11
+    },
+    {
+      "start": "2021-01-01",
+      "end": "2021-01-04",
+      "sessions": 2,
+      "exposure": 0.5,
+      "book_return_pct": 2.55,
+      "throttled_return_pct": 1.2,
+      "saved_pp": -1.36
+    },
+    {
+      "start": "2021-06-09",
+      "end": "2021-07-01",
+      "sessions": 17,
+      "exposure": 0.5,
+      "book_return_pct": 1.87,
+      "throttled_return_pct": 1.05,
+      "saved_pp": -0.81
+    },
+    {
+      "start": "2021-07-22",
+      "end": "2021-08-26",
+      "sessions": 25,
+      "exposure": 0.5,
+      "book_return_pct": -5.85,
+      "throttled_return_pct": -2.68,
+      "saved_pp": 3.18
+    },
+    {
+      "start": "2021-09-14",
+      "end": "2021-10-21",
+      "sessions": 27,
+      "exposure": 0.5,
+      "book_return_pct": -0.21,
+      "throttled_return_pct": 0.19,
+      "saved_pp": 0.4
+    },
+    {
+      "start": "2021-11-29",
+      "end": "2022-01-03",
+      "sessions": 26,
+      "exposure": 0.5,
+      "book_return_pct": 5.3,
+      "throttled_return_pct": 2.9,
+      "saved_pp": -2.39
+    },
+    {
+      "start": "2022-03-08",
+      "end": "2022-03-23",
+      "sessions": 11,
+      "exposure": 0.5,
+      "book_return_pct": 4.61,
+      "throttled_return_pct": 2.33,
+      "saved_pp": -2.28
+    },
+    {
+      "start": "2022-04-26",
+      "end": "2022-05-11",
+      "sessions": 11,
+      "exposure": 0.5,
+      "book_return_pct": -10.85,
+      "throttled_return_pct": -5.51,
+      "saved_pp": 5.34
+    },
+    {
+      "start": "2022-07-29",
+      "end": "2022-12-15",
+      "sessions": 94,
+      "exposure": 0.5,
+      "book_return_pct": 14.34,
+      "throttled_return_pct": 8.19,
+      "saved_pp": -6.14
+    },
+    {
+      "start": "2023-01-13",
+      "end": "2023-02-15",
+      "sessions": 23,
+      "exposure": 0.5,
+      "book_return_pct": 0.61,
+      "throttled_return_pct": 0.55,
+      "saved_pp": -0.06
+    },
+    {
+      "start": "2023-05-04",
+      "end": "2023-06-22",
+      "sessions": 36,
+      "exposure": 0.5,
+      "book_return_pct": 11.27,
+      "throttled_return_pct": 5.89,
+      "saved_pp": -5.38
+    },
+    {
+      "start": "2023-11-06",
+      "end": "2023-11-17",
+      "sessions": 10,
+      "exposure": 0.5,
+      "book_return_pct": 3.63,
+      "throttled_return_pct": 1.83,
+      "saved_pp": -1.8
+    },
+    {
+      "start": "2023-12-12",
+      "end": "2024-03-13",
+      "sessions": 65,
+      "exposure": 0.5,
+      "book_return_pct": 0.83,
+      "throttled_return_pct": 1.29,
+      "saved_pp": 0.47
+    },
+    {
+      "start": "2024-11-06",
+      "end": "2024-12-03",
+      "sessions": 18,
+      "exposure": 0.5,
+      "book_return_pct": 0.58,
+      "throttled_return_pct": 0.46,
+      "saved_pp": -0.12
+    },
+    {
+      "start": "2025-01-03",
+      "end": "2025-01-17",
+      "sessions": 11,
+      "exposure": 0.5,
+      "book_return_pct": -7.56,
+      "throttled_return_pct": -3.76,
+      "saved_pp": 3.8
+    },
+    {
+      "start": "2025-01-29",
+      "end": "2025-03-03",
+      "sessions": 24,
+      "exposure": 0.5,
+      "book_return_pct": -6.93,
+      "throttled_return_pct": -3.25,
+      "saved_pp": 3.69
+    },
+    {
+      "start": "2025-04-24",
+      "end": "2025-05-21",
+      "sessions": 19,
+      "exposure": 0.5,
+      "book_return_pct": -2.69,
+      "throttled_return_pct": -1.19,
+      "saved_pp": 1.5
+    },
+    {
+      "start": "2025-08-13",
+      "end": "2025-09-15",
+      "sessions": 22,
+      "exposure": 0.5,
+      "book_return_pct": 5.19,
+      "throttled_return_pct": 2.78,
+      "saved_pp": -2.42
+    },
+    {
+      "start": "2026-05-13",
+      "end": "2026-06-08",
+      "sessions": 18,
+      "exposure": 0.5,
+      "book_return_pct": -2.17,
+      "throttled_return_pct": -0.95,
+      "saved_pp": 1.22
+    }
+  ],
+  "yearly": [
+    {
+      "year": 2017,
+      "book_pct": 54.87,
+      "throttled_pct": 54.87,
+      "sessions": 248,
+      "throttled_sessions": 0,
+      "exposure_avg": 1.0,
+      "diff_pp": 0.0,
+      "throttled_share_pct": 0.0
+    },
+    {
+      "year": 2018,
+      "book_pct": -15.36,
+      "throttled_pct": -15.36,
+      "sessions": 246,
+      "throttled_sessions": 0,
+      "exposure_avg": 1.0,
+      "diff_pp": 0.0,
+      "throttled_share_pct": 0.0
+    },
+    {
+      "year": 2019,
+      "book_pct": 25.82,
+      "throttled_pct": 25.84,
+      "sessions": 245,
+      "throttled_sessions": 19,
+      "exposure_avg": 0.961,
+      "diff_pp": 0.02,
+      "throttled_share_pct": 7.8
+    },
+    {
+      "year": 2020,
+      "book_pct": 63.62,
+      "throttled_pct": 63.62,
+      "sessions": 252,
+      "throttled_sessions": 0,
+      "exposure_avg": 1.0,
+      "diff_pp": 0.0,
+      "throttled_share_pct": 0.0
+    },
+    {
+      "year": 2021,
+      "book_pct": 42.32,
+      "throttled_pct": 41.35,
+      "sessions": 248,
+      "throttled_sessions": 96,
+      "exposure_avg": 0.806,
+      "diff_pp": -0.97,
+      "throttled_share_pct": 38.7
+    },
+    {
+      "year": 2022,
+      "book_pct": 12.35,
+      "throttled_pct": 9.32,
+      "sessions": 248,
+      "throttled_sessions": 117,
+      "exposure_avg": 0.764,
+      "diff_pp": -3.03,
+      "throttled_share_pct": 47.2
+    },
+    {
+      "year": 2023,
+      "book_pct": 39.33,
+      "throttled_pct": 28.03,
+      "sessions": 246,
+      "throttled_sessions": 82,
+      "exposure_avg": 0.833,
+      "diff_pp": -11.3,
+      "throttled_share_pct": 33.3
+    },
+    {
+      "year": 2024,
+      "book_pct": 19.43,
+      "throttled_pct": 21.28,
+      "sessions": 249,
+      "throttled_sessions": 70,
+      "exposure_avg": 0.859,
+      "diff_pp": 1.85,
+      "throttled_share_pct": 28.1
+    },
+    {
+      "year": 2025,
+      "book_pct": -13.37,
+      "throttled_pct": -7.35,
+      "sessions": 249,
+      "throttled_sessions": 76,
+      "exposure_avg": 0.847,
+      "diff_pp": 6.02,
+      "throttled_share_pct": 30.5
+    },
+    {
+      "year": 2026,
+      "book_pct": -6.0,
+      "throttled_pct": -4.92,
+      "sessions": 138,
+      "throttled_sessions": 18,
+      "exposure_avg": 0.935,
+      "diff_pp": 1.08,
+      "throttled_share_pct": 13.0
+    }
+  ]
+}

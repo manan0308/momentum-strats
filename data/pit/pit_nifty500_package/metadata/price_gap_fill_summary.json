@@ -1,0 +1,12 @@
+{
+  "coverage_status_counts_after": {
+    "non_tradable_placeholder": 9,
+    "ok": 1250,
+    "partial_history": 21,
+    "prelisting_interval": 1
+  },
+  "symbols_still_unfilled": 0,
+  "symbols_with_nse_rows": 620,
+  "symbols_with_yfinance_fallback": 0,
+  "target_symbols": 620
+}

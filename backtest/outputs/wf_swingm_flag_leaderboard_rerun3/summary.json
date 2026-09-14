@@ -1,0 +1,193 @@
+{
+  "strategy": "swing_method_flag_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2017-01-02",
+  "end": "2026-07-24",
+  "universe": "pit_nifty500;turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "event-swing",
+  "n_trades": 612,
+  "win_rate_pct": 36.93,
+  "profit_factor": 0.952,
+  "exposure_avg": 0.5411,
+  "n_folds": 10,
+  "grid": "pole_ret=0.15,0.20;flag_range=0.08,0.10",
+  "select_by": "sharpe",
+  "train_start": "2014-01-01",
+  "first_test_start": "2017-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2017-01-01",
+      "pole_ret": 0.15,
+      "flag_range": 0.1
+    },
+    {
+      "fold": 2,
+      "test_start": "2018-01-01",
+      "pole_ret": 0.15,
+      "flag_range": 0.1
+    },
+    {
+      "fold": 3,
+      "test_start": "2019-01-01",
+      "pole_ret": 0.15,
+      "flag_range": 0.1
+    },
+    {
+      "fold": 4,
+      "test_start": "2020-01-01",
+      "pole_ret": 0.15,
+      "flag_range": 0.1
+    },
+    {
+      "fold": 5,
+      "test_start": "2021-01-01",
+      "pole_ret": 0.15,
+      "flag_range": 0.1
+    },
+    {
+      "fold": 6,
+      "test_start": "2022-01-01",
+      "pole_ret": 0.2,
+      "flag_range": 0.1
+    },
+    {
+      "fold": 7,
+      "test_start": "2023-01-01",
+      "pole_ret": 0.2,
+      "flag_range": 0.1
+    },
+    {
+      "fold": 8,
+      "test_start": "2024-01-01",
+      "pole_ret": 0.2,
+      "flag_range": 0.1
+    },
+    {
+      "fold": 9,
+      "test_start": "2025-01-01",
+      "pole_ret": 0.2,
+      "flag_range": 0.1
+    },
+    {
+      "fold": 10,
+      "test_start": "2026-01-01",
+      "pole_ret": 0.2,
+      "flag_range": 0.1
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 2,
+    "pole_ret_values": [
+      0.15,
+      0.2
+    ],
+    "flag_range_values": [
+      0.1
+    ]
+  },
+  "oos_fold_returns_pct": [
+    26.14,
+    -19.33,
+    -5.03,
+    -3.15,
+    8.43,
+    -2.84,
+    39.7,
+    -6.59,
+    -17.35,
+    -2.09
+  ],
+  "oos_fold_hit_rate_pct": 30.0,
+  "cagr_pct": 0.4242,
+  "sharpe": 0.103,
+  "sortino": 0.1352,
+  "max_drawdown_pct": -43.2556,
+  "calmar": 0.0098,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 2.9593,
+    "sharpe": 0.2749,
+    "sortino": 0.3592,
+    "max_drawdown_pct": -30.8411,
+    "calmar": 0.096
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "pole_ret": 0.2,
+      "flag_range": 0.1
+    },
+    "start": "2014-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": 2.0813,
+    "sharpe": 0.227,
+    "sortino": 0.3071,
+    "max_drawdown_pct": -44.6707,
+    "calmar": 0.0466
+  },
+  "family": "swing_methods",
+  "method": "flag",
+  "method_number": 4,
+  "source": "strategies/swing_methods/strat_flag.py",
+  "signal_source": "imported, not transcribed \u2014 build() is the original function",
+  "mode_note": "event replay on entry/exit signal panels: signal at t close, fill at t+1 open, 10 equal-weight 10% slots, candidates ranked by score, member gates new entries only",
+  "slots": 10,
+  "slot_weight": 0.1,
+  "simulator": "port of strategies/swing_methods/sim.py::portfolio_sim",
+  "simulator_equivalence_check": {
+    "window": "2014-01-01..2026-07-24",
+    "params": {
+      "pole_ret": 0.15,
+      "flag_range": 0.08
+    },
+    "reference_total_return_pct": 6.1718,
+    "port_total_return_pct": 6.1718,
+    "max_abs_nav_gap": 0.0,
+    "reference_trades": 789,
+    "port_trades": 789,
+    "passed": true
+  },
+  "costs": {
+    "profile": "leaderboard",
+    "cost_model": "groww",
+    "slippage_bps": 5.0,
+    "note": "Groww itemised delivery costs on real rupee order values plus 5 bps slippage \u2014 the leaderboard's convention",
+    "round_trip_bps_at_1lakh": 29.33
+  },
+  "sector_map": null,
+  "entry_signals_built": {
+    "pole_ret0.15_flag_range0.08": 2500,
+    "pole_ret0.15_flag_range0.1": 4939,
+    "pole_ret0.2_flag_range0.08": 996,
+    "pole_ret0.2_flag_range0.1": 2217
+  },
+  "cache": {
+    "signal_panels_built": 4,
+    "reused": 50
+  },
+  "published_full_period_pit_cagr_pct": 1.0,
+  "published_note": "strategies/swing_methods/out/REPORT.md, full-period PIT 2014-2026 at default parameters and 0.2%/side \u2014 in-sample, no selection protocol",
+  "blind_trade_stats": {
+    "n_trades": 612,
+    "trades_per_year": 64.0,
+    "win_rate_pct": 36.93,
+    "avg_net_return_pct": -0.238,
+    "median_net_return_pct": -3.747,
+    "profit_factor": 0.952,
+    "avg_hold_sessions": 19.3,
+    "exit_reason_pct": {
+      "signal": 100.0
+    },
+    "exposure_avg": 0.5411
+  }
+}

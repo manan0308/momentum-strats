@@ -1,0 +1,30 @@
+# wf_swing_breakout
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest
+# argv: python3 -u wf_fable_swings.py --sleeve breakout --out outputs/wf_swing_breakout_rerun3
+# started: 2026-08-02T03:56:31+00:00
+
+loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+building breakout panels over 1023 symbols
+  breadth (share above EMA200): min 0.02 median 0.57 max 0.97
+8 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests, objective sharpe)
+  fold 1/10 [2017-01-01..2017-12-31]: chose hh_lookback40_vol_mult1.5_r3 (train sharpe 0.89) -> OOS +42.7%
+  fold 2/10 [2018-01-01..2018-12-31]: chose hh_lookback40_vol_mult1.5_r3 (train sharpe 1.04) -> OOS -39.0%
+  fold 3/10 [2019-01-01..2019-12-31]: chose hh_lookback60_vol_mult2_r3 (train sharpe 0.48) -> OOS +8.4%
+  fold 4/10 [2020-01-01..2020-12-31]: chose hh_lookback60_vol_mult2_r3 (train sharpe 0.49) -> OOS -1.9%
+  fold 5/10 [2021-01-01..2021-12-31]: chose hh_lookback40_vol_mult1.5_r3 (train sharpe 0.53) -> OOS +47.2%
+  fold 6/10 [2022-01-01..2022-12-31]: chose hh_lookback40_vol_mult1.5_r3 (train sharpe 0.74) -> OOS -23.9%
+  fold 7/10 [2023-01-01..2023-12-31]: chose hh_lookback40_vol_mult1.5_r3 (train sharpe 0.59) -> OOS +37.5%
+  fold 8/10 [2024-01-01..2024-12-31]: chose hh_lookback40_vol_mult1.5_r3 (train sharpe 0.76) -> OOS +5.1%
+  fold 9/10 [2025-01-01..2025-12-31]: chose hh_lookback40_vol_mult1.5_r3 (train sharpe 0.74) -> OOS -30.0%
+  fold 10/10 [2026-01-01..2026-07-24]: chose hh_lookback40_vol_mult1.5_r3 (train sharpe 0.55) -> OOS -18.1%
+hindsight reference: best single parameter set over the whole span
+  hh_lookback40_vol_mult1.5_r3: CAGR 8.3824%  Sharpe 0.4904  MaxDD -50.943%
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR -1.57%  Sharpe 0.04  MaxDD -54.1%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR -0.08%  Sharpe 0.11  MaxDD -54.1%
+wrote outputs/wf_swing_breakout_rerun3  (3297s)
+
+blind signal quality (32304 candidate plans): win 38.78%  avg net 1.188%  avg net R 0.144  PF 1.231
+total 3309s

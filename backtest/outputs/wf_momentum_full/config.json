@@ -1,0 +1,109 @@
+{
+  "argv": [
+    "--grid",
+    "lookback=63,126,252;top_n=10,15,25",
+    "--start",
+    "2020-06-01",
+    "--end",
+    "2026-07-24",
+    "--train-years",
+    "2",
+    "--test-months",
+    "6",
+    "--pit",
+    "--out",
+    "outputs/wf_momentum_full"
+  ],
+  "folds": [
+    {
+      "fold": 1,
+      "train_start": "2020-06-01",
+      "test_start": "2022-06-01",
+      "test_end": "2022-12-01",
+      "chosen_lookback": 252,
+      "chosen_top_n": 15,
+      "train_sharpe": 2.049,
+      "oos_return_pct": 16.48
+    },
+    {
+      "fold": 2,
+      "train_start": "2020-06-01",
+      "test_start": "2022-12-01",
+      "test_end": "2023-06-01",
+      "chosen_lookback": 63,
+      "chosen_top_n": 10,
+      "train_sharpe": 1.73,
+      "oos_return_pct": -8.71
+    },
+    {
+      "fold": 3,
+      "train_start": "2020-06-01",
+      "test_start": "2023-06-01",
+      "test_end": "2023-12-01",
+      "chosen_lookback": 63,
+      "chosen_top_n": 25,
+      "train_sharpe": 1.399,
+      "oos_return_pct": 30.0
+    },
+    {
+      "fold": 4,
+      "train_start": "2020-06-01",
+      "test_start": "2023-12-01",
+      "test_end": "2024-06-01",
+      "chosen_lookback": 252,
+      "chosen_top_n": 10,
+      "train_sharpe": 1.838,
+      "oos_return_pct": 29.42
+    },
+    {
+      "fold": 5,
+      "train_start": "2020-06-01",
+      "test_start": "2024-06-01",
+      "test_end": "2024-12-01",
+      "chosen_lookback": 252,
+      "chosen_top_n": 10,
+      "train_sharpe": 1.868,
+      "oos_return_pct": -13.82
+    },
+    {
+      "fold": 6,
+      "train_start": "2020-06-01",
+      "test_start": "2024-12-01",
+      "test_end": "2025-06-01",
+      "chosen_lookback": 252,
+      "chosen_top_n": 10,
+      "train_sharpe": 1.554,
+      "oos_return_pct": -18.54
+    },
+    {
+      "fold": 7,
+      "train_start": "2020-06-01",
+      "test_start": "2025-06-01",
+      "test_end": "2025-12-01",
+      "chosen_lookback": 252,
+      "chosen_top_n": 25,
+      "train_sharpe": 1.272,
+      "oos_return_pct": -10.08
+    },
+    {
+      "fold": 8,
+      "train_start": "2020-06-01",
+      "test_start": "2025-12-01",
+      "test_end": "2026-06-01",
+      "chosen_lookback": 252,
+      "chosen_top_n": 25,
+      "train_sharpe": 1.159,
+      "oos_return_pct": 12.23
+    },
+    {
+      "fold": 9,
+      "train_start": "2020-06-01",
+      "test_start": "2026-06-01",
+      "test_end": "2026-07-25",
+      "chosen_lookback": 252,
+      "chosen_top_n": 25,
+      "train_sharpe": 1.184,
+      "oos_return_pct": -2.59
+    }
+  ]
+}

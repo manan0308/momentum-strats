@@ -1,0 +1,209 @@
+{
+  "strategy": "momentum_allmarket_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2018-01-01",
+  "end": "2026-07-24",
+  "universe": "all_market_top1000(top500+501_750+751_1000);turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/db/all_market_adjusted.parquet",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "monthly",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 9,
+  "grid": "lookback=63,126,252;top_n=10,15,25",
+  "select_by": "sharpe",
+  "train_start": "2016-01-01",
+  "first_test_start": "2018-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2018-01-01",
+      "lookback": 63,
+      "top_n": 10
+    },
+    {
+      "fold": 2,
+      "test_start": "2019-01-01",
+      "lookback": 63,
+      "top_n": 10
+    },
+    {
+      "fold": 3,
+      "test_start": "2020-01-01",
+      "lookback": 63,
+      "top_n": 10
+    },
+    {
+      "fold": 4,
+      "test_start": "2021-01-01",
+      "lookback": 252,
+      "top_n": 10
+    },
+    {
+      "fold": 5,
+      "test_start": "2022-01-01",
+      "lookback": 252,
+      "top_n": 10
+    },
+    {
+      "fold": 6,
+      "test_start": "2023-01-01",
+      "lookback": 252,
+      "top_n": 25
+    },
+    {
+      "fold": 7,
+      "test_start": "2024-01-01",
+      "lookback": 252,
+      "top_n": 25
+    },
+    {
+      "fold": 8,
+      "test_start": "2025-01-01",
+      "lookback": 252,
+      "top_n": 25
+    },
+    {
+      "fold": 9,
+      "test_start": "2026-01-01",
+      "lookback": 252,
+      "top_n": 10
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 3,
+    "lookback_values": [
+      252,
+      63
+    ],
+    "top_n_values": [
+      10,
+      25
+    ]
+  },
+  "oos_fold_returns_pct": [
+    0.24,
+    -23.41,
+    12.38,
+    107.3,
+    -39.97,
+    79.83,
+    21.82,
+    -5.39,
+    8.34
+  ],
+  "oos_fold_hit_rate_pct": 66.7,
+  "cagr_pct": 10.8306,
+  "sharpe": 0.526,
+  "sortino": 0.7146,
+  "max_drawdown_pct": -65.3726,
+  "calmar": 0.1657,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 24.5161,
+    "sharpe": 0.997,
+    "sortino": 1.36,
+    "max_drawdown_pct": -47.7534,
+    "calmar": 0.5134
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "lookback": 252,
+      "top_n": 25
+    },
+    "start": "2016-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": 19.9864,
+    "sharpe": 0.9021,
+    "sortino": 1.2133,
+    "max_drawdown_pct": -61.2912,
+    "calmar": 0.3261
+  },
+  "family": "momentum",
+  "universe_name": "top1000",
+  "universe_bands": [
+    "top500",
+    "501_750",
+    "751_1000"
+  ],
+  "eligible_names_median_by_year": {
+    "2016": 711,
+    "2017": 886,
+    "2018": 837,
+    "2019": 656,
+    "2020": 725,
+    "2021": 992,
+    "2022": 994,
+    "2023": 995,
+    "2024": 994,
+    "2025": 994,
+    "2026": 994
+  },
+  "band_median_turnover_cr_by_year": {
+    "2016": {
+      "top500": 8.57,
+      "501_750": 0.85,
+      "751_1000": 0.31
+    },
+    "2017": {
+      "top500": 16.06,
+      "501_750": 1.66,
+      "751_1000": 0.59
+    },
+    "2018": {
+      "top500": 16.7,
+      "501_750": 1.33,
+      "751_1000": 0.44
+    },
+    "2019": {
+      "top500": 10.54,
+      "501_750": 0.68,
+      "751_1000": 0.21
+    },
+    "2020": {
+      "top500": 15.85,
+      "501_750": 1.16,
+      "751_1000": 0.29
+    },
+    "2021": {
+      "top500": 34.02,
+      "501_750": 4.07,
+      "751_1000": 1.43
+    },
+    "2022": {
+      "top500": 34.34,
+      "501_750": 4.32,
+      "751_1000": 1.63
+    },
+    "2023": {
+      "top500": 49.36,
+      "501_750": 7.09,
+      "751_1000": 3.04
+    },
+    "2024": {
+      "top500": 88.06,
+      "501_750": 13.32,
+      "751_1000": 5.7
+    },
+    "2025": {
+      "top500": 74.14,
+      "501_750": 12.09,
+      "751_1000": 5.12
+    },
+    "2026": {
+      "top500": 101.62,
+      "501_750": 15.65,
+      "751_1000": 6.96
+    }
+  }
+}

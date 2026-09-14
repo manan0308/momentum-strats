@@ -1,0 +1,32 @@
+# wf_dma_ladder_lowvol
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest
+# argv: python3 wf_classical_overlays.py --study dma --book mom_lowvol --out outputs/wf_dma_ladder_lowvol_rerun3
+# started: 2026-08-02T03:52:12+00:00
+
+loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+  base book (pinned): mom_lowvol: 12-1 momentum inside the median low-volatility half, top 8
+  index SMA(50): risk-on 69.3% of sessions
+  index SMA(100): risk-on 69.4% of sessions
+  index SMA(200): risk-on 75.8% of sessions
+10 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests, objective sharpe)
+    computing stock SMA(50) frame ...
+    computing stock SMA(100) frame ...
+    computing stock SMA(200) frame ...
+  fold 1/10 [2017-01-01..2017-12-31]: chose both_ma200 (train sharpe 1.73) -> OOS +52.5%
+  fold 2/10 [2018-01-01..2018-12-31]: chose index_ma200 (train sharpe 2.19) -> OOS -6.6%
+  fold 3/10 [2019-01-01..2019-12-31]: chose index_ma200 (train sharpe 1.75) -> OOS -5.9%
+  fold 4/10 [2020-01-01..2020-12-31]: chose nogate (train sharpe 1.47) -> OOS +36.0%
+  fold 5/10 [2021-01-01..2021-12-31]: chose index_ma200 (train sharpe 1.56) -> OOS +91.7%
+  fold 6/10 [2022-01-01..2022-12-31]: chose index_ma200 (train sharpe 1.78) -> OOS -0.3%
+  fold 7/10 [2023-01-01..2023-12-31]: chose both_ma100 (train sharpe 1.66) -> OOS +21.1%
+  fold 8/10 [2024-01-01..2024-12-31]: chose both_ma200 (train sharpe 1.69) -> OOS +38.6%
+  fold 9/10 [2025-01-01..2025-12-31]: chose both_ma200 (train sharpe 1.71) -> OOS +7.3%
+  fold 10/10 [2026-01-01..2026-07-24]: chose both_ma100 (train sharpe 1.61) -> OOS +0.0%
+hindsight reference: best single parameter set over the whole span
+  both_ma100: CAGR 26.7147%  Sharpe 1.5096  MaxDD -20.3518%
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR 21.19%  Sharpe 1.21  MaxDD -41.8%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 29.48%  Sharpe 1.62  MaxDD -24.0%
+wrote outputs/wf_dma_ladder_lowvol_rerun3  (57s)

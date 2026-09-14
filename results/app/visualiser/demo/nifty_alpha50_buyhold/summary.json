@@ -1,0 +1,18 @@
+{
+  "strategy": "NIFTY_ALPHA50_BUYHOLD_DEMO",
+  "mode": "demo",
+  "start": "2022-02-14",
+  "end": "2026-07-24",
+  "universe": "NIFTY_ALPHA50 index (single instrument)",
+  "cost_bps": 0.0,
+  "n_trades": 54,
+  "cagr_pct": 12.1707,
+  "sharpe": 0.6448,
+  "sortino": 0.866,
+  "max_drawdown_pct": 33.2937,
+  "calmar": 0.3656,
+  "win_rate_pct": 64.8148,
+  "profit_factor": 1.5423,
+  "exposure_avg": 1.0,
+  "note": "Demo run built by visualiser/make_demo.py from data/indices/NIFTY_ALPHA50.csv. Buy-and-hold of the index, zero costs; trades.csv is that exposure sliced into month-long holds at real index closes. net_r assumes a notional 5.0% initial risk per trade."
+}

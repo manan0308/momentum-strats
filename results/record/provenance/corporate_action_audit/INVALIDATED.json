@@ -1,0 +1,16 @@
+{
+  "status": "stale_do_not_publish",
+  "reason": "canonical adjusted panel rebuilt with 60 additional official corporate actions",
+  "previous_generation": {
+    "applied_actions": 2296,
+    "all_market_adjusted_sha256": "fd2eb184b8bc7a01e0e8e34449967fcbd06488a028746ba12589a7b2248e4f5b"
+  },
+  "observed_current_generation": {
+    "applied_actions": 2356,
+    "all_market_adjusted_sha256": "6f58f1957278a0172f8cf5cdba624e2d13a058c6f90a117aec69d3e1b23f0ded",
+    "data_generation_id": "20260810T062449.687895Z-c32ea3375bf1",
+    "all_market_ca_fixes_official_sha256": "82cc070a265a90354f4b998fd176e57b650af7a4b5c8cd0c52971464df5a57fe",
+    "observed_at": "2026-08-10T11:00:00+05:30"
+  },
+  "publication_gate": "regenerate this audit and rerun affected strategies before any current result is quote eligible"
+}

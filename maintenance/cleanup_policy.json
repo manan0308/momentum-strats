@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "description": "Conservative repository housekeeping. Evidence and canonical data are never cleanup targets.",
+  "delete_rebuildable": {
+    "directory_names": [
+      "__pycache__",
+      ".pytest_cache",
+      ".ruff_cache",
+      ".mypy_cache"
+    ],
+    "paths": [
+      "work/qa-venv"
+    ]
+  },
+  "quarantine_recoverable": [
+    "work/all_market_refresh_20260809",
+    "results/app/webapp/runs",
+    "results/app/webapp/compare",
+    "data/94-26 backtest data/top1500_94_26",
+    "backtest/outputs/dropin_cpd_lite_top1500_wf",
+    "backtest/outputs/dropin_csmom_volscaled_top1500_wf",
+    "backtest/outputs/dropin_mom_lowvol_top1500",
+    "backtest/outputs/dropin_mom_lowvol_top1500_wf",
+    "backtest/outputs/wf_calm_fresh_top1500",
+    "backtest/outputs/wf_csmom_top1500",
+    "backtest/outputs/wf_momentum_top1500",
+    "backtest/outputs/wf_ram15_top1500",
+    "backtest/outputs/wf_rotate3_top1500"
+  ],
+  "preserve_required": [
+    "data/db/all_market_adjusted.parquet",
+    "data/db/all_market_pit.parquet",
+    "data/db/all_market_universes.parquet",
+    "data/db/current_generation.json",
+    "backtest/outputs",
+    "results/record",
+    "results/prior_research"
+  ],
+  "preserve_if_present": [
+    "data/bhavcopies_1994_2026.tar.zst",
+    "work/modal_downloads"
+  ],
+  "protected_path_prefixes": [
+    ".git",
+    "data/bhavcopies_1994_2026.tar.zst",
+    "data/db/generations",
+    "backtest/outputs",
+    "results/record",
+    "results/prior_research",
+    "work/modal_downloads"
+  ]
+}

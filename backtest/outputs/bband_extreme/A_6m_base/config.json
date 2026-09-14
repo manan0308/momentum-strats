@@ -1,0 +1,6 @@
+{
+  "part": "A",
+  "window": "6m",
+  "note": "weather, not climate",
+  "spec": "ma55w sd3.7 stop20% trend34w 25x4% size=original"
+}

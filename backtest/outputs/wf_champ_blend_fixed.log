@@ -1,0 +1,24 @@
+loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+19 fixed blends over 2017-01-02 -> 2026-07-24 (in-sample by construction; diagnostic only)
+          eq0.5_gold: CAGR  24.30%  Sharpe 1.731  MaxDD  -22.0%
+        eq0.5_silver: CAGR  25.83%  Sharpe 1.459  MaxDD  -30.9%
+          eq0.5_gilt: CAGR  18.39%  Sharpe 1.486  MaxDD  -22.2%
+   eq0.5_gold_silver: CAGR  25.13%  Sharpe 1.613  MaxDD  -24.8%
+     eq0.5_gold_gilt: CAGR  21.37%  Sharpe 1.734  MaxDD  -20.6%
+        eq0.5_thirds: CAGR  22.92%  Sharpe 1.687  MaxDD  -20.6%
+          eq0.6_gold: CAGR  25.60%  Sharpe 1.712  MaxDD  -24.5%
+        eq0.6_silver: CAGR  26.89%  Sharpe 1.536  MaxDD  -27.4%
+          eq0.6_gilt: CAGR  20.75%  Sharpe 1.507  MaxDD  -24.7%
+   eq0.6_gold_silver: CAGR  26.29%  Sharpe 1.641  MaxDD  -24.5%
+     eq0.6_gold_gilt: CAGR  23.19%  Sharpe 1.676  MaxDD  -23.5%
+        eq0.6_thirds: CAGR  24.46%  Sharpe 1.666  MaxDD  -23.4%
+          eq0.7_gold: CAGR  26.81%  Sharpe 1.650  MaxDD  -27.0%
+        eq0.7_silver: CAGR  27.83%  Sharpe 1.562  MaxDD  -27.0%
+          eq0.7_gilt: CAGR  23.07%  Sharpe 1.495  MaxDD  -27.4%
+   eq0.7_gold_silver: CAGR  27.34%  Sharpe 1.618  MaxDD  -27.0%
+     eq0.7_gold_gilt: CAGR  24.94%  Sharpe 1.602  MaxDD  -26.5%
+        eq0.7_thirds: CAGR  25.93%  Sharpe 1.611  MaxDD  -26.4%
+            eq1_none: CAGR  29.84%  Sharpe 1.389  MaxDD  -35.7%
+wrote outputs/wf_champ_blend_fixed

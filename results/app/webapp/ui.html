@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Momentum Backtest Lab</title>
+<style>
+:root{
+  --bg:#F5F6F8; --card:#FFFFFF; --line:#E4E7EC; --ink:#1A1D23; --muted:#667085;
+  --accent:#4338CA; --accent-soft:#EEF0FF; --green:#0E9F6E; --red:#D92D20;
+  --radius:10px; --shadow:0 1px 2px rgba(16,24,40,.06),0 1px 3px rgba(16,24,40,.09);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  font-size:14px; line-height:1.45;
+}
+code,.num{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-variant-numeric:tabular-nums}
+header{
+  background:var(--card); border-bottom:1px solid var(--line);
+  padding:14px 22px; display:flex; align-items:baseline; gap:14px;
+  position:sticky; top:0; z-index:20;
+}
+header h1{font-size:17px;font-weight:700}
+header .sub{color:var(--muted);font-size:12.5px}
+.layout{display:grid;grid-template-columns:330px 1fr 250px;gap:14px;padding:14px 18px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:14px 16px;margin-bottom:12px}
+.card h2{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+label{display:block;font-size:12px;color:var(--muted);margin:8px 0 3px}
+select,input[type=text],input[type=number],input[type=date]{
+  width:100%;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:#fff;
+  font:inherit;font-variant-numeric:tabular-nums;
+}
+.row{display:flex;gap:8px}.row>div{flex:1}
+.slider-row{display:grid;grid-template-columns:70px 1fr 48px;align-items:center;gap:8px;margin:6px 0}
+.slider-row .pct{text-align:right}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.weightline{margin-top:8px;padding:7px 9px;background:var(--accent-soft);border-radius:6px;font-size:12.5px}
+.weightline.warn{background:#FEF3F2;color:var(--red)}
+.note{font-size:11.5px;color:var(--muted);margin-top:6px}
+.checkline{display:flex;align-items:center;gap:7px;margin-top:8px;font-size:12.5px;color:var(--ink)}
+.checkline input{accent-color:var(--accent)}
+button{
+  font:inherit;font-weight:600;border:none;border-radius:8px;cursor:pointer;
+  padding:9px 14px;background:var(--accent);color:#fff;width:100%;
+}
+button:disabled{opacity:.55;cursor:default}
+button.secondary{background:#fff;color:var(--accent);border:1px solid var(--accent);margin-top:8px}
+.status{margin-top:10px;font-size:12.5px;color:var(--muted);min-height:18px}
+.status .err{color:var(--red);white-space:pre-wrap;font-family:ui-monospace,Menlo,monospace;font-size:11px}
+.strip{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:9px 14px;min-width:118px}
+.tile .k{font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.tile .v{font-size:17px;font-weight:700;font-variant-numeric:tabular-nums;margin-top:2px}
+.tile .v.pos{color:var(--green)}.tile .v.neg{color:var(--red)}
+.tile .sub{font-size:10.5px;color:var(--muted);font-variant-numeric:tabular-nums;margin-top:1px}
+.tile .sub.pos{color:var(--green)}.tile .sub.neg{color:var(--red)}
+iframe{width:100%;height:calc(100vh - 210px);border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+.placeholder{
+  display:flex;align-items:center;justify-content:center;height:calc(100vh - 210px);
+  border:1.5px dashed var(--line);border-radius:var(--radius);color:var(--muted);text-align:center;padding:30px;
+}
+.hist{list-style:none}
+.hist li{border-bottom:1px solid var(--line);padding:8px 2px;font-size:12px;display:flex;gap:7px;align-items:flex-start}
+.hist li:last-child{border-bottom:none}
+.hist .t{cursor:pointer;flex:1}
+.hist .t:hover{color:var(--accent)}
+.hist .m{color:var(--muted);font-size:11px;margin-top:1px}
+.hist input{margin-top:2px;accent-color:var(--accent)}
+.spin{display:inline-block;width:11px;height:11px;border:2px solid var(--accent);border-top-color:transparent;border-radius:50%;animation:r .8s linear infinite;vertical-align:-1px;margin-right:5px}
+@keyframes r{to{transform:rotate(360deg)}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Momentum Backtest Lab</h1>
+  <span class="sub">runs the real engine · blends two strategies + gold / silver / gilt · everything local</span>
+  <span class="sub" id="capline" style="margin-left:auto"></span>
+</header>
+
+<div class="layout">
+  <!-- ── controls ─────────────────────────────────────────── -->
+  <div>
+    <div class="card">
+      <h2>Strategy</h2>
+      <select id="strategy"></select>
+      <div class="note" id="strategy-detail"></div>
+      <div class="row">
+        <div><label>Start</label><input type="date" id="start" value="2021-01-01"></div>
+        <div><label>End</label><input type="date" id="end"></div>
+      </div>
+      <label>Blend with (optional)</label>
+      <div class="row">
+        <div style="flex:2"><select id="strategy2"></select></div>
+        <div style="flex:0 0 74px">
+          <input type="number" id="second_weight" value="25" min="5" max="90" step="5" disabled>
+        </div>
+      </div>
+      <div class="note" id="strategy2-detail"></div>
+      <label>Rebalance frequency <span class="note" style="display:inline">(portfolio strategies)</span></label>
+      <select id="rebalance"></select>
+      <label>Universe</label>
+      <select id="universe">
+        <option value="top500">Liquidity top 500 — accurate from 1995-05-31</option>
+        <option value="top750">Liquidity top 750 — accurate from 2004-07-30</option>
+        <option value="top1000">Liquidity top 1000 — accurate from 2007-01-31</option>
+        <option value="nifty500">Official PIT Nifty 500 — from 2014-01-01</option>
+      </select>
+      <div class="note">An earlier start is refused; the engine never silently shrinks a named universe.</div>
+    </div>
+
+    <div class="card">
+      <h2>Costs &amp; execution</h2>
+      <label>Cost model</label>
+      <select id="cost_model"></select>
+      <div class="row">
+        <div><label>Flat cost (bps/side)</label><input type="number" id="cost_bps" value="10" min="0" max="500"></div>
+        <div><label>Slippage (bps/side)</label><input type="number" id="slippage_bps" value="5" min="0" max="500"></div>
+      </div>
+      <div class="row">
+        <div><label>Capital (₹)</label><input type="number" id="capital" value="1000000" step="100000"></div>
+        <div><label>Max positions</label><input type="number" id="max_positions" value="15" min="1" max="200"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Diversifier sleeves</h2>
+      <div id="sliders"></div>
+      <div class="weightline" id="weightline"></div>
+      <div class="note" id="silver-note" style="display:none">
+        Silver data starts Feb 2022 — before that its weight sits in cash
+        (tick "allow late start") or the blend starts later.</div>
+      <label>Blend rebalance</label>
+      <select id="blend_rebalance"></select>
+      <div class="checkline"><input type="checkbox" id="allow_late_start">
+        <span>Allow late start (late sleeve waits in cash)</span></div>
+    </div>
+
+    <div class="card">
+      <h2>Run</h2>
+      <label>Benchmarks <span class="note" style="display:inline">(ctrl/cmd-click to change)</span></label>
+      <select id="benchmarks" multiple size="5"></select>
+      <div class="checkline"><input type="checkbox" id="force"><span>Force rerun (ignore cache)</span></div>
+      <button id="run">Run backtest</button>
+      <div class="status" id="status"></div>
+    </div>
+  </div>
+
+  <!-- ── result ───────────────────────────────────────────── -->
+  <div>
+    <div class="strip" id="strip"></div>
+    <div class="placeholder" id="placeholder">
+      Pick a strategy, set the dials, press <b>&nbsp;Run backtest&nbsp;</b>.<br>
+      The full report appears here.
+    </div>
+    <iframe id="frame" style="display:none" title="report"></iframe>
+  </div>
+
+  <!-- ── history ──────────────────────────────────────────── -->
+  <div>
+    <div class="card">
+      <h2>Past runs</h2>
+      <ul class="hist" id="history"><li class="m">none yet</li></ul>
+      <button class="secondary" id="compare" disabled>Compare selected</button>
+    </div>
+  </div>
+</div>
+
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const DEFAULT_BENCHMARKS = ["NIFTY500", "NIFTY_MIDCAP150", "NIFTY_SMALLCAP250"];
+let META = null, POLL = null;
+
+function fmtPct(x, d=1){ return (x==null||!isFinite(x)) ? "—" : x.toFixed(d)+"%"; }
+function fmtNum(x, d=2){ return (x==null||!isFinite(x)) ? "—" : x.toFixed(d); }
+function fmtRs(x){
+  if(x==null||!isFinite(x)) return "—";
+  if(x>=1e7) return "₹"+(x/1e7).toFixed(2)+"Cr";
+  if(x>=1e5) return "₹"+(x/1e5).toFixed(1)+"L";
+  return "₹"+Math.round(x).toLocaleString("en-IN");
+}
+
+async function boot(){
+  const meta = await (await fetch("/api/meta")).json();
+  META = meta;
+  $("capline").textContent =
+    meta.missing_clis.length ? "missing CLIs: "+meta.missing_clis.join(", ") : "";
+  const strat = $("strategy"), strat2 = $("strategy2");
+  const none = document.createElement("option");
+  none.value = ""; none.textContent = "— none —";
+  strat2.appendChild(none);
+  for(const s of meta.strategies){
+    const label = s.label + (s.kind==="builtin" ? "  ·  engine" : "  ·  "+s.kind);
+    for(const el of [strat, strat2]){
+      const opt = document.createElement("option");
+      opt.value = s.id; opt.textContent = label;
+      opt.dataset.detail = s.detail || ""; opt.dataset.kind = s.kind;
+      el.appendChild(opt);
+    }
+  }
+  strat.onchange = () => {
+    const o = strat.selectedOptions[0];
+    $("strategy-detail").textContent = o ? o.dataset.detail : "";
+    syncSecond();
+  };
+  strat2.onchange = syncSecond;
+  $("second_weight").oninput = updateWeights;
+  strat.onchange();
+  fillSelect("rebalance", meta.engine.rebalance, "monthly");
+  fillSelect("blend_rebalance", meta.blend.rebalance, "monthly");
+  fillSelect("cost_model", meta.engine.cost_models.length ? meta.engine.cost_models : ["flat"],
+             meta.engine.cost_models.includes("groww") ? "groww" : null);
+  /* Broad market first, then mid and small cap: a momentum book lives or dies
+     on where it sits against the size segments, so all three are on by default
+     and listed first, where a 5-row box shows them without scrolling. */
+  const bm = $("benchmarks");
+  const ordered = DEFAULT_BENCHMARKS.filter(n => meta.benchmarks.includes(n))
+    .concat(meta.benchmarks.filter(n => !DEFAULT_BENCHMARKS.includes(n)));
+  for(const name of ordered){
+    const opt = document.createElement("option");
+    opt.value = name; opt.textContent = name;
+    if(DEFAULT_BENCHMARKS.includes(name)) opt.selected = true;
+    bm.appendChild(opt);
+  }
+  const sliders = $("sliders");
+  for(const ov of meta.overlays){
+    const row = document.createElement("div"); row.className="slider-row";
+    row.innerHTML = `<span>${ov.label}</span>
+      <input type="range" min="0" max="50" step="5" value="0" data-ov="${ov.id}">
+      <span class="pct num" id="pct-${ov.id}">0%</span>`;
+    sliders.appendChild(row);
+  }
+  sliders.oninput = updateWeights;
+  updateWeights();
+  $("end").value = new Date().toISOString().slice(0,10);
+  renderHistory(meta.history);
+}
+
+function fillSelect(id, options, preferred){
+  const el = $(id); el.innerHTML = "";
+  for(const value of options){
+    const opt = document.createElement("option");
+    opt.value = value; opt.textContent = value;
+    if(value===preferred) opt.selected = true;
+    el.appendChild(opt);
+  }
+}
+
+function overlayWeights(){
+  const out = {};
+  document.querySelectorAll("input[type=range][data-ov]").forEach(el=>{
+    const v = parseFloat(el.value);
+    document.getElementById("pct-"+el.dataset.ov).textContent = v+"%";
+    if(v>0) out[el.dataset.ov] = v;
+  });
+  return out;
+}
+
+/* The second strategy may not be the primary one, and its weight box is dead
+   weight until a strategy is actually chosen. */
+function syncSecond(){
+  const primary = $("strategy").value, strat2 = $("strategy2");
+  for(const opt of strat2.options) opt.disabled = (opt.value!=="" && opt.value===primary);
+  if(strat2.value===primary) strat2.value = "";
+  const chosen = strat2.value!=="";
+  $("second_weight").disabled = !chosen;
+  const o = strat2.selectedOptions[0];
+  $("strategy2-detail").textContent = chosen && o ? o.dataset.detail : "";
+  updateWeights();
+}
+
+function secondWeight(){
+  if($("strategy2").value==="") return 0;
+  const v = parseFloat($("second_weight").value);
+  return isFinite(v) ? v : 0;
+}
+
+function updateWeights(){
+  const sleeves = Object.values(overlayWeights()).reduce((a,b)=>a+b,0);
+  const second = secondWeight();
+  const primary = 100 - sleeves - second;
+  const line = $("weightline");
+  line.classList.toggle("warn", primary<=0);
+  const parts = [`Strategy <b class="num">${primary.toFixed(0)}%</b>`];
+  if(second>0) parts.push(`Second <b class="num">${second.toFixed(0)}%</b>`);
+  parts.push(`sleeves <b class="num">${sleeves.toFixed(0)}%</b>`);
+  line.innerHTML = parts.join("&nbsp;·&nbsp;");
+  $("silver-note").style.display = (overlayWeights().SILVER>0) ? "block" : "none";
+}
+
+function config(){
+  /* Deselecting every index is a deliberate "no benchmark"; an empty string
+     would instead let the server fall back to its own defaults. */
+  const picked = Array.from($("benchmarks").selectedOptions).map(o=>o.value);
+  const bm = picked.length ? picked.join(",") : "none";
+  return {
+    strategy_id: $("strategy").value,
+    start: $("start").value, end: $("end").value,
+    rebalance: $("rebalance").value,
+    universe: $("universe").value,
+    capital: parseFloat($("capital").value),
+    cost_model: $("cost_model").value==="flat" ? "" : $("cost_model").value,
+    cost_bps: parseFloat($("cost_bps").value),
+    slippage_bps: parseFloat($("slippage_bps").value),
+    max_positions: parseInt($("max_positions").value,10),
+    overlays: overlayWeights(),
+    second_strategy_id: $("strategy2").value,
+    second_weight_pct: secondWeight(),
+    blend_rebalance: $("blend_rebalance").value,
+    allow_late_start: $("allow_late_start").checked,
+    benchmarks: bm, force: $("force").checked,
+  };
+}
+
+async function run(){
+  clearInterval(POLL);
+  $("run").disabled = true;
+  setStatus('<span class="spin"></span>submitting…');
+  try{
+    const res = await fetch("/api/run",{method:"POST",headers:{"Content-Type":"application/json"},
+                                        body:JSON.stringify(config())});
+    const job = await res.json();
+    if(!res.ok){ throw new Error(job.error||res.statusText); }
+    if(job.state==="done"){ finish(job); return; }
+    POLL = setInterval(()=>poll(job.job_id), 1500);
+    setStatus('<span class="spin"></span>running — phase: '+job.phase);
+  }catch(err){
+    $("run").disabled = false;
+    setStatus('<div class="err">'+err.message+'</div>');
+  }
+}
+
+async function poll(id){
+  const job = await (await fetch("/api/job/"+id)).json();
+  if(job.state==="done"){ clearInterval(POLL); finish(job); }
+  else if(job.state==="error"){
+    clearInterval(POLL); $("run").disabled = false;
+    const tail = (job.steps||[]).map(s=>s.stderr_tail||"").join("").slice(-1200);
+    setStatus('<div class="err">'+ (job.error||"failed") + "\n" + tail +'</div>');
+  }else{
+    setStatus('<span class="spin"></span>running — phase: '+job.phase);
+  }
+}
+
+function finish(job){
+  $("run").disabled = false;
+  setStatus(job.cached ? "served from cache ("+job.seconds+"s)" : "done in "+job.seconds+"s");
+  const m = job.metrics||{};
+  const capital = (job.config&&job.config.capital)||1000000;
+  const final = (m.final_nav!=null) ? m.final_nav*capital : null;
+  tiles([
+    ["CAGR (net)", fmtPct(m.cagr_pct), m.cagr_pct, benchmarkGap(m)],
+    ["Sharpe", fmtNum(m.sharpe), null],
+    ["Max fall", fmtPct(m.max_drawdown_pct), m.max_drawdown_pct],
+    ["₹10L became", fmtRs(final&&final/1000000*1000000), null],
+    ["Costs", fmtPct(m.total_cost_pct), null],
+  ]);
+  for(const note of job.notes||[]) {
+    $("status").innerHTML += '<div class="m" style="font-size:11px;color:var(--muted)">'+note+'</div>';
+  }
+  if(job.report_url){
+    $("placeholder").style.display = "none";
+    const frame = $("frame");
+    frame.style.display = "block";
+    frame.src = job.report_url + "?t=" + Date.now();
+  }
+  refreshHistory();
+}
+
+/* The strategy's CAGR against the primary benchmark's over the identical
+   window, as measured by the visualiser. Null whenever the run carried no
+   benchmark, so the tile simply loses its subtitle. */
+function benchmarkGap(m){
+  const name = m.primary_benchmark;
+  const bench = (m.benchmarks||{})[name];
+  const theirs = bench ? bench.cagr_pct : null;
+  if(!name || theirs==null || !isFinite(theirs) || m.cagr_pct==null || !isFinite(m.cagr_pct))
+    return null;
+  const gap = m.cagr_pct - theirs;
+  return {text:`vs ${name} ${fmtPct(theirs)} · ${gap>=0?"+":"−"}${Math.abs(gap).toFixed(1)} pp`,
+          signed: gap};
+}
+
+function tiles(items){
+  const strip = $("strip"); strip.innerHTML = "";
+  for(const [k,v,signed,sub] of items){
+    const div = document.createElement("div"); div.className = "tile";
+    const cls = signed==null ? "" : (signed>=0 ? "pos" : "neg");
+    const subCls = sub && sub.signed!=null ? (sub.signed>=0 ? "pos" : "neg") : "";
+    div.innerHTML = `<div class="k">${k}</div><div class="v ${cls}">${v}</div>`
+      + (sub ? `<div class="sub ${subCls}">${sub.text}</div>` : "");
+    strip.appendChild(div);
+  }
+}
+
+function setStatus(html){ $("status").innerHTML = html; }
+
+async function refreshHistory(){
+  const data = await (await fetch("/api/history")).json();
+  renderHistory(data.history);
+}
+
+function renderHistory(items){
+  const ul = $("history"); ul.innerHTML = "";
+  if(!items || !items.length){ ul.innerHTML = '<li class="m">none yet</li>'; return; }
+  for(const it of items){
+    const li = document.createElement("li");
+    const m = it.metrics||{};
+    const sub = it.state==="done"
+      ? `${fmtPct(m.cagr_pct)} CAGR · ${fmtPct(m.max_drawdown_pct)} DD`
+      : it.state;
+    li.innerHTML = `<input type="checkbox" value="${it.job_id}" ${it.state!=="done"?"disabled":""}>
+      <div class="t"><div>${it.summary||it.job_id.slice(0,10)}</div>
+      <div class="m num">${sub}</div></div>`;
+    li.querySelector(".t").onclick = async () => {
+      const job = await (await fetch("/api/job/"+it.job_id)).json();
+      if(job.state==="done") finish(job);
+    };
+    ul.appendChild(li);
+  }
+  ul.onchange = () => {
+    $("compare").disabled =
+      document.querySelectorAll("#history input:checked").length < 2;
+  };
+}
+
+async function compareRuns(){
+  const ids = Array.from(document.querySelectorAll("#history input:checked")).map(el=>el.value);
+  setStatus('<span class="spin"></span>comparing…');
+  try{
+    const res = await fetch("/api/compare",{method:"POST",
+      headers:{"Content-Type":"application/json"}, body:JSON.stringify({job_ids:ids})});
+    const out = await res.json();
+    if(!res.ok) throw new Error(out.error||res.statusText);
+    $("placeholder").style.display = "none";
+    const frame = $("frame");
+    frame.style.display = "block";
+    frame.src = out.url + "?t=" + Date.now();
+    setStatus("comparison ready");
+  }catch(err){ setStatus('<div class="err">'+err.message+'</div>'); }
+}
+
+$("run").onclick = run;
+$("compare").onclick = compareRuns;
+boot();
+</script>
+</body>
+</html>

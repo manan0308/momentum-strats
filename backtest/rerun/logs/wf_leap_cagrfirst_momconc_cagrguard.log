@@ -1,0 +1,26 @@
+# wf_leap_cagrfirst_momconc_cagrguard
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest
+# argv: python3 leap_cagrfirst/run_leap.py --family momentum --objective cagr_guard --grid lookback=63,126,252;top_n=5,8,10,15,25 --out outputs/wf_leap_cagrfirst_momconc_cagrguard_rerun3
+# started: 2026-08-01T20:30:44+00:00
+
+loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+15 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests, objective cagr_guard)
+  fold 1/10 [2017-01-01..2017-12-31]: chose lb63_n5 (train cagr_guard 45.51) -> OOS +59.0%
+  fold 2/10 [2018-01-01..2018-12-31]: chose lb126_n8 (train cagr_guard 57.97) -> OOS -32.2%
+  fold 3/10 [2019-01-01..2019-12-31]: chose lb63_n5 (train cagr_guard 36.47) -> OOS -3.8%
+  fold 4/10 [2020-01-01..2020-12-31]: chose lb252_n5 (train cagr_guard 24.63) -> OOS +71.4%
+  fold 5/10 [2021-01-01..2021-12-31]: chose lb252_n5 (train cagr_guard 1.07) -> OOS +92.9%
+  fold 6/10 [2022-01-01..2022-12-31]: chose lb252_n8 (train cagr_guard 1.29) -> OOS -3.2%
+  fold 7/10 [2023-01-01..2023-12-31]: chose lb252_n10 (train cagr_guard 1.18) -> OOS +96.4%
+  fold 8/10 [2024-01-01..2024-12-31]: chose lb252_n10 (train cagr_guard 1.31) -> OOS +2.8%
+  fold 9/10 [2025-01-01..2025-12-31]: chose lb252_n10 (train cagr_guard 1.26) -> OOS +0.9%
+  fold 10/10 [2026-01-01..2026-07-24]: chose lb252_n10 (train cagr_guard 1.09) -> OOS +17.4%
+hindsight reference: best single parameter set over the whole span
+  lb252_n10: CAGR 28.3767%  Sharpe 1.0722  MaxDD -48.5585%
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR 24.21%  Sharpe 0.94  MaxDD -57.6%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 39.29%  Sharpe 1.37  MaxDD -31.9%
+wrote outputs/wf_leap_cagrfirst_momconc_cagrguard_rerun3  (135s)
+blind books were 90.9% invested on average; idle cash earned 0%/yr

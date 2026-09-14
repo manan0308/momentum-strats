@@ -1,0 +1,28 @@
+# wf_weighting_overlays
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest
+# argv: python3 wf_weighting_overlays.py --out outputs/wf_weighting_overlays_rerun3
+# started: 2026-08-02T04:43:22+00:00
+
+weighting overlays: 5 combos -> ['equal_weight_r3_b15', 'rank_tilt_f0.05_c0.15_r3_b15', 'score_tilt_f0.05_c0.15_r3_b15', 'inv_vol_f0.05_c0.15_r3_b15', 'score_inv_vol_f0.05_c0.15_r3_b15']
+loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+  verified the book is unchanged by every scheme on 37 rebalances
+5 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests, objective sharpe)
+  fold 1/10 [2017-01-01..2017-12-31]: chose inv_vol_f0.05_c0.15_r3_b15 (train sharpe 1.80) -> OOS +42.8%
+  fold 2/10 [2018-01-01..2018-12-31]: chose inv_vol_f0.05_c0.15_r3_b15 (train sharpe 2.24) -> OOS -20.6%
+  fold 3/10 [2019-01-01..2019-12-31]: chose inv_vol_f0.05_c0.15_r3_b15 (train sharpe 1.62) -> OOS +13.9%
+  fold 4/10 [2020-01-01..2020-12-31]: chose inv_vol_f0.05_c0.15_r3_b15 (train sharpe 1.55) -> OOS +28.7%
+  fold 5/10 [2021-01-01..2021-12-31]: chose score_inv_vol_f0.05_c0.15_r3_b15 (train sharpe 1.39) -> OOS +76.5%
+  fold 6/10 [2022-01-01..2022-12-31]: chose score_tilt_f0.05_c0.15_r3_b15 (train sharpe 1.59) -> OOS +0.1%
+  fold 7/10 [2023-01-01..2023-12-31]: chose score_inv_vol_f0.05_c0.15_r3_b15 (train sharpe 1.41) -> OOS +47.0%
+  fold 8/10 [2024-01-01..2024-12-31]: chose score_inv_vol_f0.05_c0.15_r3_b15 (train sharpe 1.53) -> OOS +7.7%
+  fold 9/10 [2025-01-01..2025-12-31]: chose inv_vol_f0.05_c0.15_r3_b15 (train sharpe 1.47) -> OOS +12.9%
+  fold 10/10 [2026-01-01..2026-07-24]: chose inv_vol_f0.05_c0.15_r3_b15 (train sharpe 1.34) -> OOS +2.1%
+hindsight reference: best single parameter set over the whole span
+  inv_vol_f0.05_c0.15_r3_b15: CAGR 24.2503%  Sharpe 1.2533  MaxDD -40.9624%
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR 19.19%  Sharpe 1.04  MaxDD -41.3%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 29.39%  Sharpe 1.51  MaxDD -23.9%
+wrote outputs/wf_weighting_overlays_rerun3  (123s)
+cache: 151 cross-sections computed, 10589 reused; 151 vol rows computed, 5219 reused

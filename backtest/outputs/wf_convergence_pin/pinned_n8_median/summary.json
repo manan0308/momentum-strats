@@ -1,0 +1,39 @@
+{
+  "name": "pinned_n8_median",
+  "grid": "-",
+  "protocol": "pinned n8_median",
+  "blind": false,
+  "held_by_fold": [
+    "n8_median",
+    "n8_median",
+    "n8_median",
+    "n8_median",
+    "n8_median",
+    "n8_median",
+    "n8_median",
+    "n8_median",
+    "n8_median",
+    "n8_median"
+  ],
+  "distinct_cells": 1,
+  "oos_fold_returns_pct": [
+    54.11,
+    -0.97,
+    7.58,
+    35.96,
+    91.75,
+    16.57,
+    47.0,
+    41.48,
+    15.54,
+    8.74
+  ],
+  "folds_up": 9,
+  "cagr_pct": 30.8317,
+  "sharpe": 1.48,
+  "sortino": 2.1178,
+  "max_drawdown_pct": -38.5221,
+  "calmar": 0.8004,
+  "mean_fold_diff_vs_searched_pp": 1.71,
+  "t_vs_searched": 1.48
+}

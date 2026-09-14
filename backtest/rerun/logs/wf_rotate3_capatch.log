@@ -1,0 +1,29 @@
+# wf_rotate3_capatch
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest
+# argv: python3 wf_capatch.py --which rotate3 --out outputs/wf_rotate3_capatch_rerun3
+# started: 2026-08-02T03:49:39+00:00
+
+  refused TATASTEEL 2018-01-31: the matching 2011-01-03 step is equities_csv reporting -1.41% on a day TATASTEEL traded 680.40 -> 704.05 (+3.48%) with PREV_CLOSE unchanged in the raw NSE bhavcopy, so no action occurred; the two steps cancel to 4 decimals, making them one reference artifact rather than two events
+CA patch table: 49 factors across 27 symbols
+loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  CA patch: rescaled 48,916 bars across 27 of 27 patched symbols present in the panel
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+12 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests)
+  fold 1/10 [2017-01-01..2017-12-31]: chose k40_m5_b10 (train sharpe 1.89) -> OOS +32.5%
+  fold 2/10 [2018-01-01..2018-12-31]: chose k40_m5_b10 (train sharpe 2.08) -> OOS -14.5%
+  fold 3/10 [2019-01-01..2019-12-31]: chose k40_m5_b10 (train sharpe 1.55) -> OOS +14.5%
+  fold 4/10 [2020-01-01..2020-12-31]: chose k40_m5_b10 (train sharpe 1.54) -> OOS +54.5%
+  fold 5/10 [2021-01-01..2021-12-31]: chose k40_m5_b10 (train sharpe 1.56) -> OOS +40.5%
+  fold 6/10 [2022-01-01..2022-12-31]: chose k40_m5_b10 (train sharpe 1.61) -> OOS +13.7%
+  fold 7/10 [2023-01-01..2023-12-31]: chose k40_m5_b10 (train sharpe 1.50) -> OOS +39.8%
+  fold 8/10 [2024-01-01..2024-12-31]: chose k40_m5_b10 (train sharpe 1.54) -> OOS +12.0%
+  fold 9/10 [2025-01-01..2025-12-31]: chose k40_m5_b15 (train sharpe 1.48) -> OOS +4.8%
+  fold 10/10 [2026-01-01..2026-07-24]: chose k40_m5_b15 (train sharpe 1.34) -> OOS +2.6%
+hindsight reference: best single parameter set over the whole span
+  k40_m5_b15: CAGR 25.4214%  Sharpe 1.2625  MaxDD -39.2641%
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR 19.28%  Sharpe 1.01  MaxDD -37.6%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 26.72%  Sharpe 1.34  MaxDD -22.3%
+cache: 151 dates computed, 12576 reused
+wrote outputs/wf_rotate3_capatch_rerun3  (114s)

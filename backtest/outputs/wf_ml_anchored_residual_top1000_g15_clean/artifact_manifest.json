@@ -1,0 +1,51 @@
+{
+  "artifact_contract_version": 2,
+  "artifacts": [
+    {
+      "path": "all_curves.csv",
+      "sha256": "fef7675f18a4f3d825630a7a2c0c7fc56a16dc173a63640ef298c7357737a4eb",
+      "size_bytes": 244448
+    },
+    {
+      "path": "comparison.csv",
+      "sha256": "8bca3788ea2af41051f5cd0211788afbca09e33a7a14cf40d87797994ca0e1ce",
+      "size_bytes": 1016
+    },
+    {
+      "path": "config.json",
+      "sha256": "913585d791c496bf920e7156ffbc945ad4b8646de0633ee9ba7afa5bf7534a57",
+      "size_bytes": 2740
+    },
+    {
+      "path": "cost_sensitivity.csv",
+      "sha256": "0ae57df524520e0eefcb480d159015c0b8c12c13261f2a0d1e21331a98d084f4",
+      "size_bytes": 275
+    },
+    {
+      "path": "equity_curve.csv",
+      "sha256": "121b5927443b39231fa12d9b4667f5955747d2e641cacc6b3cd9e9dcf3e57e77",
+      "size_bytes": 69688
+    },
+    {
+      "path": "run.log",
+      "sha256": "a610b87b4360e476f87a2a6d217aa28bba5e11e7583872bdd61240c3f9085ace",
+      "size_bytes": 1405
+    },
+    {
+      "path": "summary.json",
+      "sha256": "e5248bef547f4d3b49c2a4bc8e47ec2b9dbf99865ce6dd544398b3ba31bf4cb0",
+      "size_bytes": 992
+    },
+    {
+      "path": "weights.csv",
+      "sha256": "abe02dd039a95553967855a7451144a7c84cc5fa2760e86a517c4d103c04e6ec",
+      "size_bytes": 209616
+    }
+  ],
+  "contract": "consolidated-momentum.run-artifacts",
+  "metadata": {
+    "research_label": "fold-causal, research-selected challenger; never untouched"
+  },
+  "producer": "backtest/studies/ml_anchored_residual/run.py",
+  "run_type": "study_aggregate"
+}

@@ -1,0 +1,48 @@
+{
+  "artifact_contract_version": 2,
+  "artifacts": [
+    {
+      "path": "attribution.csv",
+      "sha256": "bdea450bd8d0319c82008f8e9c887e794f5391c6a00a8da1b3dc9cd6c354dfe9",
+      "size_bytes": 1380
+    },
+    {
+      "path": "components.csv",
+      "sha256": "ff509353fff0268ea96ccce90b12fa74ee8e1d8b1fef3e1258eaacee01ba7716",
+      "size_bytes": 412885
+    },
+    {
+      "path": "config.json",
+      "sha256": "d8504640f15c7edb1925d6b3149ec3b595488e14040943c3b45f7126fd903ac4",
+      "size_bytes": 3652
+    },
+    {
+      "path": "equity_curve.csv",
+      "sha256": "794a2816defcdb663e7b97dc81ee8f37e5966bebdc851146ed3f9853d65ebdbb",
+      "size_bytes": 172797
+    },
+    {
+      "path": "summary.json",
+      "sha256": "ab5760c403692ea3e0435d3d8db27aad7cf9fa977937102cae8c0456107cb876",
+      "size_bytes": 5818
+    },
+    {
+      "path": "yearly_returns.csv",
+      "sha256": "2d902a8267745a595daeacb564995f37f79b4c9e57fde70db1a34975980d5123",
+      "size_bytes": 371
+    }
+  ],
+  "contract": "consolidated-momentum.run-artifacts",
+  "metadata": {
+    "blend_is_blind": false,
+    "blend_is_nested": false,
+    "blend_is_walkforward": false,
+    "n_components": 2,
+    "n_sessions": 3609,
+    "research_posture": "fixed research-selected comparator; not blind, nested, or walk-forward",
+    "research_posture_id": "fixed-research-selected-comparator",
+    "strategy": "combine:MOMLOWVOL@0.6+GOLD@0.4"
+  },
+  "producer": "backtest.combine.combine.write_outputs",
+  "run_type": "combine"
+}

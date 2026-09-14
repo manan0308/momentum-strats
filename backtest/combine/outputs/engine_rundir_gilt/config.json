@@ -1,0 +1,48 @@
+{
+  "argv": [
+    "combine.py",
+    "--component",
+    "MOM126:../outputs/demo_mom126_top15_pit:0.5",
+    "--component",
+    "GILT:../../data/overlays/LTGILTBEES.csv:0.5",
+    "--rebalance",
+    "weekly",
+    "--cost-bps",
+    "10",
+    "--out",
+    "outputs/engine_rundir_gilt"
+  ],
+  "rebalance": "weekly",
+  "cost_bps": 10.0,
+  "cost_convention": "cost_bps per side on traded notional (buys and sells each pay)",
+  "allow_late_start": false,
+  "late_start_treatment": "weight held in cash at 0% until the series begins; the cash->asset conversion pays cost_bps once",
+  "calendar": "/Users/mananagarwal/Desktop/consolidated momentum/data/indices/NIFTY500.csv",
+  "calendar_rule": "component navs forward-filled onto reference index sessions",
+  "window_rule": "start = latest component start (or earliest with --allow-late-start); end = earliest component end",
+  "start": "2020-06-01",
+  "end": "2026-07-24",
+  "n_rebalances": 320,
+  "components": [
+    {
+      "name": "MOM126",
+      "weight": 0.5,
+      "path": "../outputs/demo_mom126_top15_pit",
+      "resolved_source": "../outputs/demo_mom126_top15_pit/equity_curve.csv",
+      "value_col": "nav",
+      "value_col_kind": "nav",
+      "series_start": "2020-06-01",
+      "series_end": "2026-07-24"
+    },
+    {
+      "name": "GILT",
+      "weight": 0.5,
+      "path": "../../data/overlays/LTGILTBEES.csv",
+      "resolved_source": "../../data/overlays/LTGILTBEES.csv",
+      "value_col": "close",
+      "value_col_kind": "ohlcv_close",
+      "series_start": "2019-10-31",
+      "series_end": "2026-07-24"
+    }
+  ]
+}

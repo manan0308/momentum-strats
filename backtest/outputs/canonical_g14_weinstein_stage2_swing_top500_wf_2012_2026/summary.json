@@ -1,0 +1,445 @@
+{
+  "artifact_contract_version": 2,
+  "benchmark": {
+    "benchmark_first_date": "2012-01-02",
+    "benchmark_partial": false,
+    "benchmark_sessions_missing": 0,
+    "cagr_pct": 13.5521,
+    "calmar": 0.3538,
+    "excess_cagr_pct": -11.1225,
+    "kind": "price_index",
+    "max_drawdown_pct": -38.3024,
+    "name": "NIFTY500",
+    "sharpe": 0.8918,
+    "sharpe_difference": -0.6122,
+    "sortino": 1.2232
+  },
+  "cache": {
+    "reused": 139,
+    "signal_lists_built": 4
+  },
+  "cagr_pct": 2.4296,
+  "calmar": 0.0727,
+  "capital": 1000000.0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "rs_lookback": 126.0,
+      "target_r": 3.0,
+      "test_start": "2012-01-01",
+      "vol_x": 1.2
+    },
+    {
+      "fold": 2,
+      "rs_lookback": 126.0,
+      "target_r": 3.0,
+      "test_start": "2013-01-01",
+      "vol_x": 1.2
+    },
+    {
+      "fold": 3,
+      "rs_lookback": 126.0,
+      "target_r": 3.0,
+      "test_start": "2014-01-01",
+      "vol_x": 1.2
+    },
+    {
+      "fold": 4,
+      "rs_lookback": 126.0,
+      "target_r": 3.0,
+      "test_start": "2015-01-01",
+      "vol_x": 1.2
+    },
+    {
+      "fold": 5,
+      "rs_lookback": 63.0,
+      "target_r": 2.0,
+      "test_start": "2016-01-01",
+      "vol_x": 1.3
+    },
+    {
+      "fold": 6,
+      "rs_lookback": 63.0,
+      "target_r": 2.0,
+      "test_start": "2017-01-01",
+      "vol_x": 1.3
+    },
+    {
+      "fold": 7,
+      "rs_lookback": 63.0,
+      "target_r": 2.0,
+      "test_start": "2018-01-01",
+      "vol_x": 1.3
+    },
+    {
+      "fold": 8,
+      "rs_lookback": 63.0,
+      "target_r": 2.0,
+      "test_start": "2019-01-01",
+      "vol_x": 1.3
+    },
+    {
+      "fold": 9,
+      "rs_lookback": 63.0,
+      "target_r": 2.0,
+      "test_start": "2020-01-01",
+      "vol_x": 1.3
+    },
+    {
+      "fold": 10,
+      "rs_lookback": 63.0,
+      "target_r": 2.0,
+      "test_start": "2021-01-01",
+      "vol_x": 1.3
+    },
+    {
+      "fold": 11,
+      "rs_lookback": 63.0,
+      "target_r": 2.0,
+      "test_start": "2022-01-01",
+      "vol_x": 1.3
+    },
+    {
+      "fold": 12,
+      "rs_lookback": 63.0,
+      "target_r": 2.0,
+      "test_start": "2023-01-01",
+      "vol_x": 1.3
+    },
+    {
+      "fold": 13,
+      "rs_lookback": 63.0,
+      "target_r": 2.0,
+      "test_start": "2024-01-01",
+      "vol_x": 1.3
+    },
+    {
+      "fold": 14,
+      "rs_lookback": 63.0,
+      "target_r": 2.0,
+      "test_start": "2025-01-01",
+      "vol_x": 1.3
+    },
+    {
+      "fold": 15,
+      "rs_lookback": 63.0,
+      "target_r": 2.0,
+      "test_start": "2026-01-01",
+      "vol_x": 1.3
+    }
+  ],
+  "continuity": "one uninterrupted OOS event book; parameters are selected by signal_date and live positions retain their entry-fold rules",
+  "cost_bps": 10.0,
+  "cost_model": "groww",
+  "data_generation_id": "20260810T062449.687895Z-c32ea3375bf1",
+  "data_generation_legacy": false,
+  "data_manifest_sha256": "6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70",
+  "data_posture": "canonical",
+  "end": "2026-07-24",
+  "execution_claim": "continuous-live",
+  "exit_policy": {
+    "engine_max_hold_days": 120,
+    "engine_max_stop_pct": 0.25,
+    "engine_stop_atr": 3.0,
+    "gap_low_stop": false,
+    "not_represented_by_engine": [
+      "SMA150 break exit"
+    ],
+    "sw_py_exit": "stop 3.0xATR, no trail, exit on SMA150 break"
+  },
+  "exposure_avg": null,
+  "extra_frame_alignment": {},
+  "family": "fable_swing",
+  "first_test_start": "2012-01-01",
+  "full_period_reference": {
+    "cagr_pct": 4.2542,
+    "calmar": 0.1839,
+    "end": "2026-07-24",
+    "invalid_candidates_excluded": [],
+    "max_drawdown_pct": -23.1323,
+    "n_invalid_candidates_excluded": 0,
+    "note": "in-sample: fixed parameters picked with full knowledge of the identical OOS dates",
+    "params": {
+      "rs_lookback": 63.0,
+      "target_r": 2.0,
+      "vol_x": 1.3
+    },
+    "sharpe": 0.4695,
+    "sortino": 0.6575,
+    "start": "2012-01-02"
+  },
+  "glitch_filter": false,
+  "glitch_filter_mode": "off",
+  "grid": "rs_lookback=63,126;vol_x=1.2,1.3;target_r=2,3",
+  "max_drawdown_pct": -33.4275,
+  "mode": "portfolio-walkforward",
+  "mode_note": "event-driven replay, not a rebalanced book: entries at t+1 open, stop/target/time exits, 10 concurrent slots, risk-sized",
+  "n_complete_folds": 14,
+  "n_folds": 15,
+  "n_glitch_dropped": 0,
+  "n_glitch_quarantined": 0,
+  "n_partial_folds": 1,
+  "n_trades": null,
+  "oos_complete_fold_hit_rate_pct": 50.0,
+  "oos_execution": "continuous-live",
+  "oos_fold_hit_rate_pct": 50.0,
+  "oos_fold_returns_pct": [
+    13.58,
+    -12.06,
+    -3.97,
+    -6.99,
+    -2.34,
+    19.93,
+    -8.28,
+    14.99,
+    17.65,
+    -4.62,
+    6.24,
+    10.51,
+    7.55,
+    -5.87,
+    -3.49
+  ],
+  "oos_normalization": {
+    "first_visible_seed_normalized_nav_before_anchor": 1.0,
+    "hidden_seed_date": "2011-12-30",
+    "hidden_seed_nav_raw": 1.0,
+    "initial_purchase_cost_treatment": "first visible row is anchored at 1.0; subsequent seed-normalized levels therefore charge first-fill friction in the first published return and retain it in first-fold and total performance",
+    "method": "divide entire seeded curve by hidden prior-session NAV",
+    "published_first_nav": 1.0,
+    "seed_row_published": false
+  },
+  "param_stability": {
+    "distinct_combos_chosen": 2,
+    "n_complete_folds": 14,
+    "n_partial_folds_excluded": 1,
+    "rs_lookback_values": [
+      126.0,
+      63.0
+    ],
+    "target_r_values": [
+      2.0,
+      3.0
+    ],
+    "vol_x_values": [
+      1.2,
+      1.3
+    ]
+  },
+  "price_source": "/__modal/volumes/vo-kGcVZaQsUdpUpqqxgLGvX9/data/db/generations/20260810T062449.687895Z-c32ea3375bf1/all_market_adjusted.parquet",
+  "profit_factor": null,
+  "provenance": {
+    "argv": [
+      "--sleeve",
+      "stage2",
+      "--out",
+      "/__modal/volumes/vo-kGcVZaQsUdpUpqqxgLGvX9/outputs/.canonical_g14_weinstein_stage2_swing_top500_wf_2012_2026.staging-ya2c_it1",
+      "--universe",
+      "top500",
+      "--train-start",
+      "2007-01-31",
+      "--first-test-start",
+      "2012-01-01",
+      "--end",
+      "2026-07-24",
+      "--warmup-start",
+      "2006-01-01"
+    ],
+    "code": {
+      "aggregate_sha256": "67cb6d888ed8fc9822dab21985be8754e3d7ac187b9f344416c9feed192a4e0c",
+      "inputs": {
+        "code_00": {
+          "bytes": 27949,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/all_market_data.py",
+          "sha256": "7a418133cff96112bbfb1cbc2fd44d981903d79ae29038d3010e677b263d3ab1"
+        },
+        "code_01": {
+          "bytes": 2615,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/canonical_data.py",
+          "sha256": "e746bddc37c5f6fa2c0495cb6caa4c8a14a609c3a24efd8d64525711abb45ba5"
+        },
+        "code_02": {
+          "bytes": 7536,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/costs.py",
+          "sha256": "ee8c0a92419cc8ef12f1b3a39d25e3cb3713f688ae275aa71ab4ceddac116461"
+        },
+        "code_03": {
+          "bytes": 39003,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/data_api.py",
+          "sha256": "c8c3705b979be35ab67da36f56a952f607b831bbaa1e7804ba409aa21fc74527"
+        },
+        "code_04": {
+          "bytes": 26259,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/data_sources.py",
+          "sha256": "fa0abe3b5d6da1ec0d729a4b8a2fe618dd113e30d0094204a32a51b5efa5616d"
+        },
+        "code_05": {
+          "bytes": 87040,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/engine.py",
+          "sha256": "15131cffbd3a1314f8c1af63b8d4c014893daf1f47999c8f889e97302789726b"
+        },
+        "code_06": {
+          "bytes": 10709,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/metrics_contract.py",
+          "sha256": "664f627a915e5e33c195f42be1b197e660abceba85dc18beadae99fdc1a5096e"
+        },
+        "code_07": {
+          "bytes": 879,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/pipeline/__init__.py",
+          "sha256": "7205636db1bd6be5ffcf2205f38f6d450f47ad75ced1aea450383db811c1535a"
+        },
+        "code_08": {
+          "bytes": 15614,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/pipeline/data.py",
+          "sha256": "fc99b2b3f15999c389f8c07c77636c796f3c957c22fca267ae37ba4ce4f9aa68"
+        },
+        "code_09": {
+          "bytes": 7689,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/pipeline/provenance.py",
+          "sha256": "5c9380cb4ed38fe52d6a9165613f29cf518d74ddcd62e89b8b89905786aa0fb8"
+        },
+        "code_10": {
+          "bytes": 5240,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/research_protocol.py",
+          "sha256": "e9fbe7960c9c90cbba271b1be4fe55d69e39687b3938e942cef0902376c104a4"
+        },
+        "code_11": {
+          "bytes": 44693,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/wf_family.py",
+          "sha256": "080cf838c05d22358119d028fc2ade2681f12ef301d5e2266768f78d446a2857"
+        },
+        "code_12": {
+          "bytes": 40361,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/wf_ram15.py",
+          "sha256": "532139c76cd149764f3fee6e32a3ba9440c9f93d17aae2f4bd3dd81b75489b51"
+        }
+      },
+      "version": "sha256-tree-v1"
+    },
+    "data": {
+      "aggregate_sha256": "6e2781c8f3e0d1e2b2afe70c9ee27e0744eeed91bc4f9bace01365a8f390c957",
+      "inputs": {
+        "data_00": {
+          "bytes": 331347767,
+          "files": 1,
+          "kind": "file",
+          "path": "/__modal/volumes/vo-kGcVZaQsUdpUpqqxgLGvX9/data/db/generations/20260810T062449.687895Z-c32ea3375bf1/all_market_adjusted.parquet",
+          "sha256": "6f58f1957278a0172f8cf5cdba624e2d13a058c6f90a117aec69d3e1b23f0ded"
+        },
+        "data_01": {
+          "bytes": 3421414,
+          "files": 1,
+          "kind": "file",
+          "path": "/__modal/volumes/vo-kGcVZaQsUdpUpqqxgLGvX9/data/db/generations/20260810T062449.687895Z-c32ea3375bf1/all_market_universes.parquet",
+          "sha256": "01b9c3d5688f1450bfc24b305f12a03469d6e83d69c77b75c10b49195514a130"
+        },
+        "data_02": {
+          "bytes": 3561268,
+          "files": 1,
+          "kind": "file",
+          "path": "/__modal/volumes/vo-kGcVZaQsUdpUpqqxgLGvX9/data/db/generations/20260810T062449.687895Z-c32ea3375bf1/indices.parquet",
+          "sha256": "3a58022b2dc442a2f07e19dbf0abbad1ca146fd4ed2914ddd3f4dd7871d23aa4"
+        }
+      },
+      "version": "sha256-tree-v1"
+    },
+    "data_generation": {
+      "generation_id": "20260810T062449.687895Z-c32ea3375bf1",
+      "legacy": false,
+      "manifest_sha256": "6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70"
+    },
+    "strategy": {
+      "aggregate_sha256": "66ed5ad689d256994241879214424ed54cf63abaaeff4a4b7d55c8565a5794ef",
+      "inputs": {
+        "strategy_file": {
+          "bytes": 34330,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/wf_fable_swings.py",
+          "sha256": "b17ec7551512c44644d2f1cb0bd4c6969dbea9bf422f1cb1edd6ed51b9fa8b5f"
+        }
+      },
+      "version": "sha256-tree-v1"
+    }
+  },
+  "rebalance": "event",
+  "research_label": "fold-causal, research-selected walk-forward estimate",
+  "research_protocol": {
+    "historical_label": "fold-causal, research-selected walk-forward estimate",
+    "holdout_label": "prospective untouched holdout",
+    "locked_at": "2026-08-09",
+    "minimum_holdout_sessions": 252,
+    "prospective_holdout_start": "2026-07-27",
+    "research_cutoff": "2026-07-24"
+  },
+  "run_type": "walkforward",
+  "select_by": "sharpe",
+  "sharpe": 0.2796,
+  "signals_built": {
+    "rs_lookback126_vol_x1.2": 2226,
+    "rs_lookback126_vol_x1.3": 1674,
+    "rs_lookback63_vol_x1.2": 1683,
+    "rs_lookback63_vol_x1.3": 1251
+  },
+  "sizing": {
+    "max_weight": 0.1,
+    "mode": "risk",
+    "risk_per_trade_pct": 1.0
+  },
+  "sleeve": "stage2",
+  "slippage_bps": 5.0,
+  "slots": 10,
+  "sortino": 0.3842,
+  "source": "backtest/strategy_sources/fable15/sw.py",
+  "start": "2012-01-02",
+  "strategy": "fable_swing_stage2_walkforward",
+  "subslice": {
+    "cagr_pct": 3.0981,
+    "calmar": 0.1336,
+    "end": "2026-07-24",
+    "max_drawdown_pct": -23.1918,
+    "sharpe": 0.3669,
+    "sortino": 0.4978,
+    "start": "2020-07-01"
+  },
+  "test_months": 12,
+  "train_start": "2007-01-31",
+  "uncertainty": {
+    "complete_fold_return_mean_pct": 3.3086,
+    "complete_fold_return_std_pct": 10.7806,
+    "multiple_testing_adjustment": null,
+    "n_complete_folds": 14,
+    "n_daily_returns": 3597,
+    "note": "IID Sharpe SE is descriptive; no family-wise search correction is applied",
+    "sharpe_se_iid_normal_approx": 0.016996
+  },
+  "universe": "all_market_top500(top500);turnover_median>=1cr/63d;identity=entity_id",
+  "universe_name": "top500",
+  "win_rate_pct": null
+}

@@ -1,0 +1,12 @@
+*.parquet binary
+*.xlsx binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.zip binary
+*.gz binary
+*.zst binary
+*.csv binary
+*.log binary
+backtest/outputs/** binary
+backtest/studies/**/outputs/** binary

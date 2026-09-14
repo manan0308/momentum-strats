@@ -1,0 +1,45 @@
+{
+  "status": "invalidated_by_new_canonical_generation",
+  "invalidated_at": "2026-08-10T11:00:00+05:30",
+  "current_all_market_adjusted_sha256": "6f58f1957278a0172f8cf5cdba624e2d13a058c6f90a117aec69d3e1b23f0ded",
+  "invalidation_record": "INVALIDATED.json",
+  "generated_at": "2026-08-10T00:35:00+05:30",
+  "canonical_counts": {
+    "applied_actions": 2296,
+    "official_manual_fixes": 156,
+    "sub40_fixes": 184,
+    "official_refusals": 2,
+    "unverified": 0,
+    "credible_residual_moves_over_40pct": 3274
+  },
+  "validation": {
+    "command": "uv run python run_tests.py",
+    "suites_passed": 19,
+    "suites_total": 19,
+    "elapsed_seconds": 269
+  },
+  "sha256": {
+    "data/db/all_market_adjusted.parquet": "fd2eb184b8bc7a01e0e8e34449967fcbd06488a028746ba12589a7b2248e4f5b",
+    "data/db/all_market_ca_fixes_official.csv": "58fd2663e116ba87e723a57a94fbd62475db254fdc78c3ede2767c41ff622b2c",
+    "data/db/all_market_ca_fixes_refused.csv": "9d1edea4e631431e09620adf1c06b2f8b33a04d4b458e29ceca1161a4f34d092",
+    "data/db/all_market_ca_unverified.csv": "d9760b40070a802e16a90306dbdfc5f030fd7bbd93248a556b7cf5c716d12476",
+    "data/db/all_market_ca_sub40_official.csv": "b9943c4ec2737803ace847bd61737015e680c713c52d6b55dd1c50b5acb6aca2",
+    "data/db/all_market_ca_fixes_sub40.csv": "ee6f58dceebeed836e7f4b5e8cd5a14437242f2238fe4af3fda4bff3c1cd7198",
+    "data/db/_residual_moves_1994_2026.csv": "657e35ef9c0446ab99d958344121d43bfd567aa7ba906a2d80f785d1b598f131",
+    "data/db/all_market_pit.parquet": "2e0bb4d0a55cc213d2c211949f2d0a47fcaa13f6472de1fb42127475fcc94f27",
+    "data/db/all_market_universes.parquet": "1fd7adc6e04581ebbf2140e7d3d65b34585229b34a49324bee7429d4e76de87f",
+    "data/db/all_market_entities.csv": "33589f0d900810ccb781ab742eebe3a0526b443f82921a0347a27addb1dcf287"
+  },
+  "protected_window": {
+    "window": "2014-01-01..2026-07-24",
+    "rows": 6047037,
+    "full_value_sha256_before": "d129c58000a80c25e66cd02852248bac0fe24142f4248986cef8c7e4bf06fca3",
+    "full_value_sha256_after": "52e848d3a7a33c475c2ca17bbd98a1400cd51d064e2e30cc8ed8a41fb1c5d34c",
+    "scale_free_sha256_before": "0977a1dfd03b0e69a6a402dc54efca13968bfefaecfbe5984849af21ee7f788c",
+    "scale_free_sha256_after": "0977a1dfd03b0e69a6a402dc54efca13968bfefaecfbe5984849af21ee7f788c",
+    "scale_free_method": "old and new action generations reconstructed on the same unchanged PIT tape; normalized ratios rounded to 12 decimals",
+    "absolute_factor_changed_rows": 1059,
+    "absolute_factor_changed_symbols": ["HARDWYN"],
+    "warning": "HARDWYN's post-cutoff bonus back-scales pre-cutoff absolute prices and quantities; whole-share rounding and fixed-fee results must be rerun."
+  }
+}

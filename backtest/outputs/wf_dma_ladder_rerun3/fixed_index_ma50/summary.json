@@ -1,0 +1,140 @@
+{
+  "strategy": "dma_ladder_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2017-01-02",
+  "end": "2026-07-24",
+  "universe": "pit_nifty500;turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "monthly",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 10,
+  "grid": "mode=index;ma_len=50",
+  "select_by": "sharpe",
+  "train_start": "2014-01-01",
+  "first_test_start": "2017-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2017-01-01",
+      "mode": "index",
+      "ma_len": 50
+    },
+    {
+      "fold": 2,
+      "test_start": "2018-01-01",
+      "mode": "index",
+      "ma_len": 50
+    },
+    {
+      "fold": 3,
+      "test_start": "2019-01-01",
+      "mode": "index",
+      "ma_len": 50
+    },
+    {
+      "fold": 4,
+      "test_start": "2020-01-01",
+      "mode": "index",
+      "ma_len": 50
+    },
+    {
+      "fold": 5,
+      "test_start": "2021-01-01",
+      "mode": "index",
+      "ma_len": 50
+    },
+    {
+      "fold": 6,
+      "test_start": "2022-01-01",
+      "mode": "index",
+      "ma_len": 50
+    },
+    {
+      "fold": 7,
+      "test_start": "2023-01-01",
+      "mode": "index",
+      "ma_len": 50
+    },
+    {
+      "fold": 8,
+      "test_start": "2024-01-01",
+      "mode": "index",
+      "ma_len": 50
+    },
+    {
+      "fold": 9,
+      "test_start": "2025-01-01",
+      "mode": "index",
+      "ma_len": 50
+    },
+    {
+      "fold": 10,
+      "test_start": "2026-01-01",
+      "mode": "index",
+      "ma_len": 50
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 1,
+    "mode_values": [
+      "index"
+    ],
+    "ma_len_values": [
+      50
+    ]
+  },
+  "oos_fold_returns_pct": [
+    44.4,
+    -30.56,
+    -1.43,
+    46.25,
+    59.21,
+    -14.1,
+    49.18,
+    17.85,
+    11.55,
+    1.14
+  ],
+  "oos_fold_hit_rate_pct": 70.0,
+  "cagr_pct": 15.3751,
+  "sharpe": 0.9144,
+  "sortino": 1.2736,
+  "max_drawdown_pct": -36.2261,
+  "calmar": 0.4244,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 24.5768,
+    "sharpe": 1.2592,
+    "sortino": 1.7731,
+    "max_drawdown_pct": -26.8142,
+    "calmar": 0.9166
+  },
+  "full_period_reference": null,
+  "study": "dma_ladder_overlay",
+  "book": {
+    "note": "PINNED, not retuned; the overlay is the only thing searched",
+    "name": "mom121",
+    "score": "12-1 cross-sectional momentum (lookback=252, skip_recent=21), top 20",
+    "reference": "backtest/outputs/wf_leap_cagrfirst_mom121_fixed (24.12% CAGR / 1.08 Sharpe / -47.1% MaxDD, blind); results/LEAP_CAGRFIRST_REPORT.md"
+  },
+  "attribution": "gates ported from strategies/columbia/code/dma_ladder.py",
+  "tri_source": "data/pit/pit_nifty500_package/benchmarks/NIFTY500_TRI.csv",
+  "tri_tail_note": "NIFTY500_TRI ends 2026-04-24; the risk-on state is carried forward across the remaining tail rather than back-filled.",
+  "index_risk_on_pct": {
+    "50": 69.3
+  },
+  "median_names_held": {
+    "index_ma50": 20
+  }
+}

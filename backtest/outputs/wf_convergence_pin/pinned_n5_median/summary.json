@@ -1,0 +1,39 @@
+{
+  "name": "pinned_n5_median",
+  "grid": "-",
+  "protocol": "pinned n5_median",
+  "blind": false,
+  "held_by_fold": [
+    "n5_median",
+    "n5_median",
+    "n5_median",
+    "n5_median",
+    "n5_median",
+    "n5_median",
+    "n5_median",
+    "n5_median",
+    "n5_median",
+    "n5_median"
+  ],
+  "distinct_cells": 1,
+  "oos_fold_returns_pct": [
+    42.02,
+    -13.6,
+    23.74,
+    29.32,
+    92.58,
+    14.54,
+    40.61,
+    74.56,
+    21.24,
+    15.08
+  ],
+  "folds_up": 9,
+  "cagr_pct": 32.609,
+  "sharpe": 1.4208,
+  "sortino": 2.0692,
+  "max_drawdown_pct": -43.2081,
+  "calmar": 0.7547,
+  "mean_fold_diff_vs_searched_pp": 3.95,
+  "t_vs_searched": 1.0
+}

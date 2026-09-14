@@ -1,0 +1,51 @@
+{
+  "artifact_contract_version": 2,
+  "artifacts": [
+    {
+      "path": "benchmark_curve.csv",
+      "sha256": "41d6d40e3e1bd17af67e5785f8eb50ddf5e209db97a5555e531e205c71bbdb6a",
+      "size_bytes": 105921
+    },
+    {
+      "path": "config.json",
+      "sha256": "a13e925e8e015955bc875a23f7427d84371c41532d2e8c14c30cb77979dd3337",
+      "size_bytes": 21811
+    },
+    {
+      "path": "equity_curve.csv",
+      "sha256": "340bc3d9bb55afd540bf8984d313a6851f9995d5cc11dd1fefbaa340460343c5",
+      "size_bytes": 105758
+    },
+    {
+      "path": "folds.csv",
+      "sha256": "a5ffcd85c18b853ff890205e4c3cde9aa0c4faaf37e64a1fd781234c5adbc4f2",
+      "size_bytes": 1877
+    },
+    {
+      "path": "full_period_reference_curve.csv",
+      "sha256": "44888171302a02abe8388fc6a0d1538bcc5e1926effdca72e80cfe308642d43d",
+      "size_bytes": 106139
+    },
+    {
+      "path": "summary.json",
+      "sha256": "b3bb5594b04af099f469e44468ed9757cd3bccf15dd0dfad4bee24a431974c2c",
+      "size_bytes": 20734
+    },
+    {
+      "path": "trade_stats.json",
+      "sha256": "2593daf3ee33cef311e55dcb81d8fc3712da69b9618dbce06b8edc5a17b2a3ef",
+      "size_bytes": 269
+    },
+    {
+      "path": "trades.csv",
+      "sha256": "019d3037b26c5c00d716da057d8a9ee8314c86b1a2910ec8014dc0923c7b10e2",
+      "size_bytes": 55864
+    }
+  ],
+  "contract": "consolidated-momentum.run-artifacts",
+  "metadata": {
+    "publication": "dedicated-dispatcher"
+  },
+  "producer": "strategies/multi_timeframe_rs_swing/strategy.py",
+  "run_type": "walkforward"
+}

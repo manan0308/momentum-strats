@@ -1,0 +1,166 @@
+ANCHORED ASSET-MIX TIMER
+assets: equity, gold, gilt, cash   max tilt: 15%/asset/month
+anchors: {'primary': {'equity': 0.55, 'gold': 0.4, 'gilt': 0.0, 'cash': 0.05}, 'sixty_forty': {'equity': 0.6, 'gold': 0.4, 'gilt': 0.0, 'cash': 0.0}}
+cost 10bps (stress 50bps), seeds (0, 1, 2) for ['histgb']
+
+equity pre-2017 extension bias (both curves, shared 2017+ window):
+  oos_ann_return_pct       19.31
+  oos_ann_vol_pct          19.89
+  oos_sharpe               0.971
+  ref_ann_return_pct       20.71
+  ref_ann_vol_pct          21.08
+  ref_sharpe               0.982
+  overlap_sessions         2359
+  correlation              0.933
+
+==============================================================================
+STUDY: primary (pre-2017 training extension)  (equity pre-2017 extension = True)
+==============================================================================
+calendar 2014-01-02 -> 2026-07-24  (3097 sessions)
+features warm from 2015-01-14; 139 monthly decisions; 478 pooled (month, asset) rows
+blind window: 2020-01-02 -> 2026-07-24  (80 decisions)
+
+assets:
+ asset first_session last_session  n_sessions  ann_return_pct  ann_vol_pct  sharpe
+equity    2014-01-02   2026-07-24        3097           24.57        20.30   1.211
+  gold    2014-01-02   2026-07-24        3097           13.00        15.10   0.861
+  gilt    2019-11-01   2026-07-24        1664            6.81        12.83   0.531
+  cash    2014-01-02   2026-07-24        3097            0.00         0.00     NaN
+
+blind-window correlations:
+        equity   gold   gilt
+equity   1.000  0.064 -0.002
+gold     0.064  1.000  0.008
+gilt    -0.002  0.008  1.000
+
+--- BLIND 2020-2026 COMPARISON (10bps) ---
+                         label  cagr_pct  sharpe  sortino  max_drawdown_pct  calmar  alpha_NIFTY500_pct  beta_NIFTY500  alpha_NIFTY_MIDCAP150_pct  beta_NIFTY_MIDCAP150  turnover_per_yr
+            equal_weight_risky     17.57   1.569    2.219            -15.99   1.099               12.33          0.302                      10.26                 0.300             0.48
+             equal_weight_all4     13.00   1.568    2.213            -12.10   1.075                9.24          0.226                       7.69                 0.224             0.45
+         anchor_static_primary     22.34   1.497    2.100            -23.75   0.940               13.86          0.498                      10.48                 0.493             0.50
+     anchor_static_sixty_forty     23.61   1.483    2.076            -25.50   0.926               14.39          0.542                      10.70                 0.537             0.50
+    mix_timer_logistic_primary     23.84   1.478    2.071            -24.60   0.969               14.72          0.534                      11.08                 0.530             0.73
+      mix_timer_histgb_primary     23.37   1.469    2.065            -22.72   1.028               14.49          0.522                      10.90                 0.519             1.73
+       mix_timer_ridge_primary     23.13   1.469    2.056            -24.36   0.949               14.29          0.521                      10.74                 0.516             0.78
+   mix_timer_ridge_sixty_forty     23.71   1.465    2.047            -25.74   0.921               14.40          0.550                      10.66                 0.544             0.66
+mix_timer_logistic_sixty_forty     23.90   1.463    2.045            -25.35   0.943               14.50          0.555                      10.71                 0.551             0.72
+  mix_timer_histgb_sixty_forty     23.59   1.455    2.040            -23.93   0.986               14.36          0.547                      10.60                 0.543             1.67
+         gold_overlay_champion     22.06   1.435    2.018            -25.52   0.864               13.19          0.534                       9.53                 0.530              NaN
+       buyhold_NIFTY_MIDCAP150     21.94   1.140    1.496            -38.67   0.568                7.15          0.990                       0.00                 1.000              NaN
+           equity_only_rotate3     23.60   1.099    1.504            -37.57   0.628               10.59          0.880                       4.58                 0.873              NaN
+              buyhold_NIFTY500     13.97   0.824    1.096            -38.30   0.365                0.00          1.000                      -4.16                 0.869              NaN
+
+--- COST SENSITIVITY ---
+                         label  sharpe_10bps  sharpe_50bps
+    mix_timer_logistic_primary         1.478         1.458
+      mix_timer_histgb_primary         1.469         1.423
+       mix_timer_ridge_primary         1.469         1.448
+mix_timer_logistic_sixty_forty         1.463         1.444
+  mix_timer_histgb_sixty_forty         1.455         1.412
+   mix_timer_ridge_sixty_forty         1.465         1.448
+         anchor_static_primary         1.497         1.483
+     anchor_static_sixty_forty         1.483         1.470
+
+--- SEED SPREAD ---
+     anchor    model  seed  sharpe  cagr_pct
+    primary logistic     0   1.478     23.84
+    primary   histgb     0   1.474     23.43
+    primary   histgb     1   1.449     23.17
+    primary   histgb     2   1.481     23.51
+    primary    ridge     0   1.469     23.13
+sixty_forty logistic     0   1.463     23.90
+sixty_forty   histgb     0   1.464     23.68
+sixty_forty   histgb     1   1.432     23.36
+sixty_forty   histgb     2   1.468     23.73
+sixty_forty    ridge     0   1.465     23.71
+
+--- PRIMARY MODEL (logistic, anchor=primary) WEIGHTS BY YEAR ---
+      w_equity  w_gold  w_gilt  w_cash  tilt_equity  tilt_gold  tilt_gilt  tilt_cash  tilt_l1
+year                                                                                         
+2020    0.5781  0.4188     0.0  0.0031       0.0281     0.0188        0.0    -0.0469   0.1069
+2021    0.6146  0.3854     0.0  0.0000       0.0646    -0.0146        0.0    -0.0500   0.1376
+2022    0.6048  0.3952     0.0  0.0000       0.0548    -0.0048        0.0    -0.0500   0.1239
+2023    0.5898  0.4092     0.0  0.0010       0.0398     0.0092        0.0    -0.0490   0.1061
+2024    0.6132  0.3868     0.0  0.0000       0.0632    -0.0132        0.0    -0.0500   0.1382
+2025    0.5803  0.4197     0.0  0.0000       0.0303     0.0197        0.0    -0.0500   0.1134
+2026    0.4881  0.5119     0.0  0.0000      -0.0619     0.1119        0.0    -0.0500   0.2237
+
+--- CLIP USAGE ---
+     anchor    model  months  clipped_months  mean_tilt_l1  max_abs_tilt  clip_rate_pct
+    primary   histgb     240              15        0.1582      0.150000            6.2
+    primary logistic      80               0        0.1313      0.106617            0.0
+    primary    ridge      80               0        0.0920      0.086669            0.0
+sixty_forty   histgb     240               9        0.1068      0.150000            3.8
+sixty_forty logistic      80               0        0.0731      0.124305            0.0
+sixty_forty    ridge      80               0        0.0457      0.098050            0.0
+
+--- TIMING CONTROLS: is the tilt timing, or a constant re-anchoring? ---
+     anchor    model  sharpe_real  cagr_real_pct  sharpe_frozen_mean_tilt  cagr_frozen_mean_tilt_pct  sharpe_shuffled_mean  sharpe_shuffled_p5  sharpe_shuffled_p95  real_percentile_vs_shuffled                                                           mean_tilt                                              tilt_sd_across_months
+    primary logistic        1.478          23.84                    1.492                      23.58                 1.486               1.428                1.544                         40.0    {'equity': 0.0359, 'gold': 0.0135, 'gilt': 0.0, 'cash': -0.0494}    {'equity': 0.0432, 'gold': 0.0429, 'gilt': 0.0, 'cash': 0.0031}
+    primary   histgb        1.469          23.37                    1.492                      23.38                 1.472               1.392                1.567                         49.0  {'equity': 0.034, 'gold': 0.0063, 'gilt': 0.0041, 'cash': -0.0443} {'equity': 0.0616, 'gold': 0.0594, 'gilt': 0.0108, 'cash': 0.0171}
+    primary    ridge        1.469          23.13                    1.494                      23.23                 1.489               1.446                1.527                         22.5  {'equity': 0.0257, 'gold': 0.0098, 'gilt': 0.001, 'cash': -0.0366} {'equity': 0.0296, 'gold': 0.0301, 'gilt': 0.0037, 'cash': 0.0158}
+sixty_forty logistic        1.463          23.90                    1.475                      23.63                 1.469               1.413                1.527                         42.0       {'equity': 0.0112, 'gold': -0.0112, 'gilt': 0.0, 'cash': 0.0}       {'equity': 0.0431, 'gold': 0.0431, 'gilt': 0.0, 'cash': 0.0}
+sixty_forty   histgb        1.455          23.59                    1.473                      23.57                 1.455               1.378                1.546                         51.5 {'equity': 0.0132, 'gold': -0.0168, 'gilt': 0.0023, 'cash': 0.0013}  {'equity': 0.0625, 'gold': 0.0615, 'gilt': 0.0089, 'cash': 0.007}
+sixty_forty    ridge        1.465          23.71                    1.478                      23.62                 1.474               1.432                1.510                         30.5 {'equity': 0.0078, 'gold': -0.0082, 'gilt': 0.0001, 'cash': 0.0002} {'equity': 0.0289, 'gold': 0.0288, 'gilt': 0.0008, 'cash': 0.0019}
+
+--- LOGISTIC COEFFICIENTS (full-sample diagnostic fit, never traded) ---
+          feature    coef
+           dd_252 -0.2789
+          ret_252  0.2238
+           vol_63  0.1914
+        macd_8_24 -0.1302
+   breadth_200dma -0.1293
+           ret_63  0.1114
+       macd_32_96  0.0853
+gold_equity_rs_63 -0.0825
+           ret_21  0.0759
+      n500_dd_252  0.0711
+       macd_16_48 -0.0682
+      gilt_ret_63  0.0491
+          ret_126  0.0169
+        cpd_nu_63 -0.0091
+        cpd_nu_21 -0.0008
+
+--- YEARLY RETURNS, key books ---
+      mix_timer_logistic_primary  mix_timer_histgb_primary  mix_timer_ridge_primary  anchor_static_primary  anchor_static_sixty_forty  gold_overlay_champion  equity_only_rotate3  equal_weight_risky  buyhold_NIFTY500
+date                                                                                                                                                                                                                   
+2020                       46.59                     47.91                    43.22                  43.95                      47.16                  43.67                57.37               32.55             15.41
+2021                       16.77                     15.39                    17.08                  15.60                      17.27                  18.46                33.37                9.46             30.19
+2022                       13.43                     11.92                    13.95                  13.09                      13.81                  13.40                13.60                9.42              3.02
+2023                       31.00                     30.65                    29.51                  28.18                      30.39                  27.19                40.87               20.83             25.76
+2024                       15.63                     16.01                    15.08                  14.72                      15.37                  15.22                12.00               13.97             15.16
+2025                       27.37                     25.57                    26.59                  25.81                      25.84                  27.53                 0.72               23.84              6.69
+2026                        5.92                      6.48                     6.05                   5.32                       5.47                   0.12                 3.33                4.87             -4.01
+
+==============================================================================
+STUDY: robustness (OOS-only training, from 2017)  (equity pre-2017 extension = False)
+==============================================================================
+calendar 2017-01-03 -> 2026-07-24  (2359 sessions)
+features warm from 2018-01-09; 103 monthly decisions; 370 pooled (month, asset) rows
+blind window: 2020-01-02 -> 2026-07-24  (80 decisions)
+
+--- ROBUSTNESS COMPARISON (10bps, OOS-only training) ---
+                         label  cagr_pct  sharpe  max_drawdown_pct  alpha_NIFTY500_pct
+            equal_weight_risky     17.57   1.569            -15.99               12.33
+             equal_weight_all4     13.00   1.568            -12.10                9.24
+         anchor_static_primary     22.34   1.497            -23.75               13.86
+     anchor_static_sixty_forty     23.61   1.483            -25.50               14.39
+    mix_timer_logistic_primary     23.14   1.465            -23.57               14.27
+      mix_timer_histgb_primary     22.58   1.465            -22.69               13.90
+mix_timer_logistic_sixty_forty     23.39   1.447            -25.32               14.11
+       mix_timer_ridge_primary     21.97   1.442            -23.82               13.47
+  mix_timer_histgb_sixty_forty     22.79   1.441            -24.53               13.69
+   mix_timer_ridge_sixty_forty     22.69   1.437            -25.57               13.64
+         gold_overlay_champion     22.06   1.435            -25.52               13.19
+       buyhold_NIFTY_MIDCAP150     21.94   1.140            -38.67                7.15
+           equity_only_rotate3     23.60   1.099            -37.57               10.59
+              buyhold_NIFTY500     13.97   0.824            -38.30                0.00
+
+--- VERDICT ---
+anchor  anchor_static_primary: Sharpe 1.497, CAGR 22.34%
+model   mix_timer_logistic_primary: Sharpe 1.478, CAGR 23.84%  -> beats anchor: False
+model   mix_timer_histgb_primary: Sharpe 1.469, CAGR 23.37%  -> beats anchor: False
+model   mix_timer_ridge_primary: Sharpe 1.469, CAGR 23.13%  -> beats anchor: False
+
+artefacts -> /Users/mananagarwal/Desktop/consolidated momentum/backtest/studies/ml_mix_timer/outputs
+run contract mirrored -> /Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/wf_ml_mix_timer

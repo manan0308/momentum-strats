@@ -1,0 +1,13 @@
+symbol,pit_exit,expected,gap_days,reason,verdict,note
+HDFC,2023-07-13,2023-07-13,0,merger_or_amalgamation,EXACT,HDFC Ltd last trading day before HDFC Bank merger (merger effective 2023-07-01)
+JETAIRWAYS,2019-09-24,2019-09-27,-3,replacement_other,WITHIN 1 REVIEW CYCLE,removed at Sep-2019 review after Apr-2019 grounding / Jun-2019 insolvency
+DHFL,2020-06-26,2020-06-26,0,semi_annual_review,EXACT,"Mar-2020 semi-annual review, deferred to 2020-06-26 by COVID"
+RCOM,2019-09-27,2019-09-27,0,semi_annual_review,EXACT,removed at Sep-2019 review during insolvency
+YESBANK,2020-03-19,2020-03-19,0,replacement_other,EXACT,removed from Nifty indices after 2020-03-05 RBI moratorium
+RELINFRA,2020-06-26,2020-06-26,0,semi_annual_review,EXACT,COVID-deferred Mar-2020 review
+RELINFRA,2026-03-30,2020-06-26,2103,semi_annual_review,CHECK,COVID-deferred Mar-2020 review
+RPOWER,2020-06-26,2020-06-26,0,semi_annual_review,EXACT,COVID-deferred Mar-2020 review
+VEDL,2020-07-09,2020-07-09,0,delisting_or_suspension,EXACT,index exclusion around the (later failed) delisting offer
+MINDTREE,2022-09-30,2022-11-24,-55,semi_annual_review,CHECK,LTI-Mindtree merger; Mindtree ceased trading ~2022-11
+LTI,2022-12-05,2022-12-05,0,,EXACT,renamed LTIMINDTREE post-merger
+CADILAHC,2022-03-31,2022-02-21,38,checkpoint_reconciliation,CHECK,renamed Zydus Lifesciences

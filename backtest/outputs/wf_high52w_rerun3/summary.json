@@ -1,0 +1,126 @@
+{
+  "strategy": "high52w_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2017-01-02",
+  "end": "2026-07-24",
+  "universe": "pit_nifty500;turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "monthly",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 10,
+  "grid": "top_n=15,25",
+  "select_by": "sharpe",
+  "train_start": "2014-01-01",
+  "first_test_start": "2017-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2017-01-01",
+      "top_n": 15
+    },
+    {
+      "fold": 2,
+      "test_start": "2018-01-01",
+      "top_n": 15
+    },
+    {
+      "fold": 3,
+      "test_start": "2019-01-01",
+      "top_n": 15
+    },
+    {
+      "fold": 4,
+      "test_start": "2020-01-01",
+      "top_n": 25
+    },
+    {
+      "fold": 5,
+      "test_start": "2021-01-01",
+      "top_n": 25
+    },
+    {
+      "fold": 6,
+      "test_start": "2022-01-01",
+      "top_n": 25
+    },
+    {
+      "fold": 7,
+      "test_start": "2023-01-01",
+      "top_n": 25
+    },
+    {
+      "fold": 8,
+      "test_start": "2024-01-01",
+      "top_n": 25
+    },
+    {
+      "fold": 9,
+      "test_start": "2025-01-01",
+      "top_n": 25
+    },
+    {
+      "fold": 10,
+      "test_start": "2026-01-01",
+      "top_n": 25
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 2,
+    "top_n_values": [
+      15,
+      25
+    ]
+  },
+  "oos_fold_returns_pct": [
+    19.79,
+    -12.49,
+    -10.59,
+    20.85,
+    44.01,
+    -4.78,
+    35.82,
+    10.02,
+    1.54,
+    12.75
+  ],
+  "oos_fold_hit_rate_pct": 70.0,
+  "cagr_pct": 10.7686,
+  "sharpe": 0.678,
+  "sortino": 0.905,
+  "max_drawdown_pct": -47.7357,
+  "calmar": 0.2256,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 20.6728,
+    "sharpe": 1.1769,
+    "sortino": 1.5861,
+    "max_drawdown_pct": -23.1124,
+    "calmar": 0.8944
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "top_n": 25
+    },
+    "start": "2014-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": 9.7334,
+    "sharpe": 0.6013,
+    "sortino": 0.7907,
+    "max_drawdown_pct": -42.2555,
+    "calmar": 0.2303
+  },
+  "sleeve_source": "strategies/columbia/code/sleeves.py",
+  "feature_dates_computed": 151
+}

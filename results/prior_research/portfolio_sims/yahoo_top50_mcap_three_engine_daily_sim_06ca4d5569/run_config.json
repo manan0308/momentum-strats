@@ -1,0 +1,121 @@
+{
+  "_runtime": {
+    "universe_count": 50
+  },
+  "agents": {
+    "combine_overlaps": true,
+    "enabled": [
+      "pole_base",
+      "short_reversal",
+      "prebreak_watch"
+    ],
+    "fresh_only": true,
+    "min_score": 60,
+    "overlap_bonus": 8,
+    "pole_base_params": {},
+    "rank_weights": {
+      "close_location": 10.0,
+      "day_change_penalty": 3.0,
+      "overlap": 12.0,
+      "proximity": 2.5,
+      "risk_penalty": 2.0,
+      "score": 0.4,
+      "volume": 5.0
+    }
+  },
+  "data": {
+    "auto_adjust": false,
+    "cache_path": "cache/backtest/yahoo_top50_mcap_daily_2024_2026.pkl",
+    "download_end": "2026-06-06",
+    "end": "2026-06-05",
+    "min_history_bars": 220,
+    "provider": "yahoo",
+    "refresh": false,
+    "start": "2026-04-01",
+    "universe": {
+      "limit": 50,
+      "path": "outputs/yahoo_nse_mcap_gt_1500cr_universe.csv",
+      "sort_by": "market_cap_cr",
+      "source": "csv",
+      "tickers": [
+        "ADANIENT.NS",
+        "ADANIGREEN.NS",
+        "ADANIENSOL.NS",
+        "ATGL.NS",
+        "CGPOWER.NS",
+        "GREAVESCOT.NS",
+        "JASH.NS",
+        "RRKABEL.NS",
+        "HINDOILEXP.NS",
+        "WABAG.NS",
+        "FEDERALBNK.NS",
+        "ELECON.NS",
+        "BLSE.NS",
+        "SHILPAMED.NS",
+        "DIACABS.NS",
+        "TATATECH.NS",
+        "HSCL.NS",
+        "GREENPLY.NS",
+        "IPCALAB.NS",
+        "GANESHHOU.NS",
+        "EQUITASBNK.NS",
+        "MIDHANI.NS",
+        "VENUSPIPES.NS",
+        "ZENTEC.NS",
+        "JINDALSAW.NS",
+        "NETWEB.NS",
+        "USHAMART.NS",
+        "PAGEIND.NS",
+        "NAM-INDIA.NS",
+        "INOXINDIA.NS",
+        "YESBANK.NS",
+        "SAREGAMA.NS",
+        "KIMS.NS",
+        "SENCO.NS",
+        "PAISALO.NS",
+        "SAILIFE.NS",
+        "SANSERA.NS",
+        "SYRMA.NS",
+        "CHENNPETRO.NS",
+        "RAIN.NS",
+        "CUPID.NS",
+        "MANINDS.NS",
+        "PARACABLES.NS",
+        "HFCL.NS",
+        "STLTECH.NS",
+        "LAURUSLABS.NS",
+        "THERMAX.NS",
+        "NAVINFLUOR.NS",
+        "AEROFLEX.NS",
+        "SSWL.NS"
+      ]
+    },
+    "warmup_start": "2024-01-01"
+  },
+  "entry": {
+    "entry_time": "09:30",
+    "policy": "next_day_breakout",
+    "respect_no_chase": true,
+    "slippage_bps": 5.0,
+    "valid_days": 2
+  },
+  "exit": {
+    "max_hold_days": 7,
+    "max_stop_pct": 0.08,
+    "same_bar_priority": "stop_first",
+    "slippage_bps": 5.0,
+    "stop_mode": "cap_to_max_pct",
+    "target_r": 2.0,
+    "trail_to_breakeven_at_r": null
+  },
+  "output_dir": "outputs/backtests",
+  "portfolio": {
+    "cost_bps_per_side": 10.0,
+    "max_new_positions_per_day": 3,
+    "max_position_pct": 0.12,
+    "max_positions": 6,
+    "risk_per_trade": 0.01,
+    "start_capital": 1000000.0
+  },
+  "run_name": "yahoo_top50_mcap_three_engine_daily_sim"
+}

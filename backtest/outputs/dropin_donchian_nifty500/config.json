@@ -1,0 +1,26 @@
+{
+  "pipeline": "backtest/pipeline/run.py",
+  "strategy_file": "/Users/mananagarwal/Desktop/consolidated momentum/strategies_dropin/dropin_donchian.py",
+  "strategy_name": "donchian",
+  "mode": "event",
+  "kind": "weight",
+  "params": {
+    "lookback": 20,
+    "trend_ma": 200,
+    "target_r": 2.0
+  },
+  "universe": "nifty500",
+  "universe_label": "pit_nifty500;turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "coverage": {
+    "primary_only": 147,
+    "spliced": 876,
+    "tail_only": 0,
+    "missing": 52,
+    "glitch_dropped": []
+  },
+  "description": "Fresh Donchian breakout above the long-run average, stop at the 10-day low, target in units of initial risk.",
+  "in_sample": true,
+  "in_sample_note": "full-period run: one parameter set applied over the whole history, so every point is in-sample. The walk-forward run directory (_wf suffix) is the blind number.",
+  "runtime_seconds": 100.1
+}

@@ -1,0 +1,113 @@
+{
+  "strategy": "combine:MOM126@0.5+GILT@0.5",
+  "mode": "combine",
+  "start": "2020-06-01",
+  "end": "2026-07-24",
+  "universe": "blend",
+  "cost_bps": 10.0,
+  "rebalance": "weekly",
+  "n_trades": 0,
+  "cagr_pct": 15.562118,
+  "sharpe": 1.132023,
+  "sortino": 1.531786,
+  "max_drawdown_pct": -18.796729,
+  "calmar": 0.827916,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "total_return_pct": 143.176655,
+  "ann_vol_pct": 13.794158,
+  "n_sessions": 1529,
+  "n_components": 2,
+  "weights": {
+    "MOM126": 0.5,
+    "GILT": 0.5
+  },
+  "n_rebalances": 320,
+  "total_cost_pct": 0.433868,
+  "cost_drag_pct_per_yr": 0.07062,
+  "turnover_pct_per_yr": 70.619629,
+  "allow_late_start": false,
+  "late_components": {},
+  "invested_weight_at_start": 1.0,
+  "pct_sessions_in_cash": {
+    "MOM126": 0.0,
+    "GILT": 0.0
+  },
+  "weight_drift_max_abs_pct": {
+    "MOM126": 3.920027,
+    "GILT": 3.920027
+  },
+  "component_metrics": {
+    "MOM126": {
+      "total_return_pct": 290.521875,
+      "cagr_pct": 24.82471,
+      "sharpe": 0.976113,
+      "sortino": 1.309024,
+      "max_drawdown_pct": -42.397987,
+      "calmar": 0.585516,
+      "ann_vol_pct": 26.724317,
+      "n_sessions": 1529
+    },
+    "GILT": {
+      "total_return_pct": 37.161231,
+      "cagr_pct": 5.277798,
+      "sharpe": 0.995872,
+      "sortino": 1.511334,
+      "max_drawdown_pct": -7.972568,
+      "calmar": 0.661995,
+      "ann_vol_pct": 5.377905,
+      "n_sessions": 1529
+    }
+  },
+  "attribution_pct": {
+    "2020": {
+      "MOM126_contrib_pct": 13.523734,
+      "GILT_contrib_pct": 1.701562,
+      "cost_pct": -0.031327,
+      "total_return_pct": 15.193968
+    },
+    "2021": {
+      "MOM126_contrib_pct": 36.913116,
+      "GILT_contrib_pct": 1.061861,
+      "cost_pct": -0.087604,
+      "total_return_pct": 37.887374
+    },
+    "2022": {
+      "MOM126_contrib_pct": 3.716063,
+      "GILT_contrib_pct": 0.478267,
+      "cost_pct": -0.087565,
+      "total_return_pct": 4.106765
+    },
+    "2023": {
+      "MOM126_contrib_pct": 29.619974,
+      "GILT_contrib_pct": 4.056993,
+      "cost_pct": -0.066238,
+      "total_return_pct": 33.61073
+    },
+    "2024": {
+      "MOM126_contrib_pct": 14.819782,
+      "GILT_contrib_pct": 5.184442,
+      "cost_pct": -0.091413,
+      "total_return_pct": 19.912811
+    },
+    "2025": {
+      "MOM126_contrib_pct": -14.434032,
+      "GILT_contrib_pct": 3.146765,
+      "cost_pct": -0.059515,
+      "total_return_pct": -11.346783
+    },
+    "2026": {
+      "MOM126_contrib_pct": 2.336691,
+      "GILT_contrib_pct": 1.23262,
+      "cost_pct": -0.034291,
+      "total_return_pct": 3.53502
+    },
+    "ALL": {
+      "MOM126_contrib_pct": 110.918073,
+      "GILT_contrib_pct": 33.079626,
+      "cost_pct": -0.821044,
+      "total_return_pct": 143.176655
+    }
+  }
+}

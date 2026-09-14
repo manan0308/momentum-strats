@@ -1,0 +1,26 @@
+# wf_dma_ladder/fixed_both_ma100
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest
+# argv: python3 wf_classical_overlays.py --study dma --grid mode=both;ma_len=100 --no-full-reference --out outputs/wf_dma_ladder_rerun3/fixed_both_ma100
+# started: 2026-08-02T03:51:34+00:00
+
+loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+  base book (pinned): 12-1 cross-sectional momentum (lookback=252, skip_recent=21), top 20
+  index SMA(100): risk-on 69.4% of sessions
+1 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests, objective sharpe)
+    computing stock SMA(100) frame ...
+  fold 1/10 [2017-01-01..2017-12-31]: chose both_ma100 (train sharpe 0.83) -> OOS +64.1%
+  fold 2/10 [2018-01-01..2018-12-31]: chose both_ma100 (train sharpe 1.27) -> OOS -28.2%
+  fold 3/10 [2019-01-01..2019-12-31]: chose both_ma100 (train sharpe 0.67) -> OOS +5.2%
+  fold 4/10 [2020-01-01..2020-12-31]: chose both_ma100 (train sharpe 0.64) -> OOS +42.3%
+  fold 5/10 [2021-01-01..2021-12-31]: chose both_ma100 (train sharpe 0.86) -> OOS +99.4%
+  fold 6/10 [2022-01-01..2022-12-31]: chose both_ma100 (train sharpe 1.24) -> OOS +3.7%
+  fold 7/10 [2023-01-01..2023-12-31]: chose both_ma100 (train sharpe 1.18) -> OOS +49.6%
+  fold 8/10 [2024-01-01..2024-12-31]: chose both_ma100 (train sharpe 1.23) -> OOS +14.6%
+  fold 9/10 [2025-01-01..2025-12-31]: chose both_ma100 (train sharpe 1.21) -> OOS +10.4%
+  fold 10/10 [2026-01-01..2026-07-24]: chose both_ma100 (train sharpe 1.18) -> OOS +0.0%
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR 22.43%  Sharpe 1.26  MaxDD -29.4%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 32.92%  Sharpe 1.62  MaxDD -19.1%
+wrote outputs/wf_dma_ladder_rerun3/fixed_both_ma100  (6s)

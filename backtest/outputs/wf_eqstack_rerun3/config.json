@@ -1,0 +1,8 @@
+{
+  "argv": [
+    "--study",
+    "eqstack",
+    "--out",
+    "outputs/wf_eqstack_rerun3"
+  ]
+}

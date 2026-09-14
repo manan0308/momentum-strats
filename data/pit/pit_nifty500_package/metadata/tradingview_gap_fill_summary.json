@@ -1,0 +1,30 @@
+{
+  "daily_membership_missing_rows_before": 909,
+  "daily_membership_missing_rows_after": 386,
+  "daily_membership_missing_symbols_before": 19,
+  "daily_membership_missing_symbols_after": 18,
+  "filled_rows_from_tradingview": 523,
+  "symbols_with_any_tradingview_fill": [
+    "HEIDELBERG"
+  ],
+  "symbols_still_missing_after": [
+    "DUMMYABFRL",
+    "DUMMYHDLVR",
+    "DUMMYITC",
+    "DUMMYRAYMD",
+    "DUMMYRAYMN",
+    "DUMMYSANOF",
+    "DUMMYSIEMS",
+    "DUMMYSKFIN",
+    "DUMMYTATAM",
+    "DYNAMATECH",
+    "ESABINDIA",
+    "JIOFIN",
+    "JKIL",
+    "KKCL",
+    "MAHSCOOTER",
+    "PEL",
+    "RELINFRA",
+    "TDPOWERSYS"
+  ]
+}

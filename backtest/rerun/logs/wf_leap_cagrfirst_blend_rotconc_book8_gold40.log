@@ -1,0 +1,37 @@
+# wf_leap_cagrfirst_blend_rotconc_book8_gold40
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest
+# argv: python3 combine/combine.py --component EQUITY:outputs/wf_leap_cagrfirst_rotconc_sharpe_rerun3/equity_curve.csv:0.6 --component GOLD:../data/overlays/GOLDBEES.csv:0.4 --rebalance monthly --cost-bps 10 --out outputs/wf_leap_cagrfirst_blend_rotconc_book8_gold40_rerun3
+# started: 2026-08-02T05:03:50+00:00
+
+Blend: combine:EQUITY@0.6+GOLD@0.4
+Window: 2017-01-02 .. 2026-07-24  (2369 sessions, rebalance=monthly, cost=10.0bps)
+
+  CAGR                20.02%
+  Total return       471.78%
+  Sharpe               1.37
+  Sortino              1.94
+  Max drawdown       -24.67%
+  Calmar               0.81
+  Ann vol             14.34%
+  Rebalances            114
+  Total cost           0.32% of NAV (per-day normalised)
+
+Standalone components over the same window:
+  EQUITY       weight 60.0%  CAGR   20.32%  Sharpe  1.00  MaxDD  -36.71%
+  GOLD         weight 40.0%  CAGR   17.34%  Sharpe  1.10  MaxDD  -24.44%
+
+Attribution (contribution to return, %):
+period  EQUITY_contrib_pct  GOLD_contrib_pct  cost_pct  total_return_pct
+  2017               23.66              1.09     -0.03             24.72
+  2018               -6.41              2.63     -0.03             -3.82
+  2019               14.28              9.69     -0.04             23.93
+  2020               38.28              9.54     -0.05             47.76
+  2021               19.48             -1.78     -0.04             17.66
+  2022                6.87              5.15     -0.02             12.00
+  2023               29.35              6.30     -0.03             35.62
+  2024                5.31              7.86     -0.03             13.14
+  2025               -0.12             24.59     -0.04             24.42
+  2026                0.14              3.34     -0.03              3.46
+   ALL              256.32            216.36     -0.90            471.78
+
+Wrote outputs/wf_leap_cagrfirst_blend_rotconc_book8_gold40_rerun3/: equity_curve.csv summary.json config.json components.csv attribution.csv yearly_returns.csv

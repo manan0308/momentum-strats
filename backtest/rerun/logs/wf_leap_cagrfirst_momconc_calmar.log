@@ -1,0 +1,26 @@
+# wf_leap_cagrfirst_momconc_calmar
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest
+# argv: python3 leap_cagrfirst/run_leap.py --family momentum --objective calmar --grid lookback=63,126,252;top_n=5,8,10,15,25 --out outputs/wf_leap_cagrfirst_momconc_calmar_rerun3
+# started: 2026-08-01T20:30:36+00:00
+
+loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+15 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests, objective calmar)
+  fold 1/10 [2017-01-01..2017-12-31]: chose lb126_n8 (train calmar 1.52) -> OOS +99.5%
+  fold 2/10 [2018-01-01..2018-12-31]: chose lb126_n8 (train calmar 2.07) -> OOS -32.2%
+  fold 3/10 [2019-01-01..2019-12-31]: chose lb63_n5 (train calmar 0.91) -> OOS -3.8%
+  fold 4/10 [2020-01-01..2020-12-31]: chose lb252_n5 (train calmar 0.59) -> OOS +71.4%
+  fold 5/10 [2021-01-01..2021-12-31]: chose lb252_n5 (train calmar 0.66) -> OOS +92.9%
+  fold 6/10 [2022-01-01..2022-12-31]: chose lb252_n5 (train calmar 0.80) -> OOS -8.9%
+  fold 7/10 [2023-01-01..2023-12-31]: chose lb252_n5 (train calmar 0.68) -> OOS +96.0%
+  fold 8/10 [2024-01-01..2024-12-31]: chose lb252_n5 (train calmar 0.77) -> OOS -2.0%
+  fold 9/10 [2025-01-01..2025-12-31]: chose lb252_n5 (train calmar 0.72) -> OOS -5.6%
+  fold 10/10 [2026-01-01..2026-07-24]: chose lb252_n10 (train calmar 0.60) -> OOS +17.4%
+hindsight reference: best single parameter set over the whole span
+  lb252_n10: CAGR 28.3767%  Sharpe 1.0722  MaxDD -48.5585%
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR 24.86%  Sharpe 0.93  MaxDD -57.6%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 35.28%  Sharpe 1.19  MaxDD -36.7%
+wrote outputs/wf_leap_cagrfirst_momconc_calmar_rerun3  (134s)
+blind books were 90.9% invested on average; idle cash earned 0%/yr

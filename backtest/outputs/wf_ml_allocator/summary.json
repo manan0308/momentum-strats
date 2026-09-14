@@ -1,0 +1,50 @@
+{
+  "strategy": "ml_allocator_transformer",
+  "mode": "meta-allocation-walkforward",
+  "start": "2020-01-06",
+  "end": "2026-07-24",
+  "universe": "9 sleeves: 6 walk-forward OOS strategy curves + GOLDBEES + LTGILTBEES + cash",
+  "price_source": "backtest/outputs/wf_*/equity_curve.csv; data/db/indices.parquet",
+  "cost_model": "flat",
+  "cost_bps": 10.0,
+  "cost_note": "charged on one-way turnover between sleeves at each weekly reallocation",
+  "slippage_bps": 0.0,
+  "rebalance_mode": "weekly",
+  "n_folds": 7,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "architecture": "transformer",
+  "seed_sharpes": {
+    "0": 1.215,
+    "1": 1.358,
+    "2": 1.358
+  },
+  "cagr_pct": 17.51,
+  "sharpe": 1.362,
+  "sortino": 1.821,
+  "max_drawdown_pct": -20.31,
+  "calmar": 0.862,
+  "ann_vol_pct": 12.42,
+  "alpha_NIFTY500_pct": 9.91,
+  "beta_NIFTY500": 0.48,
+  "alpha_NIFTY_MIDCAP150_pct": 6.2,
+  "beta_NIFTY_MIDCAP150": 0.498,
+  "n_sessions": 1621,
+  "yearly_returns_pct": {
+    "2020": 21.98,
+    "2021": 24.3,
+    "2022": 6.05,
+    "2023": 37.57,
+    "2024": 10.8,
+    "2025": 7.73,
+    "2026": 6.92
+  },
+  "avg_weekly_turnover": 0.1552,
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": 0.8633216007699017
+}

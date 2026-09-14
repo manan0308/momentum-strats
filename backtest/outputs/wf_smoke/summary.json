@@ -1,0 +1,22 @@
+{
+  "strategy": "walkforward_sharpe",
+  "mode": "portfolio-walkforward",
+  "start": "2023-01-03",
+  "end": "2024-06-28",
+  "universe": "pit_nifty500",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "capital": 1000000.0,
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 3,
+  "grid": "lookback=63,126;top_n=10,15",
+  "select_by": "sharpe",
+  "cagr_pct": 35.7323,
+  "sharpe": 1.3146,
+  "sortino": 1.7402,
+  "max_drawdown_pct": -19.2343,
+  "calmar": 1.8577
+}

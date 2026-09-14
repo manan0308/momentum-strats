@@ -1,0 +1,11 @@
+{
+  "contract": "momentum-dataset-release",
+  "contract_version": 1,
+  "generation_id": "20260812T115652.406683Z-cc4c723088b1",
+  "generation_manifest_sha256": "20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+  "release_tag": "data-20260812",
+  "archive": "india-nifty-momentum-dataset-20260812T115652.406683Z-cc4c723088b1.tar.zst",
+  "archive_size_bytes": 642274785,
+  "archive_sha256": "591266df45d814b40ecd4cfcfc563d58620fca76a939fa956017f2296fa7695c",
+  "download_url": "https://github.com/manan0308/momentum-strats/releases/download/data-20260812/india-nifty-momentum-dataset-20260812T115652.406683Z-cc4c723088b1.tar.zst"
+}

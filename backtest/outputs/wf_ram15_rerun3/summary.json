@@ -1,0 +1,140 @@
+{
+  "strategy": "ram15_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2017-01-02",
+  "end": "2026-07-24",
+  "universe": "pit_nifty500;turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "monthly",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 10,
+  "grid": "w6m=0.5,0.7,0.9;n_hold=10,15,20",
+  "select_by": "sharpe",
+  "train_start": "2014-01-01",
+  "first_test_start": "2017-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2017-01-01",
+      "w6m": 0.5,
+      "n_hold": 20
+    },
+    {
+      "fold": 2,
+      "test_start": "2018-01-01",
+      "w6m": 0.9,
+      "n_hold": 15
+    },
+    {
+      "fold": 3,
+      "test_start": "2019-01-01",
+      "w6m": 0.5,
+      "n_hold": 20
+    },
+    {
+      "fold": 4,
+      "test_start": "2020-01-01",
+      "w6m": 0.5,
+      "n_hold": 20
+    },
+    {
+      "fold": 5,
+      "test_start": "2021-01-01",
+      "w6m": 0.9,
+      "n_hold": 10
+    },
+    {
+      "fold": 6,
+      "test_start": "2022-01-01",
+      "w6m": 0.9,
+      "n_hold": 10
+    },
+    {
+      "fold": 7,
+      "test_start": "2023-01-01",
+      "w6m": 0.5,
+      "n_hold": 20
+    },
+    {
+      "fold": 8,
+      "test_start": "2024-01-01",
+      "w6m": 0.9,
+      "n_hold": 10
+    },
+    {
+      "fold": 9,
+      "test_start": "2025-01-01",
+      "w6m": 0.9,
+      "n_hold": 10
+    },
+    {
+      "fold": 10,
+      "test_start": "2026-01-01",
+      "w6m": 0.9,
+      "n_hold": 15
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 3,
+    "w6m_values": [
+      0.5,
+      0.9
+    ],
+    "n_hold_values": [
+      10,
+      15,
+      20
+    ]
+  },
+  "oos_fold_returns_pct": [
+    38.66,
+    -17.82,
+    13.25,
+    29.18,
+    97.53,
+    -3.8,
+    43.78,
+    13.74,
+    -7.16,
+    10.08
+  ],
+  "oos_fold_hit_rate_pct": 70.0,
+  "cagr_pct": 19.0546,
+  "sharpe": 0.9309,
+  "sortino": 1.2668,
+  "max_drawdown_pct": -38.387,
+  "calmar": 0.4964,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 29.1878,
+    "sharpe": 1.2469,
+    "sortino": 1.7093,
+    "max_drawdown_pct": -32.4414,
+    "calmar": 0.8997
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "w6m": 0.9,
+      "n_hold": 15
+    },
+    "start": "2014-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": 24.8582,
+    "sharpe": 1.1229,
+    "sortino": 1.5195,
+    "max_drawdown_pct": -43.2893,
+    "calmar": 0.5742
+  }
+}

@@ -1,0 +1,31 @@
+# wf_champ_blend
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest
+# argv: python3 wf_champion_upgrades.py --study blend --exit-rank 8 --weighting equal --out outputs/wf_champ_blend_rerun3
+# started: 2026-08-02T04:20:10+00:00
+
+loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+  GOLDBEES tradable from 2013-01-28
+  SILVERBEES tradable from 2022-03-07
+  LTGILTBEES tradable from 2019-11-28
+  equity sleeve frozen at mom_lowvol top-8 median, nobuf_equal
+19 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests, objective sharpe)
+  fold 1/10 [2017-01-01..2017-12-31]: chose eq1_none (train sharpe 1.49) -> OOS +54.1%
+  fold 2/10 [2018-01-01..2018-12-31]: chose eq1_none (train sharpe 1.96) -> OOS -1.0%
+  fold 3/10 [2019-01-01..2019-12-31]: chose eq0.7_gold (train sharpe 1.61) -> OOS +10.9%
+  fold 4/10 [2020-01-01..2020-12-31]: chose eq0.6_gold (train sharpe 1.59) -> OOS +32.1%
+  fold 5/10 [2021-01-01..2021-12-31]: chose eq0.6_gold (train sharpe 1.57) -> OOS +48.1%
+  fold 6/10 [2022-01-01..2022-12-31]: chose eq0.6_thirds (train sharpe 1.73) -> OOS +14.1%
+  fold 7/10 [2023-01-01..2023-12-31]: chose eq0.6_gold (train sharpe 1.68) -> OOS +30.7%
+  fold 8/10 [2024-01-01..2024-12-31]: chose eq0.6_gold (train sharpe 1.78) -> OOS +32.9%
+  fold 9/10 [2025-01-01..2025-12-31]: chose eq0.6_gold (train sharpe 1.84) -> OOS +31.8%
+  fold 10/10 [2026-01-01..2026-07-24]: chose eq0.5_gold (train sharpe 1.87) -> OOS +2.6%
+hindsight reference: best single parameter set over the whole span
+  eq0.6_gold: CAGR 24.4228%  Sharpe 1.696  MaxDD -24.495%
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR 25.68%  Sharpe 1.63  MaxDD -27.0%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 30.03%  Sharpe 1.98  MaxDD -15.6%
+wrote outputs/wf_champ_blend_rerun3  (497s)
+blind selection kept a defensive sleeve in 8/10 folds; chose a non-gold pattern in 1: [('2022', 'thirds')]
+cache: 151 cross-sections computed, 19933 reused

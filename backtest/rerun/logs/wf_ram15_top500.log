@@ -1,0 +1,26 @@
+# wf_ram15_top500
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest
+# argv: python3 wf_all_market.py --family ram15 --universe top500 --out outputs/wf_ram15_top500_rerun3
+# started: 2026-08-01T20:46:31+00:00
+
+loading 3076 ever-members of top500 (top500) from all_market_adjusted.parquet
+  store: 1956 symbols with bars in window
+  eligible names/day: min 485 median 498 max 500
+  sessions 2016-01-01 -> 2026-07-24 (2612)
+9 parameter combos x 9 folds (expanding train from 2016-01-01, 12m tests, objective sharpe)
+  fold 1/9 [2018-01-01..2018-12-31]: chose w6m0.7_n10 (train sharpe 1.50) -> OOS -22.0%
+  fold 2/9 [2019-01-01..2019-12-31]: chose w6m0.5_n20 (train sharpe 0.60) -> OOS +8.5%
+  fold 3/9 [2020-01-01..2020-12-31]: chose w6m0.5_n15 (train sharpe 0.58) -> OOS +52.5%
+  fold 4/9 [2021-01-01..2021-12-31]: chose w6m0.5_n10 (train sharpe 0.93) -> OOS +55.2%
+  fold 5/9 [2022-01-01..2022-12-31]: chose w6m0.5_n15 (train sharpe 1.10) -> OOS +6.5%
+  fold 6/9 [2023-01-01..2023-12-31]: chose w6m0.5_n15 (train sharpe 0.97) -> OOS +50.7%
+  fold 7/9 [2024-01-01..2024-12-31]: chose w6m0.5_n15 (train sharpe 1.05) -> OOS -0.5%
+  fold 8/9 [2025-01-01..2025-12-31]: chose w6m0.9_n15 (train sharpe 1.01) -> OOS -6.2%
+  fold 9/9 [2026-01-01..2026-07-24]: chose w6m0.9_n15 (train sharpe 0.81) -> OOS +16.4%
+hindsight reference: best single parameter set over the whole span
+  w6m0.5_n20: CAGR 18.7238%  Sharpe 0.8569  MaxDD -38.7278%
+
+Stitched OOS 2018-01-01 -> 2026-07-24: CAGR 15.72%  Sharpe 0.74  MaxDD -47.9%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 27.40%  Sharpe 1.12  MaxDD -25.7%
+wrote outputs/wf_ram15_top500_rerun3  (93s)
+total 108s

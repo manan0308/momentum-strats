@@ -1,0 +1,77 @@
+# wf_event_alloc_breakout
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest
+# argv: python3 wf_event_alloc.py --sleeve breakout --out outputs/wf_event_alloc_breakout_rerun3
+# started: 2026-08-01T20:28:49+00:00
+
+loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+building breakout panels over 1023 symbols
+  frozen signal: hh_lookback=40 vol_mult=1.5 target_r=3 (8 of 10 folds in the published run)
+  42921 signal rows; ranking columns ['rank_momentum126', 'rank_signal_score', 'rank_fifo', 'rank_random0', 'rank_random1', 'rank_random2']
+  rank correlation between the allocation orderings:
+                   rank_momentum126  rank_signal_score  rank_fifo  rank_random0  rank_random1  rank_random2
+rank_momentum126              1.000              0.009      0.064         0.001        -0.004        -0.003
+rank_signal_score             0.009              1.000     -0.042        -0.006         0.008         0.005
+rank_fifo                     0.064             -0.042      1.000        -0.003        -0.001        -0.001
+rank_random0                  0.001             -0.006     -0.003         1.000        -0.001         0.000
+rank_random1                 -0.004              0.008     -0.001        -0.001         1.000         0.007
+rank_random2                 -0.003              0.005     -0.001         0.000         0.007         1.000
+  baseline cell agrees with run_event_backtest to 0.0e+00 on fold 1
+
+surface: 36 cells x 10 blind windows (18 grid + 18 no-skill controls)
+  fold 1/10 [2017-01-01..2017-12-31]: 4527 plans
+  fold 2/10 [2018-01-01..2018-12-31]: 1932 plans
+  fold 3/10 [2019-01-01..2019-12-31]: 1873 plans
+  fold 4/10 [2020-01-01..2020-12-31]: 3943 plans
+  fold 5/10 [2021-01-01..2021-12-31]: 5484 plans
+  fold 6/10 [2022-01-01..2022-12-31]: 3147 plans
+  fold 7/10 [2023-01-01..2023-12-31]: 5031 plans
+  fold 8/10 [2024-01-01..2024-12-31]: 4612 plans
+  fold 9/10 [2025-01-01..2025-12-31]: 2531 plans
+  fold 10/10 [2026-01-01..2026-07-24]: 1651 plans
+
+allocation surface, blind 10-fold stitch, ranked by Sharpe:
+                 label  cagr_pct  sharpe  max_drawdown_pct  taken_pct  trades_per_year  taken_profit_factor  population_profit_factor
+ s40_momentum126_equal      5.22   0.380             -39.6       10.5            381.0                1.184                     1.241
+        s40_fifo_equal      4.51   0.361             -38.9       10.4            378.0                1.177                     1.241
+ s20_momentum126_equal      3.00   0.251             -43.5        5.7            207.0                1.105                     1.241
+        s20_fifo_equal      2.44   0.228             -40.5        5.6            204.0                1.118                     1.241
+s40_signal_score_equal      2.33   0.226             -43.3       10.5            382.0                1.128                     1.241
+  s20_momentum126_risk      1.77   0.195             -53.0        4.3            156.0                1.149                     1.241
+  s40_momentum126_risk      1.73   0.193             -53.0        4.3            156.0                1.147                     1.241
+ s10_momentum126_equal      1.67   0.191             -55.4        3.0            110.0                1.079                     1.241
+        s10_fifo_equal      1.10   0.158             -42.2        2.9            106.0                1.063                     1.241
+  s10_momentum126_risk      0.88   0.151             -54.1        3.0            110.0                1.079                     1.241
+         s20_fifo_risk      0.67   0.134             -44.7        4.0            147.0                1.064                     1.241
+         s40_fifo_risk      0.58   0.129             -44.7        4.1            147.0                1.064                     1.241
+         s10_fifo_risk      0.55   0.127             -44.8        2.9            106.0                1.063                     1.241
+s20_signal_score_equal     -0.53   0.063             -41.7        5.7            205.0                1.046                     1.241
+ s40_signal_score_risk     -1.98   0.003             -44.3        4.1            147.0                1.038                     1.241
+ s20_signal_score_risk     -1.98   0.003             -44.3        4.1            147.0                1.038                     1.241
+ s10_signal_score_risk     -3.19  -0.065             -43.0        2.9            106.0                0.972                     1.241
+s10_signal_score_equal     -3.54  -0.070             -44.0        2.9            106.0                0.972                     1.241
+
+baseline cell s10_momentum126_risk: CAGR 0.88%  Sharpe 0.151  vs published -1.5741% / 0.0361
+
+18 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests, objective sharpe)
+  fold 1/10 [2017-01-01..2017-12-31]: chose s10_momentum126_equal (train sharpe 1.01) -> OOS +43.1%
+  fold 2/10 [2018-01-01..2018-12-31]: chose s10_momentum126_equal (train sharpe 1.13) -> OOS -40.5%
+  fold 3/10 [2019-01-01..2019-12-31]: chose s10_momentum126_equal (train sharpe 0.53) -> OOS +12.5%
+  fold 4/10 [2020-01-01..2020-12-31]: chose s10_momentum126_equal (train sharpe 0.57) -> OOS +22.0%
+  fold 5/10 [2021-01-01..2021-12-31]: chose s40_fifo_risk (train sharpe 0.68) -> OOS +24.1%
+  fold 6/10 [2022-01-01..2022-12-31]: chose s10_momentum126_equal (train sharpe 0.83) -> OOS -24.3%
+  fold 7/10 [2023-01-01..2023-12-31]: chose s10_momentum126_equal (train sharpe 0.67) -> OOS +38.0%
+  fold 8/10 [2024-01-01..2024-12-31]: chose s10_momentum126_equal (train sharpe 0.83) -> OOS +6.2%
+  fold 9/10 [2025-01-01..2025-12-31]: chose s10_momentum126_equal (train sharpe 0.80) -> OOS -31.1%
+  fold 10/10 [2026-01-01..2026-07-24]: chose s10_momentum126_equal (train sharpe 0.62) -> OOS -18.2%
+hindsight reference: best single parameter set over the whole span
+  s40_momentum126_equal: CAGR 9.0839%  Sharpe 0.5804  MaxDD -35.695%
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR -1.04%  Sharpe 0.07  MaxDD -55.4%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 0.85%  Sharpe 0.16  MaxDD -55.4%
+wrote outputs/wf_event_alloc_breakout_rerun3  (275s)
+
+blind allocation walk-forward: CAGR -1.0351%  Sharpe 0.0698  vs published -1.5741% / 0.0361
+plan builds: 21 (one per window, shared by every cell)
+total 347s

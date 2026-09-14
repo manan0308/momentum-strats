@@ -1,0 +1,202 @@
+{
+  "strategy": "relative_strength_allmarket_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2018-01-01",
+  "end": "2026-07-24",
+  "universe": "all_market_top500(top500);turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/db/all_market_adjusted.parquet",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "monthly",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 9,
+  "grid": "lookback=126,252;skip_recent=0,21;top_n=25,50",
+  "select_by": "sharpe",
+  "train_start": "2016-01-01",
+  "first_test_start": "2018-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2018-01-01",
+      "lookback": 252,
+      "skip_recent": 0,
+      "top_n": 25
+    },
+    {
+      "fold": 2,
+      "test_start": "2019-01-01",
+      "lookback": 252,
+      "skip_recent": 0,
+      "top_n": 25
+    },
+    {
+      "fold": 3,
+      "test_start": "2020-01-01",
+      "lookback": 252,
+      "skip_recent": 0,
+      "top_n": 25
+    },
+    {
+      "fold": 4,
+      "test_start": "2021-01-01",
+      "lookback": 252,
+      "skip_recent": 0,
+      "top_n": 25
+    },
+    {
+      "fold": 5,
+      "test_start": "2022-01-01",
+      "lookback": 252,
+      "skip_recent": 21,
+      "top_n": 25
+    },
+    {
+      "fold": 6,
+      "test_start": "2023-01-01",
+      "lookback": 252,
+      "skip_recent": 21,
+      "top_n": 25
+    },
+    {
+      "fold": 7,
+      "test_start": "2024-01-01",
+      "lookback": 252,
+      "skip_recent": 21,
+      "top_n": 25
+    },
+    {
+      "fold": 8,
+      "test_start": "2025-01-01",
+      "lookback": 252,
+      "skip_recent": 0,
+      "top_n": 50
+    },
+    {
+      "fold": 9,
+      "test_start": "2026-01-01",
+      "lookback": 252,
+      "skip_recent": 21,
+      "top_n": 50
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 4,
+    "lookback_values": [
+      252
+    ],
+    "skip_recent_values": [
+      0,
+      21
+    ],
+    "top_n_values": [
+      25,
+      50
+    ]
+  },
+  "oos_fold_returns_pct": [
+    -27.92,
+    -3.55,
+    38.56,
+    53.64,
+    -14.45,
+    93.06,
+    5.46,
+    1.5,
+    13.97
+  ],
+  "oos_fold_hit_rate_pct": 66.7,
+  "cagr_pct": 13.6188,
+  "sharpe": 0.6576,
+  "sortino": 0.8753,
+  "max_drawdown_pct": -59.0463,
+  "calmar": 0.2306,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 30.1755,
+    "sharpe": 1.2317,
+    "sortino": 1.6675,
+    "max_drawdown_pct": -32.1925,
+    "calmar": 0.9373
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "lookback": 252,
+      "skip_recent": 0,
+      "top_n": 50
+    },
+    "start": "2016-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": 17.2616,
+    "sharpe": 0.8288,
+    "sortino": 1.0943,
+    "max_drawdown_pct": -55.4097,
+    "calmar": 0.3115
+  },
+  "family": "csmom",
+  "universe_name": "top500",
+  "universe_bands": [
+    "top500"
+  ],
+  "eligible_names_median_by_year": {
+    "2016": 497,
+    "2017": 498,
+    "2018": 499,
+    "2019": 498,
+    "2020": 499,
+    "2021": 498,
+    "2022": 498,
+    "2023": 498,
+    "2024": 496,
+    "2025": 497,
+    "2026": 497
+  },
+  "band_median_turnover_cr_by_year": {
+    "2016": {
+      "top500": 8.59
+    },
+    "2017": {
+      "top500": 16.06
+    },
+    "2018": {
+      "top500": 16.7
+    },
+    "2019": {
+      "top500": 10.54
+    },
+    "2020": {
+      "top500": 15.85
+    },
+    "2021": {
+      "top500": 34.02
+    },
+    "2022": {
+      "top500": 34.34
+    },
+    "2023": {
+      "top500": 49.36
+    },
+    "2024": {
+      "top500": 88.06
+    },
+    "2025": {
+      "top500": 74.14
+    },
+    "2026": {
+      "top500": 101.62
+    }
+  },
+  "cache": {
+    "dates_computed": 508,
+    "reused": 5795
+  }
+}

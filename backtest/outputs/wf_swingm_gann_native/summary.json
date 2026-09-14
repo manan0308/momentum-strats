@@ -1,0 +1,178 @@
+{
+  "strategy": "swing_method_gann_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2017-01-02",
+  "end": "2026-07-24",
+  "universe": "pit_nifty500;turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "event-swing",
+  "n_trades": 1898,
+  "win_rate_pct": 37.93,
+  "profit_factor": 1.054,
+  "exposure_avg": 0.9708,
+  "n_folds": 10,
+  "grid": "days=2,3,4",
+  "select_by": "sharpe",
+  "train_start": "2014-01-01",
+  "first_test_start": "2017-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2017-01-01",
+      "days": 3
+    },
+    {
+      "fold": 2,
+      "test_start": "2018-01-01",
+      "days": 3
+    },
+    {
+      "fold": 3,
+      "test_start": "2019-01-01",
+      "days": 3
+    },
+    {
+      "fold": 4,
+      "test_start": "2020-01-01",
+      "days": 3
+    },
+    {
+      "fold": 5,
+      "test_start": "2021-01-01",
+      "days": 3
+    },
+    {
+      "fold": 6,
+      "test_start": "2022-01-01",
+      "days": 3
+    },
+    {
+      "fold": 7,
+      "test_start": "2023-01-01",
+      "days": 3
+    },
+    {
+      "fold": 8,
+      "test_start": "2024-01-01",
+      "days": 3
+    },
+    {
+      "fold": 9,
+      "test_start": "2025-01-01",
+      "days": 3
+    },
+    {
+      "fold": 10,
+      "test_start": "2026-01-01",
+      "days": 4
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 2,
+    "days_values": [
+      3,
+      4
+    ]
+  },
+  "oos_fold_returns_pct": [
+    38.81,
+    -25.11,
+    -4.2,
+    14.7,
+    54.02,
+    -7.09,
+    16.7,
+    9.79,
+    -25.49,
+    -3.06
+  ],
+  "oos_fold_hit_rate_pct": 50.0,
+  "cagr_pct": 4.4266,
+  "sharpe": 0.3189,
+  "sortino": 0.4353,
+  "max_drawdown_pct": -43.5315,
+  "calmar": 0.1017,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 7.1042,
+    "sharpe": 0.4469,
+    "sortino": 0.6089,
+    "max_drawdown_pct": -43.1633,
+    "calmar": 0.1646
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "days": 4
+    },
+    "start": "2014-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": 10.654,
+    "sharpe": 0.6152,
+    "sortino": 0.8521,
+    "max_drawdown_pct": -44.4425,
+    "calmar": 0.2397
+  },
+  "family": "swing_methods",
+  "method": "gann",
+  "method_number": 2,
+  "source": "strategies/swing_methods/strat_gann.py",
+  "signal_source": "imported, not transcribed \u2014 build() is the original function",
+  "mode_note": "event replay on entry/exit signal panels: signal at t close, fill at t+1 open, 10 equal-weight 10% slots, candidates ranked by score, member gates new entries only",
+  "slots": 10,
+  "slot_weight": 0.1,
+  "simulator": "port of strategies/swing_methods/sim.py::portfolio_sim",
+  "simulator_equivalence_check": {
+    "window": "2014-01-01..2026-07-24",
+    "params": {
+      "days": 2
+    },
+    "reference_total_return_pct": -75.9922,
+    "port_total_return_pct": -75.9922,
+    "max_abs_nav_gap": 0.0,
+    "reference_trades": 5808,
+    "port_trades": 5808,
+    "passed": true
+  },
+  "costs": {
+    "profile": "native",
+    "cost_model": "flat",
+    "slippage_bps": 0.0,
+    "note": "flat 0.2% per side, no slippage \u2014 strategies/swing_methods/sim.py's own COST literal, so this column is comparable with out/REPORT.md",
+    "round_trip_bps_at_1lakh": 40.0
+  },
+  "sector_map": null,
+  "entry_signals_built": {
+    "days2": 227794,
+    "days3": 106713,
+    "days4": 53749
+  },
+  "cache": {
+    "signal_panels_built": 3,
+    "reused": 40
+  },
+  "published_full_period_pit_cagr_pct": 4.9,
+  "published_note": "strategies/swing_methods/out/REPORT.md, full-period PIT 2014-2026 at default parameters and 0.2%/side \u2014 in-sample, no selection protocol",
+  "blind_trade_stats": {
+    "n_trades": 1898,
+    "trades_per_year": 198.6,
+    "win_rate_pct": 37.93,
+    "avg_net_return_pct": 0.166,
+    "median_net_return_pct": -1.57,
+    "profit_factor": 1.054,
+    "avg_hold_sessions": 11.6,
+    "exit_reason_pct": {
+      "signal": 99.9,
+      "delist": 0.1
+    },
+    "exposure_avg": 0.9708
+  }
+}

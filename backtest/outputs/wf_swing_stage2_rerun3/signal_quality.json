@@ -1,0 +1,218 @@
+{
+  "note": "every plan the sleeve generated inside a blind test window, taken or skipped for want of a slot, costed at the nominal slot order size",
+  "blind_pooled": {
+    "n_candidates": 658,
+    "win_rate_pct": 48.02,
+    "avg_net_return_pct": 3.268,
+    "median_net_return_pct": -1.137,
+    "avg_net_r": 0.218,
+    "profit_factor": 1.564,
+    "avg_hold_sessions": 38.7,
+    "exit_reason_pct": {
+      "stop": 43.3,
+      "target": 30.9,
+      "period_end": 19.6,
+      "time_stop": 6.2
+    }
+  },
+  "by_fold": {
+    "1": {
+      "n_candidates": 42,
+      "win_rate_pct": 64.29,
+      "avg_net_return_pct": 9.426,
+      "median_net_return_pct": 16.041,
+      "avg_net_r": 0.729,
+      "profit_factor": 2.401,
+      "avg_hold_sessions": 38.4,
+      "exit_reason_pct": {
+        "target": 40.5,
+        "stop": 31.0,
+        "period_end": 23.8,
+        "time_stop": 4.8
+      }
+    },
+    "2": {
+      "n_candidates": 109,
+      "win_rate_pct": 40.37,
+      "avg_net_return_pct": -1.999,
+      "median_net_return_pct": -6.697,
+      "avg_net_r": -0.101,
+      "profit_factor": 0.755,
+      "avg_hold_sessions": 38.8,
+      "exit_reason_pct": {
+        "stop": 55.0,
+        "target": 22.0,
+        "period_end": 18.3,
+        "time_stop": 4.6
+      }
+    },
+    "3": {
+      "n_candidates": 84,
+      "win_rate_pct": 60.71,
+      "avg_net_return_pct": 6.5,
+      "median_net_return_pct": 7.884,
+      "avg_net_r": 0.599,
+      "profit_factor": 2.664,
+      "avg_hold_sessions": 44.5,
+      "exit_reason_pct": {
+        "target": 41.7,
+        "stop": 34.5,
+        "period_end": 22.6,
+        "time_stop": 1.2
+      }
+    },
+    "4": {
+      "n_candidates": 32,
+      "win_rate_pct": 75.0,
+      "avg_net_return_pct": 20.849,
+      "median_net_return_pct": 22.684,
+      "avg_net_r": 1.01,
+      "profit_factor": 8.829,
+      "avg_hold_sessions": 52.5,
+      "exit_reason_pct": {
+        "target": 59.4,
+        "stop": 21.9,
+        "time_stop": 18.8
+      }
+    },
+    "5": {
+      "n_candidates": 14,
+      "win_rate_pct": 50.0,
+      "avg_net_return_pct": 1.949,
+      "median_net_return_pct": -0.664,
+      "avg_net_r": 0.122,
+      "profit_factor": 1.316,
+      "avg_hold_sessions": 21.4,
+      "exit_reason_pct": {
+        "period_end": 50.0,
+        "stop": 28.6,
+        "target": 21.4
+      }
+    },
+    "6": {
+      "n_candidates": 73,
+      "win_rate_pct": 45.21,
+      "avg_net_return_pct": 2.801,
+      "median_net_return_pct": -7.579,
+      "avg_net_r": 0.183,
+      "profit_factor": 1.417,
+      "avg_hold_sessions": 44.3,
+      "exit_reason_pct": {
+        "stop": 50.7,
+        "target": 34.2,
+        "time_stop": 8.2,
+        "period_end": 6.8
+      }
+    },
+    "7": {
+      "n_candidates": 56,
+      "win_rate_pct": 57.14,
+      "avg_net_return_pct": 6.247,
+      "median_net_return_pct": 11.216,
+      "avg_net_r": 0.651,
+      "profit_factor": 2.553,
+      "avg_hold_sessions": 46.7,
+      "exit_reason_pct": {
+        "target": 53.6,
+        "stop": 37.5,
+        "time_stop": 8.9
+      }
+    },
+    "8": {
+      "n_candidates": 51,
+      "win_rate_pct": 47.06,
+      "avg_net_return_pct": 2.487,
+      "median_net_return_pct": -0.554,
+      "avg_net_r": 0.106,
+      "profit_factor": 1.586,
+      "avg_hold_sessions": 32.1,
+      "exit_reason_pct": {
+        "period_end": 51.0,
+        "stop": 25.5,
+        "target": 15.7,
+        "time_stop": 7.8
+      }
+    },
+    "9": {
+      "n_candidates": 127,
+      "win_rate_pct": 37.01,
+      "avg_net_return_pct": -0.119,
+      "median_net_return_pct": -6.439,
+      "avg_net_r": -0.116,
+      "profit_factor": 0.98,
+      "avg_hold_sessions": 33.9,
+      "exit_reason_pct": {
+        "stop": 46.5,
+        "period_end": 26.0,
+        "target": 18.1,
+        "time_stop": 9.4
+      }
+    },
+    "10": {
+      "n_candidates": 70,
+      "win_rate_pct": 38.57,
+      "avg_net_return_pct": 0.939,
+      "median_net_return_pct": -7.547,
+      "avg_net_r": -0.011,
+      "profit_factor": 1.146,
+      "avg_hold_sessions": 30.0,
+      "exit_reason_pct": {
+        "stop": 60.0,
+        "target": 27.1,
+        "period_end": 12.9
+      }
+    }
+  },
+  "slot_pressure": {
+    "1": {
+      "n_signals": 44,
+      "n_candidate_plans": 42,
+      "n_plans_skipped_no_slot": 12
+    },
+    "2": {
+      "n_signals": 112,
+      "n_candidate_plans": 109,
+      "n_plans_skipped_no_slot": 65
+    },
+    "3": {
+      "n_signals": 88,
+      "n_candidate_plans": 84,
+      "n_plans_skipped_no_slot": 42
+    },
+    "4": {
+      "n_signals": 34,
+      "n_candidate_plans": 32,
+      "n_plans_skipped_no_slot": 10
+    },
+    "5": {
+      "n_signals": 14,
+      "n_candidate_plans": 14,
+      "n_plans_skipped_no_slot": 3
+    },
+    "6": {
+      "n_signals": 73,
+      "n_candidate_plans": 73,
+      "n_plans_skipped_no_slot": 30
+    },
+    "7": {
+      "n_signals": 57,
+      "n_candidate_plans": 56,
+      "n_plans_skipped_no_slot": 26
+    },
+    "8": {
+      "n_signals": 54,
+      "n_candidate_plans": 51,
+      "n_plans_skipped_no_slot": 20
+    },
+    "9": {
+      "n_signals": 130,
+      "n_candidate_plans": 127,
+      "n_plans_skipped_no_slot": 70
+    },
+    "10": {
+      "n_signals": 72,
+      "n_candidate_plans": 70,
+      "n_plans_skipped_no_slot": 35
+    }
+  }
+}

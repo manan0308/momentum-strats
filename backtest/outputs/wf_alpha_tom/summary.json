@@ -1,0 +1,161 @@
+{
+  "strategy": "alpha_tom_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2017-01-02",
+  "end": "2026-07-24",
+  "universe": "pit_nifty500;turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "monthly",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 10,
+  "grid": "pre=1,2;post=3,5;mid=0,0.5,1",
+  "select_by": "sharpe",
+  "train_start": "2014-01-01",
+  "first_test_start": "2017-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2017-01-01",
+      "pre": 2,
+      "post": 3,
+      "mid": 0.0
+    },
+    {
+      "fold": 2,
+      "test_start": "2018-01-01",
+      "pre": 2,
+      "post": 3,
+      "mid": 0.0
+    },
+    {
+      "fold": 3,
+      "test_start": "2019-01-01",
+      "pre": 2,
+      "post": 3,
+      "mid": 0.5
+    },
+    {
+      "fold": 4,
+      "test_start": "2020-01-01",
+      "pre": 2,
+      "post": 3,
+      "mid": 0.5
+    },
+    {
+      "fold": 5,
+      "test_start": "2021-01-01",
+      "pre": 2,
+      "post": 5,
+      "mid": 0.5
+    },
+    {
+      "fold": 6,
+      "test_start": "2022-01-01",
+      "pre": 2,
+      "post": 5,
+      "mid": 0.5
+    },
+    {
+      "fold": 7,
+      "test_start": "2023-01-01",
+      "pre": 2,
+      "post": 5,
+      "mid": 0.0
+    },
+    {
+      "fold": 8,
+      "test_start": "2024-01-01",
+      "pre": 2,
+      "post": 5,
+      "mid": 0.0
+    },
+    {
+      "fold": 9,
+      "test_start": "2025-01-01",
+      "pre": 2,
+      "post": 5,
+      "mid": 0.5
+    },
+    {
+      "fold": 10,
+      "test_start": "2026-01-01",
+      "pre": 2,
+      "post": 5,
+      "mid": 0.5
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 4,
+    "pre_values": [
+      2
+    ],
+    "post_values": [
+      3,
+      5
+    ],
+    "mid_values": [
+      0.0,
+      0.5
+    ]
+  },
+  "oos_fold_returns_pct": [
+    18.29,
+    -4.41,
+    3.22,
+    25.88,
+    74.67,
+    19.03,
+    32.59,
+    17.84,
+    10.37,
+    3.79
+  ],
+  "oos_fold_hit_rate_pct": 90.0,
+  "cagr_pct": 19.4586,
+  "sharpe": 1.4647,
+  "sortino": 2.1941,
+  "max_drawdown_pct": -23.3682,
+  "calmar": 0.8327,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 28.5227,
+    "sharpe": 1.9248,
+    "sortino": 2.9759,
+    "max_drawdown_pct": -15.4194,
+    "calmar": 1.8498
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "pre": 2,
+      "post": 5,
+      "mid": 0.5
+    },
+    "start": "2014-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": 26.1277,
+    "sharpe": 1.7046,
+    "sortino": 2.5697,
+    "max_drawdown_pct": -24.2317,
+    "calmar": 1.0782
+  },
+  "paper": "Ariel (1987) JFE 18(1); Lakonishok & Smidt (1988) RFS 1(4)",
+  "panel": "pit",
+  "feature_dates_computed": 151,
+  "frozen_book": {
+    "top_n": 8,
+    "vol_split": "median"
+  },
+  "overlay_cost_note": "exposure scales the frozen book's daily return; the commission and slippage of moving between mid and full exposure are NOT charged"
+}

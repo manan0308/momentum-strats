@@ -1,0 +1,5 @@
+# Local UI cache and the user's own run history — regenerable, never committed.
+# (These were covered by the repo-root .gitignore as webapp/runs/ and
+# webapp/compare/ before this package moved under results/app/.)
+runs/
+compare/

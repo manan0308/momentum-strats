@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "kind": "generated_compatibility_views",
+  "canonical_source": "data/db/indices.parquet ETF_* rows",
+  "canonical_source_sha256": "3a58022b2dc442a2f07e19dbf0abbad1ca146fd4ed2914ddd3f4dd7871d23aa4",
+  "pre_inception_policy": "no rows before the canonical ETF's first real trade",
+  "series": [
+    {
+      "symbol": "GOLDBEES",
+      "canonical_name": "ETF_GOLDBEES",
+      "first_date": "2007-03-19",
+      "last_date": "2026-08-07",
+      "rows": 4799,
+      "sha256": "aad78ad091ed83307ed79f654bb9865993e38945f5de725b0ed7c1eed42944cc"
+    },
+    {
+      "symbol": "SILVERBEES",
+      "canonical_name": "ETF_SILVERBEES",
+      "first_date": "2022-02-07",
+      "last_date": "2026-08-07",
+      "rows": 1116,
+      "sha256": "be274d879cb096b1d4ce61f94e967320146a6aac553657a8f8fc5044f6710b1c"
+    },
+    {
+      "symbol": "LTGILTBEES",
+      "canonical_name": "ETF_LTGILTBEES",
+      "first_date": "2019-10-31",
+      "last_date": "2026-08-07",
+      "rows": 1682,
+      "sha256": "d3058ff4f4d7d1e6957aed694b51ca4ee837e1ca76a281c971a236fbdbb7cc03"
+    },
+    {
+      "symbol": "GILT5YBEES",
+      "canonical_name": "ETF_GILT5YBEES",
+      "first_date": "2021-04-08",
+      "last_date": "2026-08-07",
+      "rows": 1319,
+      "sha256": "61d3d43595dcb6f2db3a2cdb73c956b1e9af4c6ecfffc3f141d1ca218c94c4cc"
+    }
+  ]
+}

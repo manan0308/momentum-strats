@@ -1,0 +1,202 @@
+{
+  "strategy": "calm_fresh_allmarket_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2018-01-01",
+  "end": "2026-07-24",
+  "universe": "all_market_top750(top500+501_750);turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/db/all_market_adjusted.parquet",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "monthly",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 9,
+  "grid": "n=10,20,30;gate_strict=true,false",
+  "select_by": "sharpe",
+  "train_start": "2016-01-01",
+  "first_test_start": "2018-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2018-01-01",
+      "n": 30,
+      "gate_strict": true
+    },
+    {
+      "fold": 2,
+      "test_start": "2019-01-01",
+      "n": 20,
+      "gate_strict": true
+    },
+    {
+      "fold": 3,
+      "test_start": "2020-01-01",
+      "n": 20,
+      "gate_strict": false
+    },
+    {
+      "fold": 4,
+      "test_start": "2021-01-01",
+      "n": 20,
+      "gate_strict": false
+    },
+    {
+      "fold": 5,
+      "test_start": "2022-01-01",
+      "n": 10,
+      "gate_strict": true
+    },
+    {
+      "fold": 6,
+      "test_start": "2023-01-01",
+      "n": 20,
+      "gate_strict": false
+    },
+    {
+      "fold": 7,
+      "test_start": "2024-01-01",
+      "n": 20,
+      "gate_strict": false
+    },
+    {
+      "fold": 8,
+      "test_start": "2025-01-01",
+      "n": 30,
+      "gate_strict": false
+    },
+    {
+      "fold": 9,
+      "test_start": "2026-01-01",
+      "n": 20,
+      "gate_strict": true
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 5,
+    "n_values": [
+      10,
+      20,
+      30
+    ],
+    "gate_strict_values": [
+      false,
+      true
+    ]
+  },
+  "oos_fold_returns_pct": [
+    -18.96,
+    4.04,
+    27.32,
+    55.49,
+    -0.51,
+    49.11,
+    5.02,
+    7.5,
+    18.79
+  ],
+  "oos_fold_hit_rate_pct": 77.8,
+  "cagr_pct": 15.0546,
+  "sharpe": 0.7941,
+  "sortino": 1.0631,
+  "max_drawdown_pct": -47.8436,
+  "calmar": 0.3147,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 29.0306,
+    "sharpe": 1.3527,
+    "sortino": 1.8334,
+    "max_drawdown_pct": -28.6413,
+    "calmar": 1.0136
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "n": 30,
+      "gate_strict": false
+    },
+    "start": "2016-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": 19.5853,
+    "sharpe": 1.0369,
+    "sortino": 1.3883,
+    "max_drawdown_pct": -46.3323,
+    "calmar": 0.4227
+  },
+  "family": "calm_fresh",
+  "universe_name": "top750",
+  "universe_bands": [
+    "top500",
+    "501_750"
+  ],
+  "eligible_names_median_by_year": {
+    "2016": 686,
+    "2017": 745,
+    "2018": 743,
+    "2019": 646,
+    "2020": 704,
+    "2021": 748,
+    "2022": 747,
+    "2023": 747,
+    "2024": 745,
+    "2025": 746,
+    "2026": 745
+  },
+  "band_median_turnover_cr_by_year": {
+    "2016": {
+      "top500": 8.57,
+      "501_750": 0.85
+    },
+    "2017": {
+      "top500": 16.06,
+      "501_750": 1.66
+    },
+    "2018": {
+      "top500": 16.7,
+      "501_750": 1.33
+    },
+    "2019": {
+      "top500": 10.54,
+      "501_750": 0.68
+    },
+    "2020": {
+      "top500": 15.85,
+      "501_750": 1.16
+    },
+    "2021": {
+      "top500": 34.02,
+      "501_750": 4.07
+    },
+    "2022": {
+      "top500": 34.34,
+      "501_750": 4.32
+    },
+    "2023": {
+      "top500": 49.36,
+      "501_750": 7.09
+    },
+    "2024": {
+      "top500": 88.06,
+      "501_750": 13.32
+    },
+    "2025": {
+      "top500": 74.14,
+      "501_750": 12.09
+    },
+    "2026": {
+      "top500": 101.62,
+      "501_750": 15.65
+    }
+  },
+  "cache": {
+    "dates_computed": 127,
+    "reused": 4626
+  }
+}

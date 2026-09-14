@@ -1,0 +1,617 @@
+{
+  "artifact_contract_version": 2,
+  "benchmark": {
+    "benchmark_first_date": "2012-01-02",
+    "benchmark_partial": false,
+    "benchmark_sessions_missing": 0,
+    "cagr_pct": 13.5521,
+    "calmar": 0.3538,
+    "excess_cagr_pct": 5.8705,
+    "kind": "price_index",
+    "max_drawdown_pct": -38.3024,
+    "name": "NIFTY500",
+    "sharpe": 0.8918,
+    "sharpe_difference": 0.0335,
+    "sortino": 1.2232
+  },
+  "blind_trade_stats": {
+    "avg_hold_sessions": 38.6,
+    "avg_net_return_pct": 5.347,
+    "exit_reason_pct": {
+      "delist": 0.2,
+      "signal": 99.8
+    },
+    "exposure_avg": 0.7268,
+    "median_net_return_pct": -3.711,
+    "n_trades": 644,
+    "profit_factor": 1.878,
+    "trades_per_year": 44.2,
+    "win_rate_pct": 40.22
+  },
+  "cache": {
+    "reused": 135,
+    "signal_panels_built": 8
+  },
+  "cagr_pct": 19.4226,
+  "calmar": 0.4308,
+  "capital": 1000000.0,
+  "chosen_params_by_fold": [
+    {
+      "entry_mode": "breakout20",
+      "exit_mode": "sma50",
+      "fold": 1,
+      "test_start": "2012-01-01",
+      "top_k": 5
+    },
+    {
+      "entry_mode": "breakout20",
+      "exit_mode": "sma50",
+      "fold": 2,
+      "test_start": "2013-01-01",
+      "top_k": 5
+    },
+    {
+      "entry_mode": "breakout20",
+      "exit_mode": "sma50",
+      "fold": 3,
+      "test_start": "2014-01-01",
+      "top_k": 5
+    },
+    {
+      "entry_mode": "breakout20",
+      "exit_mode": "sma50",
+      "fold": 4,
+      "test_start": "2015-01-01",
+      "top_k": 5
+    },
+    {
+      "entry_mode": "breakout20",
+      "exit_mode": "sma50",
+      "fold": 5,
+      "test_start": "2016-01-01",
+      "top_k": 5
+    },
+    {
+      "entry_mode": "breakout20",
+      "exit_mode": "sma50",
+      "fold": 6,
+      "test_start": "2017-01-01",
+      "top_k": 5
+    },
+    {
+      "entry_mode": "breakout20",
+      "exit_mode": "sma50",
+      "fold": 7,
+      "test_start": "2018-01-01",
+      "top_k": 5
+    },
+    {
+      "entry_mode": "breakout20",
+      "exit_mode": "sma50",
+      "fold": 8,
+      "test_start": "2019-01-01",
+      "top_k": 5
+    },
+    {
+      "entry_mode": "breakout20",
+      "exit_mode": "sma50",
+      "fold": 9,
+      "test_start": "2020-01-01",
+      "top_k": 5
+    },
+    {
+      "entry_mode": "breakout20",
+      "exit_mode": "sma50",
+      "fold": 10,
+      "test_start": "2021-01-01",
+      "top_k": 5
+    },
+    {
+      "entry_mode": "breakout20",
+      "exit_mode": "sma50",
+      "fold": 11,
+      "test_start": "2022-01-01",
+      "top_k": 5
+    },
+    {
+      "entry_mode": "breakout20",
+      "exit_mode": "sma50",
+      "fold": 12,
+      "test_start": "2023-01-01",
+      "top_k": 5
+    },
+    {
+      "entry_mode": "breakout20",
+      "exit_mode": "sma50",
+      "fold": 13,
+      "test_start": "2024-01-01",
+      "top_k": 5
+    },
+    {
+      "entry_mode": "breakout20",
+      "exit_mode": "sma50",
+      "fold": 14,
+      "test_start": "2025-01-01",
+      "top_k": 5
+    },
+    {
+      "entry_mode": "breakout20",
+      "exit_mode": "sma50",
+      "fold": 15,
+      "test_start": "2026-01-01",
+      "top_k": 5
+    }
+  ],
+  "cost_bps": 10.0,
+  "cost_model": "groww",
+  "costs": {
+    "cost_model": "groww",
+    "note": "Groww itemised delivery costs on real rupee order values plus 5 bps slippage \u2014 the leaderboard's convention",
+    "profile": "leaderboard",
+    "round_trip_bps_at_1lakh": 29.33,
+    "slippage_bps": 5.0
+  },
+  "data_generation_id": "20260812T115652.406683Z-cc4c723088b1",
+  "data_generation_legacy": false,
+  "data_manifest_sha256": "20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+  "data_posture": "noncausal-research",
+  "end": "2026-07-24",
+  "entry_signals_built": {
+    "entry_modebreakout20_exit_modesma100_top_k3": 5085,
+    "entry_modebreakout20_exit_modesma100_top_k5": 8194,
+    "entry_modebreakout20_exit_modesma50_top_k3": 5085,
+    "entry_modebreakout20_exit_modesma50_top_k5": 8194,
+    "entry_modefresh_align_exit_modesma100_top_k3": 172,
+    "entry_modefresh_align_exit_modesma100_top_k5": 324,
+    "entry_modefresh_align_exit_modesma50_top_k3": 172,
+    "entry_modefresh_align_exit_modesma50_top_k5": 324
+  },
+  "execution_claim": "continuous-live",
+  "exposure_avg": 0.7268,
+  "extra_frame_alignment": {},
+  "family": "swing_methods",
+  "first_test_start": "2012-01-01",
+  "full_period_reference": {
+    "cagr_pct": 24.8297,
+    "calmar": 0.5789,
+    "end": "2026-07-24",
+    "invalid_candidates_excluded": [],
+    "max_drawdown_pct": -42.8917,
+    "n_invalid_candidates_excluded": 0,
+    "note": "in-sample: fixed parameters picked with full knowledge of the identical OOS dates",
+    "params": {
+      "entry_mode": "breakout20",
+      "exit_mode": "sma100",
+      "top_k": 5
+    },
+    "sharpe": 1.0387,
+    "sortino": 1.4692,
+    "start": "2012-01-02"
+  },
+  "glitch_filter": false,
+  "glitch_filter_mode": "off",
+  "grid": "entry_mode=breakout20,fresh_align;exit_mode=sma50,sma100;top_k=3,5",
+  "max_drawdown_pct": -45.0883,
+  "method": "mtfrs",
+  "method_number": 7,
+  "mode": "portfolio-walkforward",
+  "mode_note": "event replay on entry/exit signal panels: signal at t close, fill at t+1 open, 10 equal-weight 10% slots, candidates ranked by score, member gates new entries only",
+  "n_complete_folds": 14,
+  "n_folds": 15,
+  "n_glitch_dropped": 0,
+  "n_glitch_quarantined": 0,
+  "n_partial_folds": 1,
+  "n_trades": 644,
+  "oos_complete_fold_hit_rate_pct": 78.6,
+  "oos_execution": "continuous-live",
+  "oos_fold_hit_rate_pct": 78.6,
+  "oos_fold_returns_pct": [
+    14.53,
+    20.3,
+    73.96,
+    40.49,
+    9.64,
+    131.18,
+    -29.36,
+    4.25,
+    36.62,
+    21.77,
+    -23.37,
+    52.97,
+    2.08,
+    -13.0,
+    21.69
+  ],
+  "oos_normalization": {
+    "first_visible_seed_normalized_nav_before_anchor": 1.0,
+    "hidden_seed_date": "2011-12-30",
+    "hidden_seed_nav_raw": 1000000.0,
+    "initial_purchase_cost_treatment": "first visible row is anchored at 1.0; subsequent seed-normalized levels therefore charge first-fill friction in the first published return and retain it in first-fold and total performance",
+    "method": "divide entire seeded curve by hidden prior-session NAV",
+    "published_first_nav": 1.0,
+    "seed_row_published": false
+  },
+  "param_stability": {
+    "distinct_combos_chosen": 1,
+    "entry_mode_values": [
+      "breakout20"
+    ],
+    "exit_mode_values": [
+      "sma50"
+    ],
+    "n_complete_folds": 14,
+    "n_partial_folds_excluded": 1,
+    "top_k_values": [
+      5
+    ]
+  },
+  "price_source": "/__modal/volumes/vo-kGcVZaQsUdpUpqqxgLGvX9/data/db/generations/20260812T115652.406683Z-cc4c723088b1/all_market_adjusted.parquet",
+  "profit_factor": 1.878,
+  "provenance": {
+    "argv": [
+      "--method",
+      "mtfrs",
+      "--costs",
+      "leaderboard",
+      "--out",
+      "/__modal/volumes/vo-kGcVZaQsUdpUpqqxgLGvX9/outputs/.canonical_g15_clean_multi_timeframe_rs_swing_top500_wf_2012_2026.staging-7stcyj4b",
+      "--universe",
+      "top500",
+      "--train-start",
+      "2007-01-31",
+      "--first-test-start",
+      "2012-01-01",
+      "--end",
+      "2026-07-24",
+      "--warmup-start",
+      "2006-01-01"
+    ],
+    "code": {
+      "aggregate_sha256": "ea9af1817422dd6c08b13fce11a4e5c70f54f722dfc1ab5c37249b752958b2bb",
+      "inputs": {
+        "code_00": {
+          "bytes": 30076,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/all_market_data.py",
+          "sha256": "8f19b49f9d2a7cf009430b6c86fd84381981af9f6e4ce1139f93cac895aec948"
+        },
+        "code_01": {
+          "bytes": 2615,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/canonical_data.py",
+          "sha256": "e746bddc37c5f6fa2c0495cb6caa4c8a14a609c3a24efd8d64525711abb45ba5"
+        },
+        "code_02": {
+          "bytes": 7536,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/costs.py",
+          "sha256": "ee8c0a92419cc8ef12f1b3a39d25e3cb3713f688ae275aa71ab4ceddac116461"
+        },
+        "code_03": {
+          "bytes": 48625,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/data_api.py",
+          "sha256": "f7711364fd360d87eaf81ab279a64fd5636ee36541cd1242dc6a4adf52835d42"
+        },
+        "code_04": {
+          "bytes": 26259,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/data_sources.py",
+          "sha256": "fa0abe3b5d6da1ec0d729a4b8a2fe618dd113e30d0094204a32a51b5efa5616d"
+        },
+        "code_05": {
+          "bytes": 115196,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/engine.py",
+          "sha256": "462022239cb274bcd86ff999a61228789ba6f85a33b3aa5ab1e8e936b3664bd6"
+        },
+        "code_06": {
+          "bytes": 10709,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/metrics_contract.py",
+          "sha256": "664f627a915e5e33c195f42be1b197e660abceba85dc18beadae99fdc1a5096e"
+        },
+        "code_07": {
+          "bytes": 879,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/pipeline/__init__.py",
+          "sha256": "7205636db1bd6be5ffcf2205f38f6d450f47ad75ced1aea450383db811c1535a"
+        },
+        "code_08": {
+          "bytes": 17116,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/pipeline/data.py",
+          "sha256": "509c1600d41a77bf535c97bc00230c60a441f4879c5a536e20c90529f06ff049"
+        },
+        "code_09": {
+          "bytes": 7689,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/pipeline/provenance.py",
+          "sha256": "5c9380cb4ed38fe52d6a9165613f29cf518d74ddcd62e89b8b89905786aa0fb8"
+        },
+        "code_10": {
+          "bytes": 11635,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/ported_strategies.py",
+          "sha256": "56633d0d8ac8d224a60840347cce0a0e259187815a5b182f8bd36d74f9ee235b"
+        },
+        "code_11": {
+          "bytes": 5830,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/research_protocol.py",
+          "sha256": "407cdaac68467d5cc7a4b17b42e67daef608034a445977b1231db8cc601917be"
+        },
+        "code_12": {
+          "bytes": 17916,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/sector_data.py",
+          "sha256": "74ee3c5515c06d94a0b2015ed4f7e05afee5a14cb3d8e7220c84ff73276b9449"
+        },
+        "code_13": {
+          "bytes": 8494,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/strategy_sources/swing_methods/data.py",
+          "sha256": "80df3e855a725911b22a355a6e3985d31961eea7f6ddab7a0251aad597bb6e13"
+        },
+        "code_14": {
+          "bytes": 8265,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/strategy_sources/swing_methods/sim.py",
+          "sha256": "25ad571e660d4dbd28a3bb5fc8204443f16cb99943b350353356343db3605cfa"
+        },
+        "code_15": {
+          "bytes": 824,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/strategy_sources/swing_methods/strat_breakout.py",
+          "sha256": "6a10e178a4c4a98c0e2e0c3e55a8cf7a697e609cb7ee3b1df34ef9229a56d785"
+        },
+        "code_16": {
+          "bytes": 1407,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/strategy_sources/swing_methods/strat_flag.py",
+          "sha256": "ca40de6894d8dd22f1f6eaf36a224f1992d36ddddba8470c46672619a0690518"
+        },
+        "code_17": {
+          "bytes": 2048,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/strategy_sources/swing_methods/strat_gann.py",
+          "sha256": "d4f701975b685b450a0be5c3a7ab81e9d70b97a71886fa5301aeb7e7b2204f29"
+        },
+        "code_18": {
+          "bytes": 1779,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/strategy_sources/swing_methods/strat_kaufman.py",
+          "sha256": "21977383a6beee72c12cad7c2cff00984cc3b43a8dddb5a2eac0d52e8cbcd415"
+        },
+        "code_19": {
+          "bytes": 2920,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/strategy_sources/swing_methods/strat_mtf.py",
+          "sha256": "4a723c5245ef450a62b22add3acd5658e5bc3e6d37355042749abe4618f0080b"
+        },
+        "code_20": {
+          "bytes": 4963,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/strategy_sources/swing_methods/strat_mtfrs.py",
+          "sha256": "00b285c994b22ebb31421a3d77e525c6b5b9fa49b87ce87f16eb65f7f3a8057b"
+        },
+        "code_21": {
+          "bytes": 1073,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/strategy_sources/swing_methods/strat_taylor.py",
+          "sha256": "fa40ec3c452e05ca2f05b455d2b5517407e965a903a2bab9b06ff9f3816a645a"
+        },
+        "code_22": {
+          "bytes": 45133,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/wf_family.py",
+          "sha256": "54ebe66b975f3d3449676a6e52f41f29b7985917d75ecd19528f36f9cc4b6e4d"
+        },
+        "code_23": {
+          "bytes": 34866,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/wf_hitpicks.py",
+          "sha256": "23582c39c7e23ad6d2c4ab686e9e9ec86d0db2c1b45b666f50fa004cd963ee15"
+        },
+        "code_24": {
+          "bytes": 40540,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/wf_ram15.py",
+          "sha256": "f31ee478da5ce16a8f9462353a366e7c29c0486cfb8784720700c95882ba450e"
+        }
+      },
+      "version": "sha256-tree-v1"
+    },
+    "data": {
+      "aggregate_sha256": "43b74016d4aefa4d507d8ff4fb08058d231d71b72d8b6b71315520a363969b8b",
+      "inputs": {
+        "data_00": {
+          "bytes": 331347767,
+          "files": 1,
+          "kind": "file",
+          "path": "/__modal/volumes/vo-kGcVZaQsUdpUpqqxgLGvX9/data/db/generations/20260812T115652.406683Z-cc4c723088b1/all_market_adjusted.parquet",
+          "sha256": "6f58f1957278a0172f8cf5cdba624e2d13a058c6f90a117aec69d3e1b23f0ded"
+        },
+        "data_01": {
+          "bytes": 3421414,
+          "files": 1,
+          "kind": "file",
+          "path": "/__modal/volumes/vo-kGcVZaQsUdpUpqqxgLGvX9/data/db/generations/20260812T115652.406683Z-cc4c723088b1/all_market_universes.parquet",
+          "sha256": "01b9c3d5688f1450bfc24b305f12a03469d6e83d69c77b75c10b49195514a130"
+        },
+        "data_02": {
+          "bytes": 632035,
+          "files": 1,
+          "kind": "file",
+          "path": "/__modal/volumes/vo-kGcVZaQsUdpUpqqxgLGvX9/data/db/generations/20260812T115652.406683Z-cc4c723088b1/all_market_ca_risk_events.csv",
+          "sha256": "786af668978a07107f99a8b5141fc46cfc9c8624eff904002b28e8c444ba0642"
+        },
+        "data_03": {
+          "bytes": 3561268,
+          "files": 1,
+          "kind": "file",
+          "path": "/__modal/volumes/vo-kGcVZaQsUdpUpqqxgLGvX9/data/db/generations/20260812T115652.406683Z-cc4c723088b1/indices.parquet",
+          "sha256": "3a58022b2dc442a2f07e19dbf0abbad1ca146fd4ed2914ddd3f4dd7871d23aa4"
+        },
+        "data_04": {
+          "bytes": 231040,
+          "files": 1,
+          "kind": "file",
+          "path": "/__modal/volumes/vo-kGcVZaQsUdpUpqqxgLGvX9/data/db/generations/20260812T115652.406683Z-cc4c723088b1/sector_classification_intervals.parquet",
+          "sha256": "d24fe96c0c147f2bf282269da7409e6ec4ee3546840a4ec2ad7a0e1269305bd3"
+        },
+        "data_05": {
+          "bytes": 3938,
+          "files": 1,
+          "kind": "file",
+          "path": "/__modal/volumes/vo-kGcVZaQsUdpUpqqxgLGvX9/data/db/generations/20260812T115652.406683Z-cc4c723088b1/sector_classification_manifest.json",
+          "sha256": "f84237b526460487a902ad539191d0780f2ecbe1d27646ee199a83ac393e2de4"
+        }
+      },
+      "version": "sha256-tree-v1"
+    },
+    "data_generation": {
+      "generation_id": "20260812T115652.406683Z-cc4c723088b1",
+      "legacy": false,
+      "manifest_sha256": "20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf"
+    },
+    "strategy": {
+      "aggregate_sha256": "0a30a1fa27b90efe74896d45cf270425764c07417cc9ce545e5ecd1cc719abef",
+      "inputs": {
+        "strategy_file": {
+          "bytes": 48836,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/wf_swing_methods.py",
+          "sha256": "b0b1f946450ade1bc24242e079e0601fedb0414463a363b56b58e1ac0da663a9"
+        }
+      },
+      "version": "sha256-tree-v1"
+    }
+  },
+  "published_full_period_pit_cagr_pct": 8.9,
+  "published_note": "results/prior_research/swing_methods/REPORT.md, full-period PIT 2014-2026 at default parameters and 0.2%/side \u2014 in-sample, no selection protocol",
+  "rebalance": "event-swing",
+  "research_label": "fold-causal, research-selected walk-forward estimate",
+  "research_posture": "noncausal-sector-fallback-authorized",
+  "research_protocol": {
+    "historical_label": "fold-causal, research-selected walk-forward estimate",
+    "holdout_label": "prospective untouched holdout",
+    "locked_at": "2026-08-09",
+    "minimum_holdout_sessions": 252,
+    "prospective_holdout_start": "2026-07-27",
+    "research_cutoff": "2026-07-24"
+  },
+  "run_type": "walkforward",
+  "sector_accuracy_claim": "PIT-exact only on official_pit rows; observed-edge and Desktop fallback-assisted dates are runnable research, not a pure causal sector backtest",
+  "sector_comparability_warning": "official Nifty classifications and the finer TheWrap industry taxonomy coexist on fallback-assisted dates",
+  "sector_data_generation_id": "20260812T115652.406683Z-cc4c723088b1",
+  "sector_data_manifest_sha256": "20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+  "sector_data_posture": "official-pit-with-static-unsynced-fallback",
+  "sector_map": {
+    "causal": false,
+    "classified": 1970,
+    "classified_pct": 64.6,
+    "distinct_sectors": 314,
+    "effective_from": "1994-11-03",
+    "effective_to": "2026-08-06",
+    "interval_rows": 76529,
+    "map_symbols": 3376,
+    "note": "unclassified names fall into UNKNOWN, which group_gate never ranks and which therefore never passes the sector gate",
+    "panel_symbols": 3051,
+    "pit_intervals": true,
+    "quality_counts": {
+      "official_observed_future_backfill": 1040,
+      "official_observed_stale_forward": 18258,
+      "official_pit": 54072,
+      "static_unsynced_entity_fallback": 2932,
+      "static_unsynced_symbol_fallback": 210,
+      "static_unsynced_unlinked_fallback": 17
+    },
+    "source": "/__modal/volumes/vo-kGcVZaQsUdpUpqqxgLGvX9/data/db/generations/20260812T115652.406683Z-cc4c723088b1/sector_classification_intervals.parquet"
+  },
+  "sector_noncausal_reason": "fallback rows either carry/backfill a dated official observation or use a 2026 industry snapshot; historical change dates are unsynchronised",
+  "sector_quality_precedence": [
+    "official_pit",
+    "official_observed_stale_forward",
+    "official_observed_future_backfill",
+    "static_unsynced_entity_fallback",
+    "static_unsynced_symbol_fallback",
+    "static_unsynced_unlinked_fallback",
+    "unclassified"
+  ],
+  "sector_taxonomy_posture": "mixed-official-nifty-and-2026-thewrap-industry",
+  "select_by": "sharpe",
+  "sharpe": 0.9253,
+  "signal_source": "imported, not transcribed \u2014 build() is the original function",
+  "simulator": "port of strategies/swing_methods/sim.py::portfolio_sim",
+  "simulator_equivalence_check": {
+    "max_abs_nav_gap": 0.0,
+    "params": {
+      "entry_mode": "breakout20",
+      "exit_mode": "sma50",
+      "top_k": 3
+    },
+    "passed": true,
+    "port_total_return_pct": 1215.8493,
+    "port_trades": 625,
+    "reference_total_return_pct": 1215.8493,
+    "reference_trades": 625,
+    "window": "2007-01-31..2026-07-24"
+  },
+  "slippage_bps": 5.0,
+  "slot_weight": 0.1,
+  "slots": 10,
+  "sortino": 1.3147,
+  "source": "backtest/strategy_sources/swing_methods/strat_mtfrs.py",
+  "start": "2012-01-02",
+  "strategy": "swing_method_mtfrs_walkforward",
+  "subslice": {
+    "cagr_pct": 14.009,
+    "calmar": 0.3107,
+    "end": "2026-07-24",
+    "max_drawdown_pct": -45.0883,
+    "sharpe": 0.665,
+    "sortino": 0.9098,
+    "start": "2020-07-01"
+  },
+  "test_months": 12,
+  "train_start": "2007-01-31",
+  "uncertainty": {
+    "complete_fold_return_mean_pct": 24.4329,
+    "complete_fold_return_std_pct": 41.9676,
+    "multiple_testing_adjustment": null,
+    "n_complete_folds": 14,
+    "n_daily_returns": 3597,
+    "note": "IID Sharpe SE is descriptive; no family-wise search correction is applied",
+    "sharpe_se_iid_normal_approx": 0.019925
+  },
+  "universe": "all_market_top500(top500);turnover_median>=1cr/63d;history>=210bars;identity=entity_id;ca_risk=known_only",
+  "universe_name": "top500",
+  "win_rate_pct": 40.22
+}

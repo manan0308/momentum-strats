@@ -1,0 +1,136 @@
+{
+  "strategy": "combine:FABLE15@0.6+GOLD@0.2+SILVER@0.2",
+  "mode": "combine",
+  "start": "2020-07-01",
+  "end": "2026-07-10",
+  "universe": "blend",
+  "cost_bps": 10.0,
+  "rebalance": "monthly",
+  "n_trades": 0,
+  "cagr_pct": 35.524716,
+  "sharpe": 1.86047,
+  "sortino": 2.591126,
+  "max_drawdown_pct": -21.490277,
+  "calmar": 1.65306,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "total_return_pct": 523.998183,
+  "ann_vol_pct": 17.406689,
+  "n_sessions": 1497,
+  "n_components": 3,
+  "weights": {
+    "FABLE15": 0.6,
+    "GOLD": 0.2,
+    "SILVER": 0.2
+  },
+  "n_rebalances": 72,
+  "total_cost_pct": 0.29786,
+  "cost_drag_pct_per_yr": 0.049452,
+  "turnover_pct_per_yr": 49.451503,
+  "allow_late_start": true,
+  "late_components": {
+    "SILVER": "2022-02-07"
+  },
+  "invested_weight_at_start": 0.8,
+  "pct_sessions_in_cash": {
+    "FABLE15": 0.0,
+    "GOLD": 0.0,
+    "SILVER": 26.786907
+  },
+  "weight_drift_max_abs_pct": {
+    "FABLE15": 10.345397,
+    "GOLD": 3.1021,
+    "SILVER": 7.743766
+  },
+  "component_metrics": {
+    "FABLE15": {
+      "total_return_pct": 750.822322,
+      "cagr_pct": 42.683708,
+      "sharpe": 1.625209,
+      "sortino": 2.234568,
+      "max_drawdown_pct": -38.596023,
+      "calmar": 1.105909,
+      "ann_vol_pct": 23.99184,
+      "n_sessions": 1497
+    },
+    "GOLD": {
+      "total_return_pct": 174.744186,
+      "cagr_pct": 18.269322,
+      "sharpe": 1.067447,
+      "sortino": 1.544048,
+      "max_drawdown_pct": -24.438681,
+      "calmar": 0.747558,
+      "ann_vol_pct": 17.374791,
+      "n_sessions": 1497
+    },
+    "SILVER": {
+      "total_return_pct": 238.076736,
+      "cagr_pct": 31.739724,
+      "sharpe": 1.003128,
+      "sortino": 1.414223,
+      "max_drawdown_pct": -45.008667,
+      "calmar": 0.705191,
+      "ann_vol_pct": 33.707107,
+      "n_sessions": 1096
+    }
+  },
+  "attribution_pct": {
+    "2020": {
+      "FABLE15_contrib_pct": 45.550587,
+      "GOLD_contrib_pct": 0.362163,
+      "SILVER_contrib_pct": 0.0,
+      "cost_pct": -0.02815,
+      "total_return_pct": 45.8846
+    },
+    "2021": {
+      "FABLE15_contrib_pct": 60.642103,
+      "GOLD_contrib_pct": -0.749013,
+      "SILVER_contrib_pct": 0.0,
+      "cost_pct": -0.052482,
+      "total_return_pct": 59.840607
+    },
+    "2022": {
+      "FABLE15_contrib_pct": 7.031817,
+      "GOLD_contrib_pct": 2.550706,
+      "SILVER_contrib_pct": 2.117621,
+      "cost_pct": -0.062284,
+      "total_return_pct": 11.637859
+    },
+    "2023": {
+      "FABLE15_contrib_pct": 24.242138,
+      "GOLD_contrib_pct": 3.012321,
+      "SILVER_contrib_pct": 1.560498,
+      "cost_pct": -0.040633,
+      "total_return_pct": 28.774324
+    },
+    "2024": {
+      "FABLE15_contrib_pct": 12.513338,
+      "GOLD_contrib_pct": 4.243135,
+      "SILVER_contrib_pct": 3.84225,
+      "cost_pct": -0.049913,
+      "total_return_pct": 20.54881
+    },
+    "2025": {
+      "FABLE15_contrib_pct": -5.278943,
+      "GOLD_contrib_pct": 11.305556,
+      "SILVER_contrib_pct": 22.239085,
+      "cost_pct": -0.05887,
+      "total_return_pct": 28.206827
+    },
+    "2026": {
+      "FABLE15_contrib_pct": 18.615372,
+      "GOLD_contrib_pct": 1.649133,
+      "SILVER_contrib_pct": 0.217214,
+      "cost_pct": -0.0414,
+      "total_return_pct": 20.440318
+    },
+    "ALL": {
+      "FABLE15_contrib_pct": 330.583195,
+      "GOLD_contrib_pct": 81.514107,
+      "SILVER_contrib_pct": 112.876319,
+      "cost_pct": -0.975439,
+      "total_return_pct": 523.998183
+    }
+  }
+}

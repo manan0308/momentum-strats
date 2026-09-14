@@ -1,0 +1,208 @@
+{
+  "strategy": "donchian_allmarket_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2018-01-01",
+  "end": "2026-07-24",
+  "universe": "all_market_top500(top500);turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/db/all_market_adjusted.parquet",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "event",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 9,
+  "grid": "lookback=20,55;trend_ma=100,200;target_r=2,3",
+  "select_by": "sharpe",
+  "train_start": "2016-01-01",
+  "first_test_start": "2018-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2018-01-01",
+      "lookback": 55,
+      "trend_ma": 100,
+      "target_r": 2.0
+    },
+    {
+      "fold": 2,
+      "test_start": "2019-01-01",
+      "lookback": 55,
+      "trend_ma": 100,
+      "target_r": 2.0
+    },
+    {
+      "fold": 3,
+      "test_start": "2020-01-01",
+      "lookback": 55,
+      "trend_ma": 100,
+      "target_r": 2.0
+    },
+    {
+      "fold": 4,
+      "test_start": "2021-01-01",
+      "lookback": 55,
+      "trend_ma": 100,
+      "target_r": 2.0
+    },
+    {
+      "fold": 5,
+      "test_start": "2022-01-01",
+      "lookback": 55,
+      "trend_ma": 100,
+      "target_r": 2.0
+    },
+    {
+      "fold": 6,
+      "test_start": "2023-01-01",
+      "lookback": 55,
+      "trend_ma": 100,
+      "target_r": 2.0
+    },
+    {
+      "fold": 7,
+      "test_start": "2024-01-01",
+      "lookback": 55,
+      "trend_ma": 100,
+      "target_r": 2.0
+    },
+    {
+      "fold": 8,
+      "test_start": "2025-01-01",
+      "lookback": 55,
+      "trend_ma": 100,
+      "target_r": 2.0
+    },
+    {
+      "fold": 9,
+      "test_start": "2026-01-01",
+      "lookback": 55,
+      "trend_ma": 100,
+      "target_r": 2.0
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 1,
+    "lookback_values": [
+      55
+    ],
+    "trend_ma_values": [
+      100
+    ],
+    "target_r_values": [
+      2.0
+    ]
+  },
+  "oos_fold_returns_pct": [
+    -38.65,
+    -20.19,
+    8.58,
+    14.86,
+    -26.76,
+    39.66,
+    -13.3,
+    -10.11,
+    -8.4
+  ],
+  "oos_fold_hit_rate_pct": 33.3,
+  "cagr_pct": -9.0046,
+  "sharpe": -0.2971,
+  "sortino": -0.3733,
+  "max_drawdown_pct": -60.5665,
+  "calmar": -0.1487,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": -2.1922,
+    "sharpe": 0.0378,
+    "sortino": 0.0475,
+    "max_drawdown_pct": -46.7207,
+    "calmar": -0.0469
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "lookback": 55,
+      "trend_ma": 100,
+      "target_r": 2.0
+    },
+    "start": "2016-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": -4.7891,
+    "sharpe": -0.1085,
+    "sortino": -0.1363,
+    "max_drawdown_pct": -62.043,
+    "calmar": -0.0772
+  },
+  "family": "donchian",
+  "universe_name": "top500",
+  "universe_bands": [
+    "top500"
+  ],
+  "eligible_names_median_by_year": {
+    "2016": 497,
+    "2017": 498,
+    "2018": 499,
+    "2019": 498,
+    "2020": 499,
+    "2021": 498,
+    "2022": 498,
+    "2023": 498,
+    "2024": 496,
+    "2025": 497,
+    "2026": 497
+  },
+  "band_median_turnover_cr_by_year": {
+    "2016": {
+      "top500": 8.59
+    },
+    "2017": {
+      "top500": 16.06
+    },
+    "2018": {
+      "top500": 16.7
+    },
+    "2019": {
+      "top500": 10.54
+    },
+    "2020": {
+      "top500": 15.85
+    },
+    "2021": {
+      "top500": 34.02
+    },
+    "2022": {
+      "top500": 34.34
+    },
+    "2023": {
+      "top500": 49.36
+    },
+    "2024": {
+      "top500": 88.06
+    },
+    "2025": {
+      "top500": 74.14
+    },
+    "2026": {
+      "top500": 101.62
+    }
+  },
+  "mode_note": "event-driven replay, not a rebalanced book: entries at t+1, stop/target/time exits, 10 concurrent slots",
+  "slots": 10,
+  "signals_built": {
+    "d20_ma100": 39264,
+    "d20_ma200": 34401,
+    "d55_ma100": 27421,
+    "d55_ma200": 24386
+  },
+  "cache": {
+    "signal_lists_built": 4,
+    "reused": 85
+  }
+}

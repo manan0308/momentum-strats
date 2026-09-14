@@ -1,0 +1,168 @@
+{
+  "strategy": "dma_ladder_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2017-01-02",
+  "end": "2026-07-24",
+  "universe": "pit_nifty500;turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "monthly",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 10,
+  "grid": "mode=none,index,stock,both;ma_len=50,100,200",
+  "select_by": "sharpe",
+  "train_start": "2014-01-01",
+  "first_test_start": "2017-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2017-01-01",
+      "mode": "both",
+      "ma_len": 200
+    },
+    {
+      "fold": 2,
+      "test_start": "2018-01-01",
+      "mode": "index",
+      "ma_len": 200
+    },
+    {
+      "fold": 3,
+      "test_start": "2019-01-01",
+      "mode": "index",
+      "ma_len": 200
+    },
+    {
+      "fold": 4,
+      "test_start": "2020-01-01",
+      "mode": "none",
+      "ma_len": 0
+    },
+    {
+      "fold": 5,
+      "test_start": "2021-01-01",
+      "mode": "index",
+      "ma_len": 200
+    },
+    {
+      "fold": 6,
+      "test_start": "2022-01-01",
+      "mode": "index",
+      "ma_len": 200
+    },
+    {
+      "fold": 7,
+      "test_start": "2023-01-01",
+      "mode": "both",
+      "ma_len": 100
+    },
+    {
+      "fold": 8,
+      "test_start": "2024-01-01",
+      "mode": "both",
+      "ma_len": 200
+    },
+    {
+      "fold": 9,
+      "test_start": "2025-01-01",
+      "mode": "both",
+      "ma_len": 200
+    },
+    {
+      "fold": 10,
+      "test_start": "2026-01-01",
+      "mode": "both",
+      "ma_len": 100
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 4,
+    "mode_values": [
+      "both",
+      "index",
+      "none"
+    ],
+    "ma_len_values": [
+      0,
+      100,
+      200
+    ]
+  },
+  "oos_fold_returns_pct": [
+    52.49,
+    -6.59,
+    -5.9,
+    35.96,
+    91.75,
+    -0.32,
+    21.09,
+    38.63,
+    7.29,
+    0.0
+  ],
+  "oos_fold_hit_rate_pct": 60.0,
+  "cagr_pct": 21.188,
+  "sharpe": 1.2094,
+  "sortino": 1.7154,
+  "max_drawdown_pct": -41.7994,
+  "calmar": 0.5069,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 29.4821,
+    "sharpe": 1.621,
+    "sortino": 2.4144,
+    "max_drawdown_pct": -23.9698,
+    "calmar": 1.23
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "mode": "both",
+      "ma_len": 100
+    },
+    "start": "2014-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": 26.7147,
+    "sharpe": 1.5096,
+    "sortino": 2.2552,
+    "max_drawdown_pct": -20.3518,
+    "calmar": 1.3126
+  },
+  "study": "dma_ladder_overlay",
+  "book": {
+    "note": "PINNED, not retuned; the overlay is the only thing searched",
+    "name": "mom_lowvol",
+    "score": "mom_lowvol: 12-1 momentum inside the median low-volatility half, top 8",
+    "reference": "backtest/outputs/wf_mom_lowvol (28.89% CAGR / 1.44 Sharpe / -35.6% MaxDD, blind); WALKFORWARD_LEADERBOARD.md, the Columbia sleeve-file section"
+  },
+  "attribution": "gates ported from strategies/columbia/code/dma_ladder.py",
+  "tri_source": "data/pit/pit_nifty500_package/benchmarks/NIFTY500_TRI.csv",
+  "tri_tail_note": "NIFTY500_TRI ends 2026-04-24; the risk-on state is carried forward across the remaining tail rather than back-filled.",
+  "index_risk_on_pct": {
+    "50": 69.3,
+    "100": 69.4,
+    "200": 75.8
+  },
+  "median_names_held": {
+    "nogate": 8,
+    "index_ma50": 8,
+    "index_ma100": 8,
+    "index_ma200": 8,
+    "stock_ma50": 5,
+    "stock_ma100": 6,
+    "stock_ma200": 8,
+    "both_ma50": 6,
+    "both_ma100": 7,
+    "both_ma200": 8
+  }
+}

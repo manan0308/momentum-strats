@@ -1,0 +1,203 @@
+{
+  "strategy": "rotate3_allmarket_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2018-01-01",
+  "end": "2026-07-24",
+  "universe": "all_market_band_751_1000(751_1000);turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/db/all_market_adjusted.parquet",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "monthly",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 9,
+  "grid": "keep_rank=15,25,40;max_keep=5,7;book=10,15",
+  "select_by": "sharpe",
+  "train_start": "2016-01-01",
+  "first_test_start": "2018-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2018-01-01",
+      "keep_rank": 40,
+      "max_keep": 7,
+      "book": 15
+    },
+    {
+      "fold": 2,
+      "test_start": "2019-01-01",
+      "keep_rank": 15,
+      "max_keep": 5,
+      "book": 15
+    },
+    {
+      "fold": 3,
+      "test_start": "2020-01-01",
+      "keep_rank": 15,
+      "max_keep": 5,
+      "book": 15
+    },
+    {
+      "fold": 4,
+      "test_start": "2021-01-01",
+      "keep_rank": 25,
+      "max_keep": 7,
+      "book": 15
+    },
+    {
+      "fold": 5,
+      "test_start": "2022-01-01",
+      "keep_rank": 40,
+      "max_keep": 7,
+      "book": 15
+    },
+    {
+      "fold": 6,
+      "test_start": "2023-01-01",
+      "keep_rank": 40,
+      "max_keep": 7,
+      "book": 15
+    },
+    {
+      "fold": 7,
+      "test_start": "2024-01-01",
+      "keep_rank": 40,
+      "max_keep": 7,
+      "book": 15
+    },
+    {
+      "fold": 8,
+      "test_start": "2025-01-01",
+      "keep_rank": 40,
+      "max_keep": 7,
+      "book": 15
+    },
+    {
+      "fold": 9,
+      "test_start": "2026-01-01",
+      "keep_rank": 40,
+      "max_keep": 7,
+      "book": 15
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 3,
+    "keep_rank_values": [
+      15,
+      25,
+      40
+    ],
+    "max_keep_values": [
+      5,
+      7
+    ],
+    "book_values": [
+      15
+    ]
+  },
+  "oos_fold_returns_pct": [
+    -2.95,
+    -48.14,
+    -23.6,
+    128.66,
+    1.94,
+    62.39,
+    42.49,
+    0.43,
+    -0.72
+  ],
+  "oos_fold_hit_rate_pct": 55.6,
+  "cagr_pct": 8.8594,
+  "sharpe": 0.4561,
+  "sortino": 0.6324,
+  "max_drawdown_pct": -79.189,
+  "calmar": 0.1119,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 43.1632,
+    "sharpe": 1.6901,
+    "sortino": 2.4476,
+    "max_drawdown_pct": -31.5377,
+    "calmar": 1.3686
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "keep_rank": 15,
+      "max_keep": 5,
+      "book": 10
+    },
+    "start": "2016-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": 10.4623,
+    "sharpe": 0.5116,
+    "sortino": 0.7154,
+    "max_drawdown_pct": -82.4517,
+    "calmar": 0.1269
+  },
+  "family": "rotate3",
+  "universe_name": "band_751_1000",
+  "universe_bands": [
+    "751_1000"
+  ],
+  "eligible_names_median_by_year": {
+    "2016": 31,
+    "2017": 139,
+    "2018": 93,
+    "2019": 11,
+    "2020": 23,
+    "2021": 246,
+    "2022": 249,
+    "2023": 249,
+    "2024": 249,
+    "2025": 249,
+    "2026": 249
+  },
+  "band_median_turnover_cr_by_year": {
+    "2016": {
+      "751_1000": 0.3
+    },
+    "2017": {
+      "751_1000": 0.59
+    },
+    "2018": {
+      "751_1000": 0.44
+    },
+    "2019": {
+      "751_1000": 0.21
+    },
+    "2020": {
+      "751_1000": 0.29
+    },
+    "2021": {
+      "751_1000": 1.43
+    },
+    "2022": {
+      "751_1000": 1.63
+    },
+    "2023": {
+      "751_1000": 3.04
+    },
+    "2024": {
+      "751_1000": 5.7
+    },
+    "2025": {
+      "751_1000": 5.12
+    },
+    "2026": {
+      "751_1000": 6.96
+    }
+  },
+  "cache": {
+    "dates_computed": 127,
+    "reused": 9276
+  }
+}

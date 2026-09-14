@@ -1,0 +1,45 @@
+model,bucket,n_dates,mean_fwd_21d_pct
+ml_hgb,D1 (best),113,2.21
+ml_hgb,D2,113,1.72
+ml_hgb,D3,113,1.436
+ml_hgb,D4,113,1.389
+ml_hgb,D5,113,1.558
+ml_hgb,D6,113,1.46
+ml_hgb,D7,113,1.332
+ml_hgb,D8,113,1.314
+ml_hgb,D9,113,0.83
+ml_hgb,D10 (worst),113,0.547
+ml_hgb,top 20 (the book),113,2.594
+ml_ridge,D1 (best),113,1.3
+ml_ridge,D2,113,1.496
+ml_ridge,D3,113,1.634
+ml_ridge,D4,113,1.508
+ml_ridge,D5,113,1.649
+ml_ridge,D6,113,1.644
+ml_ridge,D7,113,1.561
+ml_ridge,D8,113,1.133
+ml_ridge,D9,113,1.067
+ml_ridge,D10 (worst),113,0.811
+ml_ridge,top 20 (the book),113,1.607
+control_ret126,D1 (best),113,2.014
+control_ret126,D2,113,1.707
+control_ret126,D3,113,1.491
+control_ret126,D4,113,1.466
+control_ret126,D5,113,1.147
+control_ret126,D6,113,1.234
+control_ret126,D7,113,1.364
+control_ret126,D8,113,1.076
+control_ret126,D9,113,1.25
+control_ret126,D10 (worst),113,1.16
+control_ret126,top 20 (the book),113,2.203
+control_mom_12_1,D1 (best),113,2.116
+control_mom_12_1,D2,113,1.612
+control_mom_12_1,D3,113,1.73
+control_mom_12_1,D4,113,1.721
+control_mom_12_1,D5,113,1.142
+control_mom_12_1,D6,113,1.363
+control_mom_12_1,D7,113,1.378
+control_mom_12_1,D8,113,1.144
+control_mom_12_1,D9,113,0.968
+control_mom_12_1,D10 (worst),113,0.713
+control_mom_12_1,top 20 (the book),113,2.573

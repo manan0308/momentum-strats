@@ -1,0 +1,24 @@
+fold 2025: val Sharpe +0.599
+fold 2026: val Sharpe +0.834
+
+=== attention mass by lag bucket (share of total) ===
+  fold 2025: 0-4d= 7.9% (uniform 7.9%)  5-20d=25.4% (uniform 25.4%)  21-41d=33.3% (uniform 33.3%)  42-62d=33.4% (uniform 33.3%)
+  fold 2026: 0-4d= 7.9% (uniform 7.9%)  5-20d=25.4% (uniform 25.4%)  21-41d=33.3% (uniform 33.3%)  42-62d=33.4% (uniform 33.3%)
+
+=== permutation importance: Sharpe drop when a feature is shuffled ===
+fold           2025   2026   mean
+feature                          
+cpd_nu_63     0.006  0.233  0.119
+ret_21       -0.005  0.139  0.067
+macd_8_24     0.001  0.111  0.056
+macd_32_96    0.010  0.074  0.042
+ret_126      -0.001  0.064  0.031
+macd_16_48    0.005  0.048  0.026
+ret_1         0.010  0.012  0.011
+cpd_nu_21    -0.000  0.007  0.003
+cpd_gamma_21  0.003 -0.021 -0.009
+ret_252       0.004 -0.036 -0.016
+cpd_gamma_63 -0.002 -0.069 -0.035
+ret_63       -0.000 -0.130 -0.065
+
+baseline Sharpes: {2025: 0.4431, 2026: 1.4248}

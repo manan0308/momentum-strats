@@ -1,0 +1,138 @@
+{
+  "strategy": "mom_lowvol_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2018-01-01",
+  "end": "2026-07-24",
+  "universe": "all_market_top500(top500);turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/db/all_market_adjusted.parquet",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "monthly",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 9,
+  "grid": "top_n=8,15,25;vol_split=median,tercile",
+  "select_by": "sharpe",
+  "train_start": "2016-01-01",
+  "first_test_start": "2018-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2018-01-01",
+      "top_n": 15,
+      "vol_split": "tercile"
+    },
+    {
+      "fold": 2,
+      "test_start": "2019-01-01",
+      "top_n": 15,
+      "vol_split": "tercile"
+    },
+    {
+      "fold": 3,
+      "test_start": "2020-01-01",
+      "top_n": 8,
+      "vol_split": "tercile"
+    },
+    {
+      "fold": 4,
+      "test_start": "2021-01-01",
+      "top_n": 8,
+      "vol_split": "tercile"
+    },
+    {
+      "fold": 5,
+      "test_start": "2022-01-01",
+      "top_n": 8,
+      "vol_split": "tercile"
+    },
+    {
+      "fold": 6,
+      "test_start": "2023-01-01",
+      "top_n": 8,
+      "vol_split": "median"
+    },
+    {
+      "fold": 7,
+      "test_start": "2024-01-01",
+      "top_n": 15,
+      "vol_split": "median"
+    },
+    {
+      "fold": 8,
+      "test_start": "2025-01-01",
+      "top_n": 15,
+      "vol_split": "median"
+    },
+    {
+      "fold": 9,
+      "test_start": "2026-01-01",
+      "top_n": 15,
+      "vol_split": "median"
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 4,
+    "top_n_values": [
+      15,
+      8
+    ],
+    "vol_split_values": [
+      "median",
+      "tercile"
+    ]
+  },
+  "oos_fold_returns_pct": [
+    -3.27,
+    0.71,
+    30.91,
+    58.75,
+    -8.64,
+    63.28,
+    39.43,
+    19.08,
+    4.69
+  ],
+  "oos_fold_hit_rate_pct": 77.8,
+  "cagr_pct": 21.378,
+  "sharpe": 1.1115,
+  "sortino": 1.527,
+  "max_drawdown_pct": -38.0746,
+  "calmar": 0.5615,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 33.003,
+    "sharpe": 1.578,
+    "sortino": 2.2092,
+    "max_drawdown_pct": -24.5044,
+    "calmar": 1.3468
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "top_n": 15,
+      "vol_split": "median"
+    },
+    "start": "2016-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": 22.7664,
+    "sharpe": 1.207,
+    "sortino": 1.6506,
+    "max_drawdown_pct": -37.3724,
+    "calmar": 0.6092
+  },
+  "universe_name": "top500",
+  "strategy_file": "/Users/mananagarwal/Desktop/consolidated momentum/strategies_dropin/dropin_mom_lowvol.py",
+  "strategy_mode": "portfolio",
+  "strategy_kind": "weight",
+  "pipeline": "backtest/pipeline/run.py",
+  "description": "12-1 momentum ranked inside the low-volatility half of the universe."
+}

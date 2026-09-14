@@ -1,0 +1,26 @@
+{
+  "pipeline": "backtest/pipeline/run.py",
+  "strategy_file": "/Users/mananagarwal/Desktop/consolidated momentum/strategies_dropin/dropin_mom_lowvol.py",
+  "strategy_name": "mom_lowvol",
+  "mode": "portfolio",
+  "kind": "weight",
+  "params": {
+    "top_n": 15,
+    "vol_split": "median"
+  },
+  "universe": "top1000",
+  "universe_label": "all_market_top1000(top500+501_750+751_1000);turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/db/all_market_adjusted.parquet",
+  "coverage": {
+    "symbols": 2295,
+    "bands": [
+      "top500",
+      "501_750",
+      "751_1000"
+    ]
+  },
+  "description": "12-1 momentum ranked inside the low-volatility half of the universe.",
+  "in_sample": true,
+  "in_sample_note": "full-period run: one parameter set applied over the whole history, so every point is in-sample. The walk-forward run directory (_wf suffix) is the blind number.",
+  "runtime_seconds": 1.2
+}

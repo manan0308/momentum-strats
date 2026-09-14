@@ -1,0 +1,26 @@
+# wf_trend_quality
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest
+# argv: python3 wf_csmom_variants.py --family trend_quality --out outputs/wf_trend_quality_rerun3
+# started: 2026-08-02T03:48:43+00:00
+
+loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+4 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests, objective sharpe)
+  fold 1/10 [2017-01-01..2017-12-31]: chose w126_n15 (train sharpe 1.60) -> OOS +10.4%
+  fold 2/10 [2018-01-01..2018-12-31]: chose w126_n25 (train sharpe 1.63) -> OOS -14.0%
+  fold 3/10 [2019-01-01..2019-12-31]: chose w126_n25 (train sharpe 1.18) -> OOS +12.9%
+  fold 4/10 [2020-01-01..2020-12-31]: chose w126_n25 (train sharpe 1.15) -> OOS +12.9%
+  fold 5/10 [2021-01-01..2021-12-31]: chose w126_n25 (train sharpe 1.06) -> OOS +42.6%
+  fold 6/10 [2022-01-01..2022-12-31]: chose w252_n15 (train sharpe 1.30) -> OOS +11.9%
+  fold 7/10 [2023-01-01..2023-12-31]: chose w252_n15 (train sharpe 1.21) -> OOS +51.7%
+  fold 8/10 [2024-01-01..2024-12-31]: chose w252_n15 (train sharpe 1.29) -> OOS +26.4%
+  fold 9/10 [2025-01-01..2025-12-31]: chose w252_n15 (train sharpe 1.31) -> OOS +11.4%
+  fold 10/10 [2026-01-01..2026-07-24]: chose w252_n15 (train sharpe 1.15) -> OOS +3.8%
+hindsight reference: best single parameter set over the whole span
+  w252_n25: CAGR 20.1746%  Sharpe 1.0877  MaxDD -37.6177%
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR 16.47%  Sharpe 0.92  MaxDD -37.0%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 28.07%  Sharpe 1.42  MaxDD -20.3%
+wrote outputs/wf_trend_quality_rerun3  (40s)
+cache: 151 cross-sections computed, 4168 reused

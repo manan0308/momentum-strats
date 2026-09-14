@@ -1,0 +1,7 @@
+anchor,model,months,clipped_months,mean_tilt_l1,max_abs_tilt,clip_rate_pct
+primary,histgb,240,15,0.1582,0.15,6.2
+primary,logistic,80,0,0.1313,0.106617,0.0
+primary,ridge,80,0,0.092,0.086669,0.0
+sixty_forty,histgb,240,9,0.1068,0.15,3.8
+sixty_forty,logistic,80,0,0.0731,0.124305,0.0
+sixty_forty,ridge,80,0,0.0457,0.09805,0.0

@@ -1,0 +1,21 @@
+loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+12 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests)
+  fold 1/10 [2017-01-01..2017-12-31]: chose k40_m5_b10 (train sharpe 1.92) -> OOS +32.5%
+  fold 2/10 [2018-01-01..2018-12-31]: chose k40_m5_b10 (train sharpe 2.09) -> OOS -14.5%
+  fold 3/10 [2019-01-01..2019-12-31]: chose k40_m5_b10 (train sharpe 1.56) -> OOS +13.9%
+  fold 4/10 [2020-01-01..2020-12-31]: chose k40_m5_b10 (train sharpe 1.55) -> OOS +57.4%
+  fold 5/10 [2021-01-01..2021-12-31]: chose k40_m5_b10 (train sharpe 1.57) -> OOS +33.4%
+  fold 6/10 [2022-01-01..2022-12-31]: chose k40_m5_b10 (train sharpe 1.59) -> OOS +13.6%
+  fold 7/10 [2023-01-01..2023-12-31]: chose k40_m5_b10 (train sharpe 1.49) -> OOS +40.9%
+  fold 8/10 [2024-01-01..2024-12-31]: chose k40_m5_b10 (train sharpe 1.54) -> OOS +12.0%
+  fold 9/10 [2025-01-01..2025-12-31]: chose k40_m5_b10 (train sharpe 1.48) -> OOS +0.7%
+  fold 10/10 [2026-01-01..2026-07-24]: chose k40_m5_b10 (train sharpe 1.31) -> OOS +3.3%
+hindsight reference: best single parameter set over the whole span
+  k40_m5_b10: CAGR 26.0656%  Sharpe 1.2218  MaxDD -39.4051%
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR 18.48%  Sharpe 0.97  MaxDD -37.6%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 25.10%  Sharpe 1.26  MaxDD -21.3%
+cache: 151 dates computed, 12576 reused
+wrote outputs/wf_rotate3  (63s)

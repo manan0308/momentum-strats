@@ -1,0 +1,131 @@
+{
+  "strategy": "combine:EQUITY@0.6+GOLD@0.4",
+  "mode": "combine",
+  "start": "2017-01-02",
+  "end": "2026-07-24",
+  "universe": "blend",
+  "cost_bps": 10.0,
+  "rebalance": "monthly",
+  "n_trades": 0,
+  "cagr_pct": 22.538614,
+  "sharpe": 1.426191,
+  "sortino": 1.990977,
+  "max_drawdown_pct": -26.943198,
+  "calmar": 0.836523,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "total_return_pct": 597.359837,
+  "ann_vol_pct": 15.325196,
+  "n_sessions": 2369,
+  "n_components": 2,
+  "weights": {
+    "EQUITY": 0.6,
+    "GOLD": 0.4
+  },
+  "n_rebalances": 114,
+  "total_cost_pct": 0.362662,
+  "cost_drag_pct_per_yr": 0.037955,
+  "turnover_pct_per_yr": 37.954857,
+  "allow_late_start": false,
+  "late_components": {},
+  "invested_weight_at_start": 1.0,
+  "pct_sessions_in_cash": {
+    "EQUITY": 0.0,
+    "GOLD": 0.0
+  },
+  "weight_drift_max_abs_pct": {
+    "EQUITY": 9.64913,
+    "GOLD": 9.64913
+  },
+  "component_metrics": {
+    "EQUITY": {
+      "total_return_pct": 687.983732,
+      "cagr_pct": 24.115509,
+      "sharpe": 1.07414,
+      "sortino": 1.470761,
+      "max_drawdown_pct": -47.117996,
+      "calmar": 0.511811,
+      "ann_vol_pct": 22.931151,
+      "n_sessions": 2369
+    },
+    "GOLD": {
+      "total_return_pct": 360.946052,
+      "cagr_pct": 17.342428,
+      "sharpe": 1.099638,
+      "sortino": 1.626629,
+      "max_drawdown_pct": -24.438681,
+      "calmar": 0.70963,
+      "ann_vol_pct": 15.953547,
+      "n_sessions": 2369
+    }
+  },
+  "attribution_pct": {
+    "2017": {
+      "EQUITY_contrib_pct": 34.376409,
+      "GOLD_contrib_pct": 1.102557,
+      "cost_pct": -0.032347,
+      "total_return_pct": 35.446619
+    },
+    "2018": {
+      "EQUITY_contrib_pct": -14.865922,
+      "GOLD_contrib_pct": 2.556182,
+      "cost_pct": -0.03886,
+      "total_return_pct": -12.3486
+    },
+    "2019": {
+      "EQUITY_contrib_pct": 6.642326,
+      "GOLD_contrib_pct": 9.126412,
+      "cost_pct": -0.029909,
+      "total_return_pct": 15.738829
+    },
+    "2020": {
+      "EQUITY_contrib_pct": 19.441359,
+      "GOLD_contrib_pct": 9.541218,
+      "cost_pct": -0.051542,
+      "total_return_pct": 28.931034
+    },
+    "2021": {
+      "EQUITY_contrib_pct": 52.152802,
+      "GOLD_contrib_pct": -1.499728,
+      "cost_pct": -0.046101,
+      "total_return_pct": 50.606973
+    },
+    "2022": {
+      "EQUITY_contrib_pct": -3.350194,
+      "GOLD_contrib_pct": 4.929234,
+      "cost_pct": -0.035923,
+      "total_return_pct": 1.543117
+    },
+    "2023": {
+      "EQUITY_contrib_pct": 41.130028,
+      "GOLD_contrib_pct": 6.380946,
+      "cost_pct": -0.050111,
+      "total_return_pct": 47.460863
+    },
+    "2024": {
+      "EQUITY_contrib_pct": 8.821196,
+      "GOLD_contrib_pct": 7.839111,
+      "cost_pct": -0.036993,
+      "total_return_pct": 16.623313
+    },
+    "2025": {
+      "EQUITY_contrib_pct": 10.328658,
+      "GOLD_contrib_pct": 25.733345,
+      "cost_pct": -0.046306,
+      "total_return_pct": 36.015697
+    },
+    "2026": {
+      "EQUITY_contrib_pct": 6.975576,
+      "GOLD_contrib_pct": 3.092375,
+      "cost_pct": -0.028958,
+      "total_return_pct": 10.038994
+    },
+    "ALL": {
+      "EQUITY_contrib_pct": 371.302793,
+      "GOLD_contrib_pct": 227.108707,
+      "cost_pct": -1.051663,
+      "total_return_pct": 597.359837
+    }
+  }
+}

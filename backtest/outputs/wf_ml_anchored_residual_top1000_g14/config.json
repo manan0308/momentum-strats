@@ -1,0 +1,76 @@
+{
+  "anchor": {
+    "equity": 0.6,
+    "gold": 0.4
+  },
+  "artifact_contract_version": 2,
+  "code_provenance": {
+    "aggregate_sha256": "1be71b969a7cd36625262f9f46970a7327f1ba6c0f4c4b3db50b1395e397a3e9",
+    "inputs": {
+      "code_000": {
+        "bytes": 14168,
+        "files": 3,
+        "kind": "directory",
+        "path": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/studies/ml_anchored_residual",
+        "sha256": "3073d1c0a1bedc9202cacd4771f29fd83972fd845a8ea4f14e04ad13ec4b9a1b"
+      }
+    },
+    "version": "sha256-tree-v1"
+  },
+  "cost_bps": 10.0,
+  "equity_sleeve": "backtest/outputs/dropin_mom_lowvol_top1000_wf_g14_common_2012_2026/equity_curve.csv",
+  "execution": "next session",
+  "feature_windows_months": [
+    1,
+    3,
+    6,
+    12
+  ],
+  "gold_source": "ETF_GOLDBEES",
+  "max_tilt": 0.1,
+  "mode": "portfolio-walkforward",
+  "models": [
+    "ridge",
+    "logistic",
+    "histgb"
+  ],
+  "primary_model": "ridge",
+  "purge_months": 12,
+  "rebalance": "monthly",
+  "research_data_cutoff": "2026-07-24",
+  "research_data_sha256": "54ec394a01934206f792243fdfe5773418343a5995d7689af32a3ed0f460d9cb",
+  "research_label": "fold-causal, research-selected challenger; never untouched",
+  "research_protocol": {
+    "historical_label": "fold-causal, research-selected walk-forward estimate",
+    "holdout_label": "prospective untouched holdout",
+    "locked_at": "2026-08-09",
+    "minimum_holdout_sessions": 252,
+    "prospective_holdout_start": "2026-07-27",
+    "research_cutoff": "2026-07-24"
+  },
+  "retrain": "yearly expanding",
+  "run_type": "study_aggregate",
+  "source_file_provenance": {
+    "aggregate_sha256": "bf3de956ee99e246d8f0243e160868bd1d0246033c38e85c15145a96f1a57b2c",
+    "inputs": {
+      "equity_curve": {
+        "bytes": 106046,
+        "files": 1,
+        "kind": "file",
+        "path": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_mom_lowvol_top1000_wf_g14_common_2012_2026/equity_curve.csv",
+        "sha256": "ac89bfe8cb71eb5c6c97b06ccfde7e1b2fa06cf73534e92a3624001a049b28bb"
+      },
+      "indices": {
+        "bytes": 3561268,
+        "files": 1,
+        "kind": "file",
+        "path": "/Users/mananagarwal/Desktop/consolidated momentum/data/db/indices.parquet",
+        "sha256": "3a58022b2dc442a2f07e19dbf0abbad1ca146fd4ed2914ddd3f4dd7871d23aa4"
+      }
+    },
+    "version": "sha256-tree-v1"
+  },
+  "strategy": "ml_anchored_residual_top1000_g14",
+  "stress_bps": 50.0,
+  "universe": "top1000"
+}

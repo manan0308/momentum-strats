@@ -1,0 +1,27 @@
+# wf_leap_fastrev/blend_cpd
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest/leap_fastrev
+# argv: python3 wf_fastrev.py --mode blend-cpd --n-rev 5,10 --max-hold 5,10,21 --cpd-lookback 21,63 --cpd-quantile 0.7,0.85 --out ../outputs/wf_leap_fastrev_rerun3/blend_cpd
+# started: 2026-08-02T04:53:23+00:00
+
+[blend-cpd] loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+  24 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests, weekly rebalance, select by calmar)
+  fold 1/10 [2017-01-01..2017-12-31]: chose nrev5_hold10_cpd21q0.85 (train calmar 1.89) -> OOS +47.4%  turnover 56.0x/yr
+  fold 2/10 [2018-01-01..2018-12-31]: chose nrev5_hold10_cpd21q0.85 (train calmar 2.18) -> OOS -26.6%  turnover 51.0x/yr
+  fold 3/10 [2019-01-01..2019-12-31]: chose nrev5_hold10_cpd63q0.85 (train calmar 0.74) -> OOS +7.6%  turnover 55.0x/yr
+  fold 4/10 [2020-01-01..2020-12-31]: chose nrev5_hold10_cpd63q0.85 (train calmar 0.67) -> OOS +17.4%  turnover 56.1x/yr
+  fold 5/10 [2021-01-01..2021-12-31]: chose nrev5_hold21_cpd63q0.85 (train calmar 0.56) -> OOS +34.9%  turnover 55.9x/yr
+  fold 6/10 [2022-01-01..2022-12-31]: chose nrev5_hold21_cpd63q0.85 (train calmar 0.63) -> OOS -11.0%  turnover 54.6x/yr
+  fold 7/10 [2023-01-01..2023-12-31]: chose nrev5_hold21_cpd63q0.85 (train calmar 0.53) -> OOS +20.5%  turnover 52.9x/yr
+  fold 8/10 [2024-01-01..2024-12-31]: chose nrev5_hold21_cpd63q0.85 (train calmar 0.55) -> OOS +14.7%  turnover 53.5x/yr
+  fold 9/10 [2025-01-01..2025-12-31]: chose nrev5_hold21_cpd63q0.85 (train calmar 0.54) -> OOS -21.6%  turnover 50.5x/yr
+  fold 10/10 [2026-01-01..2026-07-24]: chose nrev5_hold21_cpd63q0.85 (train calmar 0.43) -> OOS -2.2%  turnover 52.0x/yr
+hindsight reference: best single parameter set over the whole span
+  nrev5_hold21_cpd63q0.85: CAGR 15.5163%  Sharpe 0.8503  MaxDD -38.0059%
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR 5.96%  Sharpe 0.40  MaxDD -48.0%  Calmar 0.12
+turnover 53.7x/yr  cost drag 13.54%/yr  exposure 0.98
+trades: {'n_trades': 3349, 'win_rate_pct': 51.96, 'avg_net_return_pct': 0.412, 'median_net_return_pct': 0.282, 'avg_win_pct': 5.803, 'avg_loss_pct': -5.419, 'win_loss_ratio': 1.071, 'profit_factor': 1.158, 'avg_hold_sessions': 9.91, 'median_hold_sessions': 9.0}
+cache: {'rev_dates_computed': 661, 'rev_dates_reused': 109667, 'rot_dates_computed': 661, 'rot_dates_reused': 109667}
+wrote ../outputs/wf_leap_fastrev_rerun3/blend_cpd  (387s)

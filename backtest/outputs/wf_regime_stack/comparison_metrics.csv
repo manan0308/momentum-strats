@@ -1,0 +1,6 @@
+run,status,cagr_pct,sharpe,max_drawdown_pct,calmar,ann_vol_pct
+rotate3_monthly_baseline,blind walk-forward,18.48,0.971,-37.57,0.492,19.89
+weekly_control_no_overlay,"blind walk-forward (single-combo, overlay disabled)",19.56,0.97,-42.51,0.46,21.13
+regime_stack_blind,blind walk-forward,17.03,0.93,-39.83,0.428,19.28
+ablation_mrdd30_mrfrac0.5,HINDSIGHT: params fixed after seeing the walk-forward,18.59,1.009,-31.88,0.583,19.07
+ablation_mrdd30_mrfrac0.0,HINDSIGHT: params fixed after seeing the walk-forward,17.47,0.958,-31.86,0.548,19.08

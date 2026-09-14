@@ -1,0 +1,743 @@
+{
+  "notes": [
+    {
+      "period": "2017H2",
+      "file": "amfi_avg_mcap_2017H2.xlsx",
+      "sheet": "Sheet1",
+      "header_row": 1,
+      "raw_headers": [
+        "Sr. No.",
+        "Company name",
+        "ISIN",
+        "BSE Symbol",
+        "BSE 6 month Avg Total Market Cap in (Rs. Crs.)",
+        "NSE Symbol",
+        "NSE 6 month Avg Total Market Cap (Rs. Crs.)",
+        "MSEI Symbol",
+        "MSEI 6 month Avg Total Market Cap in (Rs Crs.)",
+        "Average of All Exchanges (Rs. Cr.)",
+        "Categorization as per SEBI Circular dated Oct 6, 2017"
+      ],
+      "mapped": {
+        "9": "avg_mcap_cr",
+        "0": "rank",
+        "1": "company_name",
+        "2": "isin",
+        "3": "symbol_bse",
+        "5": "symbol_nse",
+        "10": "classification"
+      },
+      "rows": 5247,
+      "isin_present_pct": 95.1,
+      "nse_symbol_present_pct": 30.0,
+      "bse_code_present_pct": 95.7,
+      "srno_present_pct": 65.8,
+      "rows_where_srno_differs_from_position": 0,
+      "mcap_strictly_descending": true,
+      "band_disagreements_vs_amfi_label": 0,
+      "top3": [
+        "Reliance Industries Ltd",
+        "Tata Consultancy Services Ltd.",
+        "HDFC Bank Ltd."
+      ]
+    },
+    {
+      "period": "2018H1",
+      "file": "amfi_avg_mcap_2018H1.xlsx",
+      "sheet": "Avg-6M-June 2018 BSE NSE MSE",
+      "header_row": 1,
+      "raw_headers": [
+        "Sr. No.",
+        "Company name",
+        "ISIN",
+        "BSE Symbol",
+        "BSE 6 month Avg Total Market Cap in (Rs. Crs.)",
+        "NSE Symbol",
+        "NSE 6 month Avg Total Market Cap (Rs. Crs.)",
+        "MSE Symbol",
+        "MSE 6 month Avg Total Market Cap in (Rs Crs.)",
+        "Average of All Exchanges (Rs. Cr.)",
+        "Categorization as per SEBI Circular dated Oct 6, 2017"
+      ],
+      "mapped": {
+        "9": "avg_mcap_cr",
+        "0": "rank",
+        "1": "company_name",
+        "2": "isin",
+        "3": "symbol_bse",
+        "5": "symbol_nse",
+        "10": "classification"
+      },
+      "rows": 5077,
+      "isin_present_pct": 96.3,
+      "nse_symbol_present_pct": 32.0,
+      "bse_code_present_pct": 95.3,
+      "srno_present_pct": 100.0,
+      "rows_where_srno_differs_from_position": 0,
+      "mcap_strictly_descending": true,
+      "band_disagreements_vs_amfi_label": 0,
+      "top3": [
+        "TATA CONSULTANCY SERVICES LTD.",
+        "RELIANCE INDUSTRIES LTD",
+        "HDFC BANK LTD."
+      ]
+    },
+    {
+      "period": "2018H2",
+      "file": "amfi_avg_mcap_2018H2.xlsx",
+      "sheet": "Avg Market Cap BSE NSE MSE",
+      "header_row": 1,
+      "raw_headers": [
+        "Sr. No.",
+        "Company name",
+        "ISIN",
+        "BSE Symbol",
+        "BSE 6 month Avg Total Market Cap in (Rs. Crs.)",
+        "NSE Symbol",
+        "NSE 6 month Avg Total Market Cap (Rs. Crs.)",
+        "MSE Symbol",
+        "MSE 6 month Avg Total Market Cap in (Rs Crs.)",
+        "Average of All Exchanges (Rs. Cr.)",
+        "Categorization as per SEBI Circular dated Oct 6, 2017"
+      ],
+      "mapped": {
+        "9": "avg_mcap_cr",
+        "0": "rank",
+        "1": "company_name",
+        "2": "isin",
+        "3": "symbol_bse",
+        "5": "symbol_nse",
+        "10": "classification"
+      },
+      "rows": 4895,
+      "isin_present_pct": 97.9,
+      "nse_symbol_present_pct": 33.2,
+      "bse_code_present_pct": 95.0,
+      "srno_present_pct": 100.0,
+      "rows_where_srno_differs_from_position": 0,
+      "mcap_strictly_descending": true,
+      "band_disagreements_vs_amfi_label": 0,
+      "top3": [
+        "TATA CONSULTANCY SERVICES LTD.",
+        "RELIANCE INDUSTRIES LTD",
+        "HDFC BANK LTD."
+      ]
+    },
+    {
+      "period": "2019H1",
+      "file": "amfi_avg_mcap_2019H1.xlsx",
+      "sheet": "Data",
+      "header_row": 1,
+      "raw_headers": [
+        "Sr. No.",
+        "Company name",
+        "ISIN",
+        "BSE Symbol",
+        "BSE 6 month Avg Total Market Cap in (Rs. Crs.)",
+        "NSE Symbol",
+        "NSE 6 month Avg Total Market Cap (Rs. Crs.)",
+        "MSE Symbol",
+        "MSE 6 month Avg Total Market Cap in (Rs Crs.)",
+        "Average of All Exchanges (Rs. Cr.)",
+        "Categorization as per SEBI Circular dated Oct 6, 2017"
+      ],
+      "mapped": {
+        "9": "avg_mcap_cr",
+        "0": "rank",
+        "1": "company_name",
+        "2": "isin",
+        "3": "symbol_bse",
+        "5": "symbol_nse",
+        "10": "classification"
+      },
+      "rows": 4955,
+      "isin_present_pct": 98.5,
+      "nse_symbol_present_pct": 32.9,
+      "bse_code_present_pct": 94.7,
+      "srno_present_pct": 100.0,
+      "rows_where_srno_differs_from_position": 0,
+      "mcap_strictly_descending": true,
+      "band_disagreements_vs_amfi_label": 0,
+      "top3": [
+        "RELIANCE INDUSTRIES LTD.",
+        "TATA CONSULTANCY SERVICES LTD.",
+        "HDFC BANK LTD."
+      ]
+    },
+    {
+      "period": "2019H2",
+      "file": "amfi_avg_mcap_2019H2.xlsx",
+      "sheet": "Data",
+      "header_row": 1,
+      "raw_headers": [
+        "Sr. No.",
+        "Company name",
+        "ISIN",
+        "BSE Symbol",
+        "BSE 6 month Avg Total Market Cap in (Rs. Crs.)",
+        "NSE Symbol",
+        "NSE 6 month Avg Total Market Cap (Rs. Crs.)",
+        "MSE Symbol",
+        "MSEI 6 month Avg Total Market Cap in (Rs Crs.)",
+        "Average of All Exchanges (Rs. Cr.)",
+        "Categorization as per SEBI Circular dated Oct 6, 2017"
+      ],
+      "mapped": {
+        "9": "avg_mcap_cr",
+        "0": "rank",
+        "1": "company_name",
+        "2": "isin",
+        "3": "symbol_bse",
+        "5": "symbol_nse",
+        "10": "classification"
+      },
+      "rows": 4992,
+      "isin_present_pct": 98.8,
+      "nse_symbol_present_pct": 32.7,
+      "bse_code_present_pct": 94.6,
+      "srno_present_pct": 100.0,
+      "rows_where_srno_differs_from_position": 0,
+      "mcap_strictly_descending": true,
+      "band_disagreements_vs_amfi_label": 0,
+      "top3": [
+        "RELIANCE INDUSTRIES LTD.",
+        "TATA CONSULTANCY SERVICES LTD.",
+        "HDFC BANK LTD."
+      ]
+    },
+    {
+      "period": "2020H1",
+      "file": "amfi_avg_mcap_2020H1.xlsx",
+      "sheet": "Average MCap Jan Jun 2020",
+      "header_row": 1,
+      "raw_headers": [
+        "Sr. No.",
+        "Company name",
+        "ISIN",
+        "BSE Symbol",
+        "BSE 6 month Avg Total Market Cap in (Rs. Crs.)",
+        "NSE Symbol",
+        "NSE 6 month Avg Total Market Cap (Rs. Crs.)",
+        "MSEI Symbol",
+        "MSEI 6 month Avg Total Market Cap in (Rs Crs.)",
+        "Average of All Exchanges (Rs. Cr.)",
+        "Categorization as per SEBI Circular dated Oct 6, 2017"
+      ],
+      "mapped": {
+        "9": "avg_mcap_cr",
+        "0": "rank",
+        "1": "company_name",
+        "2": "isin",
+        "3": "symbol_bse",
+        "5": "symbol_nse",
+        "10": "classification"
+      },
+      "rows": 5004,
+      "isin_present_pct": 98.8,
+      "nse_symbol_present_pct": 32.9,
+      "bse_code_present_pct": 94.6,
+      "srno_present_pct": 100.0,
+      "rows_where_srno_differs_from_position": 0,
+      "mcap_strictly_descending": true,
+      "band_disagreements_vs_amfi_label": 0,
+      "top3": [
+        "RELIANCE INDUSTRIES LTD",
+        "TATA CONSULTANCY SERVICES LTD.",
+        "HDFC BANK LTD."
+      ]
+    },
+    {
+      "period": "2020H2",
+      "file": "amfi_avg_mcap_2020H2.xlsx",
+      "sheet": "Sheet1",
+      "header_row": 1,
+      "raw_headers": [
+        "Sr. No.",
+        "Company name",
+        "ISIN",
+        "BSE Symbol",
+        "BSE 6 month Avg Total Market Cap in (Rs. Crs.)",
+        "NSE Symbol",
+        "NSE 6 month Avg Total Market Cap (Rs. Crs.)",
+        "MSEI Symbol",
+        "MSEI 6 month Avg Total Market Cap in (Rs Crs.)",
+        "Average of All Exchanges (Rs. Cr.)",
+        "Categorization as per SEBI Circular dated Oct 6, 2017"
+      ],
+      "mapped": {
+        "9": "avg_mcap_cr",
+        "0": "rank",
+        "1": "company_name",
+        "2": "isin",
+        "3": "symbol_bse",
+        "5": "symbol_nse",
+        "10": "classification"
+      },
+      "rows": 5044,
+      "isin_present_pct": 98.8,
+      "nse_symbol_present_pct": 33.0,
+      "bse_code_present_pct": 94.1,
+      "srno_present_pct": 100.0,
+      "rows_where_srno_differs_from_position": 0,
+      "mcap_strictly_descending": true,
+      "band_disagreements_vs_amfi_label": 0,
+      "top3": [
+        "Reliance Industries Ltd",
+        "Tata Consultancy Services Ltd.",
+        "HDFC Bank Ltd."
+      ]
+    },
+    {
+      "period": "2021H1",
+      "file": "amfi_avg_mcap_2021H1.xlsx",
+      "sheet": "Avg-6M-Jun 2021",
+      "header_row": 1,
+      "raw_headers": [
+        "Sr. No.",
+        "Company name",
+        "ISIN",
+        "BSE Symbol",
+        "BSE 6 month Avg Total Market Cap in (Rs. Crs.)",
+        "NSE Symbol",
+        "NSE 6 month Avg Total Market Cap (Rs. Crs.)",
+        "MSE Symbol",
+        "MSE 6 month Avg Total Market Cap in (Rs Crs.)",
+        "Average of All Exchanges (Rs. Cr.)",
+        "Categorization as per SEBI Circular dated Oct 6, 2017"
+      ],
+      "mapped": {
+        "9": "avg_mcap_cr",
+        "0": "rank",
+        "1": "company_name",
+        "2": "isin",
+        "3": "symbol_bse",
+        "5": "symbol_nse",
+        "10": "classification"
+      },
+      "rows": 5059,
+      "isin_present_pct": 98.9,
+      "nse_symbol_present_pct": 33.6,
+      "bse_code_present_pct": 94.0,
+      "srno_present_pct": 100.0,
+      "rows_where_srno_differs_from_position": 0,
+      "mcap_strictly_descending": false,
+      "band_disagreements_vs_amfi_label": 0,
+      "top3": [
+        "Reliance Industries Ltd",
+        "Tata Consultancy Services Ltd.",
+        "HDFC Bank Ltd."
+      ]
+    },
+    {
+      "period": "2021H2",
+      "file": "amfi_avg_mcap_2021H2.xlsx",
+      "sheet": "AVG-6M-JAN2021",
+      "header_row": 1,
+      "raw_headers": [
+        "Sr. No.",
+        "Company name",
+        "ISIN",
+        "BSE Symbol",
+        "BSE 6 month Avg Total Market Cap in (Rs. Crs.)",
+        "NSE Symbol",
+        "NSE 6 month Avg Total Market Cap (Rs. Crs.)",
+        "MSEI Symbol",
+        "MSEI 6 month Avg Total Market Cap in (Rs Crs.)",
+        "Average of All Exchanges (Rs. Cr.)",
+        "Categorization as per SEBI Circular dated Oct 6, 2017"
+      ],
+      "mapped": {
+        "9": "avg_mcap_cr",
+        "0": "rank",
+        "1": "company_name",
+        "2": "isin",
+        "3": "symbol_bse",
+        "5": "symbol_nse",
+        "10": "classification"
+      },
+      "rows": 5101,
+      "isin_present_pct": 98.9,
+      "nse_symbol_present_pct": 34.9,
+      "bse_code_present_pct": 93.4,
+      "srno_present_pct": 100.0,
+      "rows_where_srno_differs_from_position": 0,
+      "mcap_strictly_descending": true,
+      "band_disagreements_vs_amfi_label": 0,
+      "top3": [
+        "Reliance Industries Ltd",
+        "Tata Consultancy Services Ltd.",
+        "HDFC Bank Ltd."
+      ]
+    },
+    {
+      "period": "2022H1",
+      "file": "amfi_avg_mcap_2022H1.xlsx",
+      "sheet": "Sheet1",
+      "header_row": 1,
+      "raw_headers": [
+        "Sr. No.",
+        "Company name",
+        "ISIN",
+        "BSE Symbol",
+        "BSE 6 month Avg Total Market Cap in (Rs. Crs.)",
+        "NSE Symbol",
+        "NSE 6 month Avg Total Market Cap (Rs. Crs.)",
+        "MSEI Symbol",
+        "MSEI 6 month Avg Total Market Cap in (Rs Crs.)",
+        "Average of All Exchanges (Rs. Cr.)",
+        "Categorization as per SEBI Circular dated Oct 6, 2017"
+      ],
+      "mapped": {
+        "9": "avg_mcap_cr",
+        "0": "rank",
+        "1": "company_name",
+        "2": "isin",
+        "3": "symbol_bse",
+        "5": "symbol_nse",
+        "10": "classification"
+      },
+      "rows": 5057,
+      "isin_present_pct": 100.0,
+      "nse_symbol_present_pct": 35.9,
+      "bse_code_present_pct": 94.2,
+      "srno_present_pct": 100.0,
+      "rows_where_srno_differs_from_position": 0,
+      "mcap_strictly_descending": true,
+      "band_disagreements_vs_amfi_label": 0,
+      "top3": [
+        "RELIANCE INDUSTRIES LTD.",
+        "TATA CONSULTANCY SERVICES LTD.",
+        "HDFC BANK LTD."
+      ]
+    },
+    {
+      "period": "2022H2",
+      "file": "amfi_avg_mcap_2022H2.xlsx",
+      "sheet": "Sheet1",
+      "header_row": 1,
+      "raw_headers": [
+        "Sr. No.",
+        "Company name",
+        "ISIN",
+        "BSE Symbol",
+        "BSE 6 month Avg Total Market Cap in (Rs. Crs.)",
+        "NSE Symbol",
+        "NSE 6 month Avg Total Market Cap (Rs. Crs.)",
+        "MSEI Symbol",
+        "MSEI 6 month Avg Total Market Cap in (Rs Crs.)",
+        "Average of All Exchanges (Rs. Cr.)",
+        "Categorization as per SEBI Circular dated Oct 6, 2017"
+      ],
+      "mapped": {
+        "9": "avg_mcap_cr",
+        "0": "rank",
+        "1": "company_name",
+        "2": "isin",
+        "3": "symbol_bse",
+        "5": "symbol_nse",
+        "10": "classification"
+      },
+      "rows": 5072,
+      "isin_present_pct": 100.0,
+      "nse_symbol_present_pct": 36.7,
+      "bse_code_present_pct": 94.0,
+      "srno_present_pct": 100.0,
+      "rows_where_srno_differs_from_position": 0,
+      "mcap_strictly_descending": true,
+      "band_disagreements_vs_amfi_label": 0,
+      "top3": [
+        "Reliance Industries Ltd",
+        "Tata Consultancy Services Ltd.",
+        "HDFC Bank Ltd."
+      ]
+    },
+    {
+      "period": "2023H1",
+      "file": "amfi_avg_mcap_2023H1.xlsx",
+      "sheet": "Sheet1",
+      "header_row": 1,
+      "raw_headers": [
+        "Sr. No.",
+        "Company name",
+        "ISIN",
+        "BSE Symbol",
+        "BSE 6 month Avg Total Market Cap in (Rs. Crs.)",
+        "NSE Symbol",
+        "NSE 6 month Avg Total Market Cap (Rs. Crs.)",
+        "MSEI Symbol",
+        "MSEI 6 month Avg Total Market Cap in (Rs Crs.)",
+        "Average of All Exchanges (Rs. Cr.)",
+        "Categorization as per SEBI Circular dated Oct 6, 2017"
+      ],
+      "mapped": {
+        "9": "avg_mcap_cr",
+        "0": "rank",
+        "1": "company_name",
+        "2": "isin",
+        "3": "symbol_bse",
+        "5": "symbol_nse",
+        "10": "classification"
+      },
+      "rows": 5063,
+      "isin_present_pct": 99.2,
+      "nse_symbol_present_pct": 37.4,
+      "bse_code_present_pct": 93.9,
+      "srno_present_pct": 100.0,
+      "rows_where_srno_differs_from_position": 0,
+      "mcap_strictly_descending": true,
+      "band_disagreements_vs_amfi_label": 0,
+      "top3": [
+        "Reliance Industries Ltd",
+        "Tata Consultancy Services Ltd.",
+        "HDFC Bank Ltd."
+      ]
+    },
+    {
+      "period": "2023H2",
+      "file": "amfi_avg_mcap_2023H2.xlsx",
+      "sheet": "Sheet1",
+      "header_row": 1,
+      "raw_headers": [
+        "Sr. No.",
+        "Company name",
+        "ISIN",
+        "BSE Symbol",
+        "BSE 6 month Avg Total Market Cap in (Rs. Crs.)",
+        "NSE Symbol",
+        "NSE 6 month Avg Total Market Cap (Rs. Crs.)",
+        "MSEI Symbol",
+        "MSEI 6 month Avg Total Market Cap in (Rs Crs.)",
+        "Average of All Exchanges (Rs. Cr.)",
+        "Categorization as per SEBI Circular dated Oct 6, 2017"
+      ],
+      "mapped": {
+        "9": "avg_mcap_cr",
+        "0": "rank",
+        "1": "company_name",
+        "2": "isin",
+        "3": "symbol_bse",
+        "5": "symbol_nse",
+        "10": "classification"
+      },
+      "rows": 5012,
+      "isin_present_pct": 100.0,
+      "nse_symbol_present_pct": 39.1,
+      "bse_code_present_pct": 93.8,
+      "srno_present_pct": 100.0,
+      "rows_where_srno_differs_from_position": 0,
+      "mcap_strictly_descending": true,
+      "band_disagreements_vs_amfi_label": 0,
+      "top3": [
+        "RELIANCE INDUSTRIES LTD",
+        "TATA CONSULTANCY SERVICES LTD.",
+        "HDFC BANK LTD."
+      ]
+    },
+    {
+      "period": "2024H1",
+      "file": "amfi_avg_mcap_2024H1.xlsx",
+      "sheet": "Sheet1",
+      "header_row": 1,
+      "raw_headers": [
+        "Sr. No.",
+        "Company name",
+        "ISIN",
+        "BSE Symbol",
+        "BSE 6 month Avg Total Market Cap in (Rs. Crs.)",
+        "NSE Symbol",
+        "NSE 6 month Avg Total Market Cap (Rs. Crs.)",
+        "MSEI Symbol",
+        "MSEI 6 month Avg Total Market Cap in (Rs Crs.)",
+        "Average of All Exchanges (Rs. Cr.)",
+        "Categorization as per SEBI Circular dated Oct 6, 2017"
+      ],
+      "mapped": {
+        "9": "avg_mcap_cr",
+        "0": "rank",
+        "1": "company_name",
+        "2": "isin",
+        "3": "symbol_bse",
+        "5": "symbol_nse",
+        "10": "classification"
+      },
+      "rows": 5049,
+      "isin_present_pct": 100.0,
+      "nse_symbol_present_pct": 39.7,
+      "bse_code_present_pct": 93.9,
+      "srno_present_pct": 100.0,
+      "rows_where_srno_differs_from_position": 0,
+      "mcap_strictly_descending": true,
+      "band_disagreements_vs_amfi_label": 0,
+      "top3": [
+        "Reliance Industries Ltd",
+        "Tata Consultancy Services Ltd.",
+        "HDFC Bank Ltd."
+      ]
+    },
+    {
+      "period": "2024H2",
+      "file": "amfi_avg_mcap_2024H2.xlsx",
+      "sheet": "Sheet1",
+      "header_row": 1,
+      "raw_headers": [
+        "Sr. No.",
+        "Company name",
+        "ISIN",
+        "BSE Symbol",
+        "BSE 6 month Avg Total Market Cap in (Rs. Crs.)",
+        "NSE Symbol",
+        "NSE 6 month Avg Total Market Cap (Rs. Crs.)",
+        "MSEI Symbol",
+        "MSEI 6 month Avg Total Market Cap in (Rs Crs.)",
+        "Average of All Exchanges (Rs. Cr.)",
+        "Categorization as per SEBI Circular dated Oct 6, 2017"
+      ],
+      "mapped": {
+        "9": "avg_mcap_cr",
+        "0": "rank",
+        "1": "company_name",
+        "2": "isin",
+        "3": "symbol_bse",
+        "5": "symbol_nse",
+        "10": "classification"
+      },
+      "rows": 5097,
+      "isin_present_pct": 100.0,
+      "nse_symbol_present_pct": 40.9,
+      "bse_code_present_pct": 93.9,
+      "srno_present_pct": 100.0,
+      "rows_where_srno_differs_from_position": 0,
+      "mcap_strictly_descending": true,
+      "band_disagreements_vs_amfi_label": 0,
+      "top3": [
+        "Reliance Industries Ltd",
+        "Tata Consultancy Services Ltd.",
+        "HDFC Bank Ltd."
+      ]
+    },
+    {
+      "period": "2025H1",
+      "file": "amfi_avg_mcap_2025H1.xlsx",
+      "sheet": "Sheet1",
+      "header_row": 1,
+      "raw_headers": [
+        "Sr. No.",
+        "Company name",
+        "ISIN",
+        "BSE Symbol",
+        "BSE 6 month Avg Total Market Cap in (Rs. Crs.)",
+        "NSE Symbol",
+        "NSE 6 month Avg Total Market Cap (Rs. Crs.)",
+        "MSEI Symbol",
+        "MSEI 6 month Avg Total Market Cap in (Rs Crs.)",
+        "Average of All Exchanges (Rs. Cr.)",
+        "Categorization as per SEBI Circular dated Oct 6, 2017"
+      ],
+      "mapped": {
+        "9": "avg_mcap_cr",
+        "0": "rank",
+        "1": "company_name",
+        "2": "isin",
+        "3": "symbol_bse",
+        "5": "symbol_nse",
+        "10": "classification"
+      },
+      "rows": 5158,
+      "isin_present_pct": 100.0,
+      "nse_symbol_present_pct": 41.2,
+      "bse_code_present_pct": 93.8,
+      "srno_present_pct": 100.0,
+      "rows_where_srno_differs_from_position": 4,
+      "mcap_strictly_descending": true,
+      "band_disagreements_vs_amfi_label": 0,
+      "top3": [
+        "Reliance Industries Ltd",
+        "HDFC Bank Ltd.",
+        "Tata Consultancy Services Ltd."
+      ]
+    },
+    {
+      "period": "2025H2",
+      "file": "amfi_avg_mcap_2025H2.xlsx",
+      "sheet": "Sheet1",
+      "header_row": 1,
+      "raw_headers": [
+        "Sr. No.",
+        "Company name",
+        "ISIN",
+        "BSE Symbol",
+        "BSE 6 month Avg Total Market Cap in (Rs. Crs.)",
+        "NSE Symbol",
+        "NSE 6 month Avg Total Market Cap (Rs. Crs.)",
+        "MSEI Symbol",
+        "MSEI 6 month Avg Total Market Cap in (Rs Crs.)",
+        "Average of All Exchanges (Rs. Cr.)",
+        "Categorization as per SEBI Circular dated Oct 6, 2017"
+      ],
+      "mapped": {
+        "9": "avg_mcap_cr",
+        "0": "rank",
+        "1": "company_name",
+        "2": "isin",
+        "3": "symbol_bse",
+        "5": "symbol_nse",
+        "10": "classification"
+      },
+      "rows": 5372,
+      "isin_present_pct": 100.0,
+      "nse_symbol_present_pct": 41.7,
+      "bse_code_present_pct": 94.0,
+      "srno_present_pct": 100.0,
+      "rows_where_srno_differs_from_position": 0,
+      "mcap_strictly_descending": true,
+      "band_disagreements_vs_amfi_label": 0,
+      "top3": [
+        "Reliance Industries Ltd",
+        "HDFC Bank Ltd.",
+        "Bharti Airtel  Ltd."
+      ]
+    },
+    {
+      "period": "2026H1",
+      "file": "amfi_avg_mcap_2026H1.xlsx",
+      "sheet": "FINAL",
+      "header_row": 1,
+      "raw_headers": [
+        "Sr. No.",
+        "Company name",
+        "ISIN",
+        "BSE Symbol",
+        "BSE 6 month Avg Total Market Cap in (Rs. Crs.)",
+        "NSE Symbol",
+        "NSE 6 month Avg Total Market Cap (Rs. Crs.)",
+        "MSEI Symbol",
+        "MSEI 6 month Avg Total Market Cap in (Rs Crs.)",
+        "Average of All Exchanges (Rs. Cr.)",
+        "Categorization as per SEBI Circular dated Oct 6, 2017"
+      ],
+      "mapped": {
+        "9": "avg_mcap_cr",
+        "0": "rank",
+        "1": "company_name",
+        "2": "isin",
+        "3": "symbol_bse",
+        "5": "symbol_nse",
+        "10": "classification"
+      },
+      "rows": 5427,
+      "isin_present_pct": 100.0,
+      "nse_symbol_present_pct": 42.2,
+      "bse_code_present_pct": 94.1,
+      "srno_present_pct": 100.0,
+      "rows_where_srno_differs_from_position": 0,
+      "mcap_strictly_descending": true,
+      "band_disagreements_vs_amfi_label": 0,
+      "top3": [
+        "Reliance Industries Ltd",
+        "HDFC Bank Ltd.",
+        "Bharti Airtel  Ltd."
+      ]
+    }
+  ],
+  "failures": []
+}

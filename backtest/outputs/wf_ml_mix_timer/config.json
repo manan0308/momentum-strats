@@ -1,0 +1,78 @@
+{
+  "assets": [
+    "equity",
+    "gold",
+    "gilt",
+    "cash"
+  ],
+  "features": [
+    "ret_21",
+    "ret_63",
+    "ret_126",
+    "ret_252",
+    "vol_63",
+    "macd_8_24",
+    "macd_16_48",
+    "macd_32_96",
+    "dd_252",
+    "breadth_200dma",
+    "n500_dd_252",
+    "gold_equity_rs_63",
+    "cpd_nu_21",
+    "cpd_nu_63",
+    "gilt_ret_63"
+  ],
+  "anchors": {
+    "primary": {
+      "equity": 0.55,
+      "gold": 0.4,
+      "gilt": 0.0,
+      "cash": 0.05
+    },
+    "sixty_forty": {
+      "equity": 0.6,
+      "gold": 0.4,
+      "gilt": 0.0,
+      "cash": 0.0
+    }
+  },
+  "max_tilt": 0.15,
+  "models": [
+    "logistic",
+    "histgb",
+    "ridge"
+  ],
+  "primary_model": "logistic",
+  "primary_anchor": "primary",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "cost_bps": 10.0,
+  "stress_bps": 50.0,
+  "exec_lag_sessions": 1,
+  "rebalance": "monthly",
+  "test_years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "blind_start": "2020-01-01",
+  "equity_oos_start": "2017-01-02",
+  "pre_2017_training_extension": "wf_rotate3/full_period_reference_curve.csv (in-sample, training rows only)",
+  "extension_inflation": {
+    "oos_ann_return_pct": 19.31,
+    "oos_ann_vol_pct": 19.89,
+    "oos_sharpe": 0.971,
+    "ref_ann_return_pct": 20.71,
+    "ref_ann_vol_pct": 21.08,
+    "ref_sharpe": 0.982,
+    "overlap_sessions": 2359,
+    "correlation": 0.933
+  }
+}

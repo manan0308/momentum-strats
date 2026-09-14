@@ -1,0 +1,175 @@
+{
+  "strategy": "final_stack_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2017-01-02",
+  "end": "2026-07-24",
+  "universe": "pit_nifty500;turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "monthly",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 10,
+  "grid": "sector_k=0,3,5;regime_ma=0,20,200",
+  "select_by": "sharpe",
+  "train_start": "2014-01-01",
+  "first_test_start": "2017-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2017-01-01",
+      "sector_k": 0,
+      "regime_ma": 200
+    },
+    {
+      "fold": 2,
+      "test_start": "2018-01-01",
+      "sector_k": 0,
+      "regime_ma": 200
+    },
+    {
+      "fold": 3,
+      "test_start": "2019-01-01",
+      "sector_k": 0,
+      "regime_ma": 200
+    },
+    {
+      "fold": 4,
+      "test_start": "2020-01-01",
+      "sector_k": 0,
+      "regime_ma": 0
+    },
+    {
+      "fold": 5,
+      "test_start": "2021-01-01",
+      "sector_k": 0,
+      "regime_ma": 200
+    },
+    {
+      "fold": 6,
+      "test_start": "2022-01-01",
+      "sector_k": 0,
+      "regime_ma": 200
+    },
+    {
+      "fold": 7,
+      "test_start": "2023-01-01",
+      "sector_k": 0,
+      "regime_ma": 200
+    },
+    {
+      "fold": 8,
+      "test_start": "2024-01-01",
+      "sector_k": 0,
+      "regime_ma": 200
+    },
+    {
+      "fold": 9,
+      "test_start": "2025-01-01",
+      "sector_k": 0,
+      "regime_ma": 200
+    },
+    {
+      "fold": 10,
+      "test_start": "2026-01-01",
+      "sector_k": 0,
+      "regime_ma": 200
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 2,
+    "sector_k_values": [
+      0
+    ],
+    "regime_ma_values": [
+      0,
+      200
+    ]
+  },
+  "oos_fold_returns_pct": [
+    54.11,
+    -6.59,
+    -5.9,
+    35.96,
+    91.75,
+    -0.32,
+    41.85,
+    41.48,
+    12.38,
+    0.0
+  ],
+  "oos_fold_hit_rate_pct": 60.0,
+  "cagr_pct": 24.2124,
+  "sharpe": 1.3464,
+  "sortino": 1.9236,
+  "max_drawdown_pct": -41.7994,
+  "calmar": 0.5793,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 34.3782,
+    "sharpe": 1.8222,
+    "sortino": 2.7458,
+    "max_drawdown_pct": -23.9698,
+    "calmar": 1.4342
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "sector_k": 0,
+      "regime_ma": 200
+    },
+    "start": "2014-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": 26.5585,
+    "sharpe": 1.499,
+    "sortino": 2.201,
+    "max_drawdown_pct": -22.6295,
+    "calmar": 1.1736
+  },
+  "study": "final_stack_on_our_book",
+  "book": {
+    "note": "PINNED, not retuned",
+    "name": "mom_lowvol",
+    "score": "mom_lowvol: 12-1 momentum inside the median low-volatility half, top 8",
+    "reference": "backtest/outputs/wf_mom_lowvol (28.89% CAGR / 1.44 Sharpe / -35.6% MaxDD, blind); WALKFORWARD_LEADERBOARD.md, the Columbia sleeve-file section"
+  },
+  "attribution": "sector crosswalk and top-k allow ported from strategies/columbia/code/sector_overlay.py; stack composition from strategies/columbia/code/final_stack.py",
+  "short_leg": "n/a for this study",
+  "sector_coverage_pct_by_year": {
+    "2014": 58.4,
+    "2015": 61.2,
+    "2016": 63.1,
+    "2017": 64.7,
+    "2018": 67.8,
+    "2019": 76.5,
+    "2020": 82.3,
+    "2021": 87.2,
+    "2022": 88.5,
+    "2023": 91.2,
+    "2024": 92.1,
+    "2025": 92.6,
+    "2026": 94.0
+  },
+  "sector_gate_measurable": false,
+  "sector_coverage_note": "top_k_allow DROPS unclassified (OTHER-bucket) names rather than letting them bypass the gate. On this panel the unclassified tail is dominated by delisted companies, so a low-coverage gate would be deleting the dead names again. Worst-year classified share of the eligible universe is 58.4% against the 60% bar in wf_sectors.py.",
+  "median_names_held": {
+    "nosec_noreg": 8,
+    "nosec_ma20": 8,
+    "nosec_ma200": 8,
+    "sec3_noreg": 8,
+    "sec3_ma20": 8,
+    "sec3_ma200": 8,
+    "sec5_noreg": 8,
+    "sec5_ma20": 8,
+    "sec5_ma200": 8
+  }
+}

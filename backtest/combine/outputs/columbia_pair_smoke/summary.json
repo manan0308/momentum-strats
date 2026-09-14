@@ -1,0 +1,149 @@
+{
+  "strategy": "combine:ROTATE3@0.5+TSMOM@0.5",
+  "mode": "combine",
+  "start": "2014-01-31",
+  "end": "2026-07-24",
+  "universe": "blend",
+  "cost_bps": 10.0,
+  "rebalance": "monthly",
+  "n_trades": 0,
+  "cagr_pct": 16.762783,
+  "sharpe": 1.338349,
+  "sortino": 1.836766,
+  "max_drawdown_pct": -23.158595,
+  "calmar": 0.723826,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "total_return_pct": 591.378975,
+  "ann_vol_pct": 12.380137,
+  "n_sessions": 3086,
+  "n_components": 2,
+  "weights": {
+    "ROTATE3": 0.5,
+    "TSMOM": 0.5
+  },
+  "n_rebalances": 149,
+  "total_cost_pct": 0.321897,
+  "cost_drag_pct_per_yr": 0.0258,
+  "turnover_pct_per_yr": 25.800476,
+  "allow_late_start": false,
+  "late_components": {},
+  "invested_weight_at_start": 1.0,
+  "pct_sessions_in_cash": {
+    "ROTATE3": 0.0,
+    "TSMOM": 0.0
+  },
+  "weight_drift_max_abs_pct": {
+    "ROTATE3": 7.779022,
+    "TSMOM": 7.779022
+  },
+  "component_metrics": {
+    "ROTATE3": {
+      "total_return_pct": 2210.663908,
+      "cagr_pct": 28.61909,
+      "sharpe": 1.329502,
+      "sortino": 1.856549,
+      "max_drawdown_pct": -37.558544,
+      "calmar": 0.761986,
+      "ann_vol_pct": 20.968842,
+      "n_sessions": 3086
+    },
+    "TSMOM": {
+      "total_return_pct": 82.826088,
+      "cagr_pct": 4.954903,
+      "sharpe": 1.096029,
+      "sortino": 1.435989,
+      "max_drawdown_pct": -11.779125,
+      "calmar": 0.420651,
+      "ann_vol_pct": 4.593709,
+      "n_sessions": 3086
+    }
+  },
+  "attribution_pct": {
+    "2014": {
+      "ROTATE3_contrib_pct": 61.40408,
+      "TSMOM_contrib_pct": 9.68905,
+      "cost_pct": -0.060635,
+      "total_return_pct": 71.032495
+    },
+    "2015": {
+      "ROTATE3_contrib_pct": 15.329499,
+      "TSMOM_contrib_pct": 1.195119,
+      "cost_pct": -0.0213,
+      "total_return_pct": 16.503319
+    },
+    "2016": {
+      "ROTATE3_contrib_pct": 0.940803,
+      "TSMOM_contrib_pct": 0.067314,
+      "cost_pct": -0.03054,
+      "total_return_pct": 0.977577
+    },
+    "2017": {
+      "ROTATE3_contrib_pct": 19.060214,
+      "TSMOM_contrib_pct": 8.549084,
+      "cost_pct": -0.01425,
+      "total_return_pct": 27.595048
+    },
+    "2018": {
+      "ROTATE3_contrib_pct": -7.192712,
+      "TSMOM_contrib_pct": -2.751267,
+      "cost_pct": -0.020368,
+      "total_return_pct": -9.964348
+    },
+    "2019": {
+      "ROTATE3_contrib_pct": 9.027488,
+      "TSMOM_contrib_pct": 0.422544,
+      "cost_pct": -0.026526,
+      "total_return_pct": 9.423506
+    },
+    "2020": {
+      "ROTATE3_contrib_pct": 22.328834,
+      "TSMOM_contrib_pct": 0.638126,
+      "cost_pct": -0.047096,
+      "total_return_pct": 22.919864
+    },
+    "2021": {
+      "ROTATE3_contrib_pct": 31.35158,
+      "TSMOM_contrib_pct": 8.471132,
+      "cost_pct": -0.033076,
+      "total_return_pct": 39.789636
+    },
+    "2022": {
+      "ROTATE3_contrib_pct": 6.501826,
+      "TSMOM_contrib_pct": -0.565926,
+      "cost_pct": -0.017878,
+      "total_return_pct": 5.918023
+    },
+    "2023": {
+      "ROTATE3_contrib_pct": 30.328644,
+      "TSMOM_contrib_pct": 8.221473,
+      "cost_pct": -0.025531,
+      "total_return_pct": 38.524587
+    },
+    "2024": {
+      "ROTATE3_contrib_pct": 12.926851,
+      "TSMOM_contrib_pct": 3.691501,
+      "cost_pct": -0.021027,
+      "total_return_pct": 16.597325
+    },
+    "2025": {
+      "ROTATE3_contrib_pct": -2.04977,
+      "TSMOM_contrib_pct": -0.785709,
+      "cost_pct": -0.026114,
+      "total_return_pct": -2.861593
+    },
+    "2026": {
+      "ROTATE3_contrib_pct": -3.87716,
+      "TSMOM_contrib_pct": -0.385558,
+      "cost_pct": -0.008619,
+      "total_return_pct": -4.271337
+    },
+    "ALL": {
+      "ROTATE3_contrib_pct": 491.254672,
+      "TSMOM_contrib_pct": 101.232166,
+      "cost_pct": -1.107863,
+      "total_return_pct": 591.378975
+    }
+  }
+}

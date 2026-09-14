@@ -1,0 +1,51 @@
+{
+  "artifact_contract_version": 2,
+  "artifacts": [
+    {
+      "path": "benchmark_curve.csv",
+      "sha256": "41d6d40e3e1bd17af67e5785f8eb50ddf5e209db97a5555e531e205c71bbdb6a",
+      "size_bytes": 105921
+    },
+    {
+      "path": "config.json",
+      "sha256": "651b8702b16e05ea4f9147f84e3e00ab0f12b5af7a5f7cdd534fbbed628acf8d",
+      "size_bytes": 18801
+    },
+    {
+      "path": "equity_curve.csv",
+      "sha256": "be540dbcce56f4f5b118ed30b4f5ccb6be751ed03a53eaeeab6c6e8012daf76b",
+      "size_bytes": 106655
+    },
+    {
+      "path": "folds.csv",
+      "sha256": "8d768a5dbbc8bf1e1076ac80f43b6b4a9db6cf18cebe6b5b50253f9867caa430",
+      "size_bytes": 1619
+    },
+    {
+      "path": "full_period_reference_curve.csv",
+      "sha256": "0cb4759d3cbb03c6813ed22c2f2706d4881370a0dad06a9eec5a671b0f28e98c",
+      "size_bytes": 106469
+    },
+    {
+      "path": "summary.json",
+      "sha256": "8ad6fcff5d832260c74bf0e1e75f04e8ed32231816e95a1dbb6a3d443ffed021",
+      "size_bytes": 17082
+    },
+    {
+      "path": "trade_stats.json",
+      "sha256": "0883190fc9cb8d35f0a9967659b10ef4ea23da3302d9451a86a7fa6f42d6c170",
+      "size_bytes": 287
+    },
+    {
+      "path": "trades.csv",
+      "sha256": "fa1ee3cd3312f63889f3421175f54c7512f01e9c0cdbb0887308a4f5d1e8464b",
+      "size_bytes": 122375
+    }
+  ],
+  "contract": "consolidated-momentum.run-artifacts",
+  "metadata": {
+    "publication": "dedicated-dispatcher"
+  },
+  "producer": "strategies/kaufman_adaptive_swing/strategy.py",
+  "run_type": "walkforward"
+}

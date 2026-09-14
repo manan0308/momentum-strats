@@ -1,0 +1,223 @@
+{
+  "strategy": "regime_stack_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2017-01-02",
+  "end": "2026-07-24",
+  "universe": "pit_nifty500;turnover>=1cr/63d+overlays(GOLDBEES,LTGILTBEES,SILVERBEES)",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24; defensive sleeves from /Users/mananagarwal/Desktop/consolidated momentum/data/overlays",
+  "regime_index": "NIFTY500",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "weekly",
+  "equity_sleeve": {
+    "note": "frozen at wf_rotate3's walk-forward winner; not retuned here",
+    "keep_rank": 40,
+    "max_keep": 5,
+    "book": 10,
+    "name_refresh": "monthly"
+  },
+  "cash_yield_pct": 0.0,
+  "cash_floor": 0.2,
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 10,
+  "grid": "breadth_off=0.25;gold_w=0.6;mr_dd=30;mr_frac=0.0",
+  "select_by": "sharpe",
+  "train_start": "2014-01-01",
+  "first_test_start": "2017-01-01",
+  "test_months": 12,
+  "defensive_available_from": {
+    "GOLDBEES": "2013-01-28",
+    "LTGILTBEES": "2019-11-28",
+    "SILVERBEES": "2022-03-07"
+  },
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2017-01-01",
+      "breadth_off": 0.25,
+      "gold_w": 0.6,
+      "mr_dd_pct": 30.0,
+      "mr_frac": 0.0
+    },
+    {
+      "fold": 2,
+      "test_start": "2018-01-01",
+      "breadth_off": 0.25,
+      "gold_w": 0.6,
+      "mr_dd_pct": 30.0,
+      "mr_frac": 0.0
+    },
+    {
+      "fold": 3,
+      "test_start": "2019-01-01",
+      "breadth_off": 0.25,
+      "gold_w": 0.6,
+      "mr_dd_pct": 30.0,
+      "mr_frac": 0.0
+    },
+    {
+      "fold": 4,
+      "test_start": "2020-01-01",
+      "breadth_off": 0.25,
+      "gold_w": 0.6,
+      "mr_dd_pct": 30.0,
+      "mr_frac": 0.0
+    },
+    {
+      "fold": 5,
+      "test_start": "2021-01-01",
+      "breadth_off": 0.25,
+      "gold_w": 0.6,
+      "mr_dd_pct": 30.0,
+      "mr_frac": 0.0
+    },
+    {
+      "fold": 6,
+      "test_start": "2022-01-01",
+      "breadth_off": 0.25,
+      "gold_w": 0.6,
+      "mr_dd_pct": 30.0,
+      "mr_frac": 0.0
+    },
+    {
+      "fold": 7,
+      "test_start": "2023-01-01",
+      "breadth_off": 0.25,
+      "gold_w": 0.6,
+      "mr_dd_pct": 30.0,
+      "mr_frac": 0.0
+    },
+    {
+      "fold": 8,
+      "test_start": "2024-01-01",
+      "breadth_off": 0.25,
+      "gold_w": 0.6,
+      "mr_dd_pct": 30.0,
+      "mr_frac": 0.0
+    },
+    {
+      "fold": 9,
+      "test_start": "2025-01-01",
+      "breadth_off": 0.25,
+      "gold_w": 0.6,
+      "mr_dd_pct": 30.0,
+      "mr_frac": 0.0
+    },
+    {
+      "fold": 10,
+      "test_start": "2026-01-01",
+      "breadth_off": 0.25,
+      "gold_w": 0.6,
+      "mr_dd_pct": 30.0,
+      "mr_frac": 0.0
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 1,
+    "breadth_off_values": [
+      0.25
+    ],
+    "gold_w_values": [
+      0.6
+    ],
+    "mr_dd_values": [
+      30.0
+    ],
+    "mr_frac_values": [
+      0.0
+    ],
+    "folds_choosing_mean_reversion": 0
+  },
+  "regime": {
+    "oos_sessions": 2369,
+    "risk_off_sessions": 339,
+    "risk_off_pct": 14.31,
+    "panic_reentry_sessions": 71,
+    "risk_off_sessions_by_month": {
+      "2018-06": 3,
+      "2018-07": 7,
+      "2018-09": 5,
+      "2018-10": 21,
+      "2018-11": 20,
+      "2018-12": 12,
+      "2019-01": 4,
+      "2019-02": 20,
+      "2019-03": 2,
+      "2019-08": 7,
+      "2019-09": 13,
+      "2020-03": 14,
+      "2020-04": 18,
+      "2020-05": 19,
+      "2020-06": 22,
+      "2020-07": 2,
+      "2022-05": 17,
+      "2022-06": 22,
+      "2022-07": 20,
+      "2025-01": 6,
+      "2025-02": 20,
+      "2025-03": 19,
+      "2025-04": 19,
+      "2025-05": 6,
+      "2026-03": 11,
+      "2026-04": 10
+    },
+    "panic_sessions_by_month": {
+      "2020-03": 10,
+      "2020-04": 18,
+      "2020-05": 19,
+      "2020-06": 22,
+      "2020-07": 2
+    }
+  },
+  "oos_fold_returns_pct": [
+    43.86,
+    -17.05,
+    3.5,
+    44.33,
+    52.23,
+    -7.72,
+    58.01,
+    27.23,
+    1.3,
+    -8.3
+  ],
+  "oos_fold_hit_rate_pct": 70.0,
+  "yearly_returns_pct": {
+    "2017": 43.86,
+    "2018": -17.05,
+    "2019": 3.5,
+    "2020": 44.33,
+    "2021": 52.23,
+    "2022": -7.72,
+    "2023": 58.01,
+    "2024": 27.23,
+    "2025": 1.3,
+    "2026": -8.3
+  },
+  "cagr_pct": 17.5193,
+  "sharpe": 0.96,
+  "sortino": 1.323,
+  "max_drawdown_pct": -31.8642,
+  "calmar": 0.5498,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 26.4175,
+    "sharpe": 1.2906,
+    "sortino": 1.7839,
+    "max_drawdown_pct": -23.0448,
+    "calmar": 1.1464
+  },
+  "full_period_reference": null,
+  "honesty_notes": [
+    "Cash earns 0%. A liquid/money-market fund would have paid roughly 6%/yr, and the defensive book holds 20-60% cash by construction, so the reported return is a floor rather than an estimate.",
+    "LTGILTBEES has no history before 2019-10-31 and SILVERBEES none before 2022-02-07, so every pre-2020 risk-OFF episode is gold and cash only.",
+    "Weekly rebalancing pays drift turnover the monthly wf_rotate3 benchmark does not; that cost is charged here in full.",
+    "Ten annual folds contain three real crashes. Conclusions about crash behaviour rest on a sample of three."
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "strategy": "omd_regime_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2017-01-02",
+  "end": "2026-07-24",
+  "universe": "pit_nifty500;turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "monthly",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 10,
+  "grid": "top_n=8,15,30;tau_r=126,252;tau_v=63,126",
+  "select_by": "sharpe",
+  "train_start": "2014-01-01",
+  "first_test_start": "2017-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2017-01-01",
+      "lambda": "regime",
+      "top_n": 30,
+      "tau_r": 126,
+      "tau_v": 126
+    },
+    {
+      "fold": 2,
+      "test_start": "2018-01-01",
+      "lambda": "regime",
+      "top_n": 30,
+      "tau_r": 126,
+      "tau_v": 126
+    },
+    {
+      "fold": 3,
+      "test_start": "2019-01-01",
+      "lambda": "regime",
+      "top_n": 30,
+      "tau_r": 126,
+      "tau_v": 126
+    },
+    {
+      "fold": 4,
+      "test_start": "2020-01-01",
+      "lambda": "regime",
+      "top_n": 30,
+      "tau_r": 252,
+      "tau_v": 126
+    },
+    {
+      "fold": 5,
+      "test_start": "2021-01-01",
+      "lambda": "regime",
+      "top_n": 30,
+      "tau_r": 252,
+      "tau_v": 126
+    },
+    {
+      "fold": 6,
+      "test_start": "2022-01-01",
+      "lambda": "regime",
+      "top_n": 30,
+      "tau_r": 252,
+      "tau_v": 126
+    },
+    {
+      "fold": 7,
+      "test_start": "2023-01-01",
+      "lambda": "regime",
+      "top_n": 30,
+      "tau_r": 252,
+      "tau_v": 126
+    },
+    {
+      "fold": 8,
+      "test_start": "2024-01-01",
+      "lambda": "regime",
+      "top_n": 30,
+      "tau_r": 252,
+      "tau_v": 126
+    },
+    {
+      "fold": 9,
+      "test_start": "2025-01-01",
+      "lambda": "regime",
+      "top_n": 30,
+      "tau_r": 252,
+      "tau_v": 126
+    },
+    {
+      "fold": 10,
+      "test_start": "2026-01-01",
+      "lambda": "regime",
+      "top_n": 30,
+      "tau_r": 252,
+      "tau_v": 126
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 2,
+    "lambda_values": [
+      "regime"
+    ],
+    "top_n_values": [
+      30
+    ],
+    "tau_r_values": [
+      126,
+      252
+    ],
+    "tau_v_values": [
+      126
+    ]
+  },
+  "oos_fold_returns_pct": [
+    60.63,
+    -19.14,
+    -2.33,
+    17.96,
+    96.41,
+    -14.06,
+    60.9,
+    18.7,
+    11.08,
+    -1.42
+  ],
+  "oos_fold_hit_rate_pct": 60.0,
+  "cagr_pct": 19.0294,
+  "sharpe": 0.9753,
+  "sortino": 1.3214,
+  "max_drawdown_pct": -42.7844,
+  "calmar": 0.4448,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 29.1709,
+    "sharpe": 1.3854,
+    "sortino": 1.8817,
+    "max_drawdown_pct": -27.5685,
+    "calmar": 1.0581
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "lambda": "regime",
+      "top_n": 30,
+      "tau_r": 252,
+      "tau_v": 126
+    },
+    "start": "2014-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": 22.0682,
+    "sharpe": 1.0572,
+    "sortino": 1.4139,
+    "max_drawdown_pct": -37.2451,
+    "calmar": 0.5925
+  },
+  "paper": "arXiv 2607.27461 OMD-Portfolio, Eq. (3), (5), (20), (21)",
+  "sleeve": "long-only only; no long-short leg, no covariate conditioning",
+  "tie_break": "stat",
+  "n_classes": 10,
+  "laplace": 1.0,
+  "refit_cutoffs": {
+    "2014-01-01..2016-12-31": "2017-01-01",
+    "2014-01-01..2017-12-31": "2018-01-01",
+    "2014-01-01..2018-12-31": "2019-01-01",
+    "2014-01-01..2019-12-31": "2020-01-01",
+    "2014-01-01..2020-12-31": "2021-01-01",
+    "2014-01-01..2021-12-31": "2022-01-01",
+    "2014-01-01..2022-12-31": "2023-01-01",
+    "2014-01-01..2023-12-31": "2024-01-01",
+    "2014-01-01..2024-12-31": "2025-01-01",
+    "2014-01-01..2025-12-31": "2026-01-01",
+    "2014-01-01..2026-07-24": "2026-07-25",
+    "2017-01-01..2017-12-31": "2017-01-01",
+    "2018-01-01..2018-12-31": "2018-01-01",
+    "2019-01-01..2019-12-31": "2019-01-01",
+    "2020-01-01..2020-12-31": "2020-01-01",
+    "2021-01-01..2021-12-31": "2021-01-01",
+    "2022-01-01..2022-12-31": "2022-01-01",
+    "2023-01-01..2023-12-31": "2023-01-01",
+    "2024-01-01..2024-12-31": "2024-01-01",
+    "2025-01-01..2025-12-31": "2025-01-01",
+    "2026-01-01..2026-07-24": "2026-01-01"
+  },
+  "regime_index": "/Users/mananagarwal/Desktop/consolidated momentum/data/indices/NIFTY500.csv"
+}

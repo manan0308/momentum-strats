@@ -1,0 +1,108 @@
+{
+  "coverage_status_counts": {
+    "non_tradable_placeholder": 9,
+    "ok": 1250,
+    "partial_history": 21,
+    "prelisting_interval": 1
+  },
+  "daily_membership_missing_meta_symbols": 0,
+  "daily_membership_missing_price_symbols": 9,
+  "daily_membership_rows": 1514499,
+  "dhan_bad_intervals": 21,
+  "earliest_monthly_snapshot_date": "2014-01-31",
+  "latest_monthly_snapshot_date": "2022-03-31",
+  "membership_interval_rows": 1307,
+  "monthly_reconciliation_anomalies": 0,
+  "monthly_snapshot_dates": 99,
+  "offcycle_releases": 89,
+  "press_release_parse_failures": 0,
+  "release_reason_counts": {
+    "delisting_or_suspension": 4,
+    "demerger_or_spin_off": 52,
+    "ipo_fast_track_or_listing_criteria": 2,
+    "merger_or_amalgamation": 13,
+    "monthly_review": 3,
+    "replacement_other": 15,
+    "semi_annual_review": 32
+  },
+  "semiannual_review_releases": 32,
+  "total_change_rows": 1477,
+  "unique_symbols_in_changes": 845,
+  "unique_symbols_in_monthly_snapshots": 894,
+  "unresolved_isin_ratio": 0.008802,
+  "validation_anomalies": 0,
+  "yearly_action_counts": [
+    {
+      "add": 33,
+      "remove": 33,
+      "year": 2014
+    },
+    {
+      "add": 41,
+      "remove": 41,
+      "year": 2015
+    },
+    {
+      "add": 106,
+      "remove": 105,
+      "year": 2016
+    },
+    {
+      "add": 63,
+      "remove": 63,
+      "year": 2017
+    },
+    {
+      "add": 65,
+      "remove": 65,
+      "year": 2018
+    },
+    {
+      "add": 65,
+      "remove": 65,
+      "year": 2019
+    },
+    {
+      "add": 52,
+      "remove": 52,
+      "year": 2020
+    },
+    {
+      "add": 50,
+      "remove": 50,
+      "year": 2021
+    },
+    {
+      "add": 62,
+      "remove": 62,
+      "year": 2022
+    },
+    {
+      "add": 44,
+      "remove": 44,
+      "year": 2023
+    },
+    {
+      "add": 66,
+      "remove": 65,
+      "year": 2024
+    },
+    {
+      "add": 59,
+      "remove": 59,
+      "year": 2025
+    },
+    {
+      "add": 35,
+      "remove": 32,
+      "year": 2026
+    }
+  ],
+  "wayback_anchor_zero_mismatches": 4,
+  "wayback_anchor_total_checked": 4,
+  "current_anchor_false_negatives": 0,
+  "current_anchor_false_positives": 0,
+  "price_cache_files_with_severe_moves_remaining": 12,
+  "price_cache_files_with_5plus_extreme_moves_remaining": 2,
+  "price_cache_max_abs_return_remaining": 14.050475493782006
+}

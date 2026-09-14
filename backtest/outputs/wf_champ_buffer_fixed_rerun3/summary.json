@@ -1,0 +1,101 @@
+{
+  "strategy": "mom_lowvol_buffer_fixed_rules",
+  "mode": "fixed-rule diagnostic, NOT blind",
+  "start": "2017-01-02",
+  "end": "2026-07-24",
+  "equity_sleeve": {
+    "top_n": 8,
+    "vol_split": "median"
+  },
+  "invvol_cap_mult": 2.0,
+  "rows": [
+    {
+      "rule": "nobuf_equal",
+      "exit_rank": 8,
+      "weighting": "equal",
+      "cagr_pct": 29.8418,
+      "sharpe": 1.3895,
+      "max_drawdown_pct": -35.7204,
+      "calmar": 0.8354,
+      "ann_vol_pct": 20.6673,
+      "name_turnover_per_yr": 6.97
+    },
+    {
+      "rule": "nobuf_invvol",
+      "exit_rank": 8,
+      "weighting": "invvol",
+      "cagr_pct": 29.5132,
+      "sharpe": 1.3866,
+      "max_drawdown_pct": -36.1594,
+      "calmar": 0.8162,
+      "ann_vol_pct": 20.4996,
+      "name_turnover_per_yr": 6.97
+    },
+    {
+      "rule": "k12_equal",
+      "exit_rank": 12,
+      "weighting": "equal",
+      "cagr_pct": 26.5198,
+      "sharpe": 1.2525,
+      "max_drawdown_pct": -42.1096,
+      "calmar": 0.6298,
+      "ann_vol_pct": 20.8556,
+      "name_turnover_per_yr": 5.86
+    },
+    {
+      "rule": "k12_invvol",
+      "exit_rank": 12,
+      "weighting": "invvol",
+      "cagr_pct": 26.4687,
+      "sharpe": 1.2615,
+      "max_drawdown_pct": -41.5526,
+      "calmar": 0.637,
+      "ann_vol_pct": 20.6394,
+      "name_turnover_per_yr": 5.86
+    },
+    {
+      "rule": "k16_equal",
+      "exit_rank": 16,
+      "weighting": "equal",
+      "cagr_pct": 29.9112,
+      "sharpe": 1.3803,
+      "max_drawdown_pct": -45.4214,
+      "calmar": 0.6585,
+      "ann_vol_pct": 20.8816,
+      "name_turnover_per_yr": 5.14
+    },
+    {
+      "rule": "k16_invvol",
+      "exit_rank": 16,
+      "weighting": "invvol",
+      "cagr_pct": 29.6102,
+      "sharpe": 1.3794,
+      "max_drawdown_pct": -45.5396,
+      "calmar": 0.6502,
+      "ann_vol_pct": 20.6966,
+      "name_turnover_per_yr": 5.14
+    },
+    {
+      "rule": "k24_equal",
+      "exit_rank": 24,
+      "weighting": "equal",
+      "cagr_pct": 28.8827,
+      "sharpe": 1.3583,
+      "max_drawdown_pct": -40.6541,
+      "calmar": 0.7104,
+      "ann_vol_pct": 20.5742,
+      "name_turnover_per_yr": 4.43
+    },
+    {
+      "rule": "k24_invvol",
+      "exit_rank": 24,
+      "weighting": "invvol",
+      "cagr_pct": 28.2671,
+      "sharpe": 1.3455,
+      "max_drawdown_pct": -41.3201,
+      "calmar": 0.6841,
+      "ann_vol_pct": 20.3775,
+      "name_turnover_per_yr": 4.43
+    }
+  ]
+}

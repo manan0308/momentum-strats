@@ -1,0 +1,251 @@
+loading PIT panel ...
+  1023 symbols, 3108 sessions 2014-01-01 -> 2026-07-24
+  eligible names/day: min 0 median 463 max 500
+building causal features ...
+  327,510 stock-dates x 38 features (720 decision dates)
+  low-vol pool: median 241 names/date over 115 decision dates
+walk-forward: reg, 10 folds, seeds (0, 1, 2)
+  [reg] 2017: train 152 dates / 58,386 rows through 2016-12-31 -> 12 decisions
+  [reg] 2018: train 204 dates / 81,660 rows through 2017-12-31 -> 12 decisions
+  [reg] 2019: train 256 dates / 105,561 rows through 2018-12-31 -> 12 decisions
+  [reg] 2020: train 309 dates / 128,676 rows through 2019-12-31 -> 12 decisions
+  [reg] 2021: train 361 dates / 152,388 rows through 2020-12-31 -> 12 decisions
+  [reg] 2022: train 413 dates / 177,241 rows through 2021-12-31 -> 12 decisions
+  [reg] 2023: train 465 dates / 202,570 rows through 2022-12-31 -> 12 decisions
+  [reg] 2024: train 517 dates / 228,047 rows through 2023-12-31 -> 12 decisions
+  [reg] 2025: train 570 dates / 254,297 rows through 2024-12-31 -> 12 decisions
+  [reg] 2026: train 622 dates / 280,216 rows through 2025-12-31 -> 7 decisions
+walk-forward: clf, 10 folds, seeds (0, 1, 2)
+  [clf] 2017: train 152 dates / 58,386 rows through 2016-12-31, 10.0% positive -> 12 decisions
+  [clf] 2018: train 204 dates / 81,660 rows through 2017-12-31, 10.0% positive -> 12 decisions
+  [clf] 2019: train 256 dates / 105,561 rows through 2018-12-31, 10.0% positive -> 12 decisions
+  [clf] 2020: train 309 dates / 128,676 rows through 2019-12-31, 10.0% positive -> 12 decisions
+  [clf] 2021: train 361 dates / 152,388 rows through 2020-12-31, 10.0% positive -> 12 decisions
+  [clf] 2022: train 413 dates / 177,241 rows through 2021-12-31, 10.0% positive -> 12 decisions
+  [clf] 2023: train 465 dates / 202,570 rows through 2022-12-31, 10.0% positive -> 12 decisions
+  [clf] 2024: train 517 dates / 228,047 rows through 2023-12-31, 10.0% positive -> 12 decisions
+  [clf] 2025: train 570 dates / 254,297 rows through 2024-12-31, 10.0% positive -> 12 decisions
+  [clf] 2026: train 622 dates / 280,216 rows through 2025-12-31, 10.0% positive -> 7 decisions
+walk-forward: clf_tb, 10 folds, seeds (0, 1, 2)
+  [clf_tb] 2017: train 152 dates / 23,338 rows through 2016-12-31, 50.0% positive -> 12 decisions
+  [clf_tb] 2018: train 204 dates / 32,651 rows through 2017-12-31, 50.0% positive -> 12 decisions
+  [clf_tb] 2019: train 256 dates / 42,207 rows through 2018-12-31, 50.0% positive -> 12 decisions
+  [clf_tb] 2020: train 309 dates / 51,455 rows through 2019-12-31, 50.0% positive -> 12 decisions
+  [clf_tb] 2021: train 361 dates / 60,931 rows through 2020-12-31, 50.0% positive -> 12 decisions
+  [clf_tb] 2022: train 413 dates / 70,865 rows through 2021-12-31, 50.0% positive -> 12 decisions
+  [clf_tb] 2023: train 465 dates / 81,017 rows through 2022-12-31, 50.0% positive -> 12 decisions
+  [clf_tb] 2024: train 517 dates / 91,193 rows through 2023-12-31, 50.0% positive -> 12 decisions
+  [clf_tb] 2025: train 570 dates / 101,683 rows through 2024-12-31, 50.0% positive -> 12 decisions
+  [clf_tb] 2026: train 622 dates / 112,077 rows through 2025-12-31, 50.0% positive -> 7 decisions
+walk-forward: reg_w, 10 folds, seeds (0, 1, 2)
+  [reg_w] 2017: train 152 dates / 58,386 rows through 2016-12-31 -> 12 decisions
+  [reg_w] 2018: train 204 dates / 81,660 rows through 2017-12-31 -> 12 decisions
+  [reg_w] 2019: train 256 dates / 105,561 rows through 2018-12-31 -> 12 decisions
+  [reg_w] 2020: train 309 dates / 128,676 rows through 2019-12-31 -> 12 decisions
+  [reg_w] 2021: train 361 dates / 152,388 rows through 2020-12-31 -> 12 decisions
+  [reg_w] 2022: train 413 dates / 177,241 rows through 2021-12-31 -> 12 decisions
+  [reg_w] 2023: train 465 dates / 202,570 rows through 2022-12-31 -> 12 decisions
+  [reg_w] 2024: train 517 dates / 228,047 rows through 2023-12-31 -> 12 decisions
+  [reg_w] 2025: train 570 dates / 254,297 rows through 2024-12-31 -> 12 decisions
+  [reg_w] 2026: train 622 dates / 280,216 rows through 2025-12-31 -> 7 decisions
+walk-forward: rank, 10 folds, seeds (0, 1, 2)
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+  [rank] 2017: train 152 dates / 58,386 rows through 2016-12-31 -> 12 decisions
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+  [rank] 2018: train 204 dates / 81,660 rows through 2017-12-31 -> 12 decisions
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+  [rank] 2019: train 256 dates / 105,561 rows through 2018-12-31 -> 12 decisions
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+  [rank] 2020: train 309 dates / 128,676 rows through 2019-12-31 -> 12 decisions
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+  [rank] 2021: train 361 dates / 152,388 rows through 2020-12-31 -> 12 decisions
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+  [rank] 2022: train 413 dates / 177,241 rows through 2021-12-31 -> 12 decisions
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+  [rank] 2023: train 465 dates / 202,570 rows through 2022-12-31 -> 12 decisions
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+  [rank] 2024: train 517 dates / 228,047 rows through 2023-12-31 -> 12 decisions
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+  [rank] 2025: train 570 dates / 254,297 rows through 2024-12-31 -> 12 decisions
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+/Users/mananagarwal/miniconda3/lib/python3.12/site-packages/lightgbm/sklearn.py:969: UserWarning: Found 'eval_at' in params. Will use it instead of 'eval_at' argument
+  _log_warning(f"Found '{alias}' in params. Will use it instead of 'eval_at' argument")
+  [rank] 2026: train 622 dates / 280,216 rows through 2025-12-31 -> 7 decisions
+running 60 books ...
+  v1_reg                             n20  exit         none  CAGR  21.37%  Sharpe 1.033  DD  -45.6%  turn  9.8x
+  v1_reg_buf30                       n20  exit           30  CAGR  20.32%  Sharpe 0.989  DD  -50.4%  turn  9.1x
+  v1_reg_buf40                       n20  exit           40  CAGR  19.17%  Sharpe 0.943  DD  -51.0%  turn  8.5x
+  v1_reg_buf60                       n20  exit           60  CAGR  19.79%  Sharpe 0.959  DD  -51.6%  turn  7.6x
+  v2_clf                             n20  exit         none  CAGR   6.38%  Sharpe 0.370  DD  -78.3%  turn  8.2x
+  v2_clf_buf30                       n20  exit           30  CAGR   6.03%  Sharpe 0.356  DD  -81.2%  turn  6.9x
+  v2_clf_buf40                       n20  exit           40  CAGR   3.71%  Sharpe 0.273  DD  -83.5%  turn  6.0x
+  v2_clf_buf60                       n20  exit           60  CAGR   8.59%  Sharpe 0.445  DD  -80.4%  turn  4.7x
+  v2_clf_tb                          n20  exit         none  CAGR  17.17%  Sharpe 0.949  DD  -40.7%  turn 10.1x
+  v2_clf_tb_buf30                    n20  exit           30  CAGR  16.40%  Sharpe 0.916  DD  -41.6%  turn  9.4x
+  v2_clf_tb_buf40                    n20  exit           40  CAGR  17.11%  Sharpe 0.947  DD  -41.2%  turn  8.8x
+  v2_clf_tb_buf60                    n20  exit           60  CAGR  14.54%  Sharpe 0.822  DD  -44.6%  turn  7.7x
+  v2_reg_w                           n20  exit         none  CAGR  14.82%  Sharpe 0.761  DD  -53.4%  turn  9.9x
+  v2_reg_w_buf30                     n20  exit           30  CAGR  15.86%  Sharpe 0.806  DD  -50.6%  turn  9.2x
+  v2_reg_w_buf40                     n20  exit           40  CAGR  15.86%  Sharpe 0.805  DD  -50.1%  turn  8.7x
+  v2_reg_w_buf60                     n20  exit           60  CAGR  16.66%  Sharpe 0.834  DD  -51.9%  turn  7.7x
+  v2_rank                            n20  exit         none  CAGR   3.50%  Sharpe 0.265  DD  -82.0%  turn  7.9x
+  v2_rank_buf30                      n20  exit           30  CAGR   3.94%  Sharpe 0.281  DD  -82.7%  turn  6.5x
+  v2_rank_buf40                      n20  exit           40  CAGR   5.51%  Sharpe 0.337  DD  -84.0%  turn  5.4x
+  v2_rank_buf60                      n20  exit           60  CAGR   6.66%  Sharpe 0.376  DD  -83.0%  turn  4.0x
+  ctl_mom121                         n20  exit         none  CAGR  24.75%  Sharpe 1.053  DD  -47.0%  turn  3.9x
+  ctl_mom121_buf30                   n20  exit           30  CAGR  25.00%  Sharpe 1.063  DD  -48.8%  turn  2.6x
+  ctl_mom121_buf40                   n20  exit           40  CAGR  26.83%  Sharpe 1.125  DD  -45.8%  turn  2.1x
+  ctl_mom121_buf60                   n20  exit           60  CAGR  27.12%  Sharpe 1.116  DD  -42.1%  turn  1.6x
+  lowvol_v1_reg_n8                   n8   exit         none  CAGR  28.98%  Sharpe 1.461  DD  -36.2%  turn 10.4x
+  lowvol_v1_reg_n8_buf16             n8   exit           16  CAGR  29.68%  Sharpe 1.490  DD  -36.2%  turn  9.6x
+  lowvol_v1_reg_n8_buf24             n8   exit           24  CAGR  28.69%  Sharpe 1.456  DD  -35.4%  turn  8.8x
+  lowvol_v1_reg_n20                  n20  exit         none  CAGR  21.64%  Sharpe 1.288  DD  -39.2%  turn  9.8x
+  lowvol_v1_reg_n20_buf40            n20  exit           40  CAGR  22.31%  Sharpe 1.324  DD  -38.1%  turn  8.1x
+  lowvol_v1_reg_n20_buf60            n20  exit           60  CAGR  22.89%  Sharpe 1.366  DD  -36.8%  turn  6.8x
+  lowvol_v2_clf_n8                   n8   exit         none  CAGR  30.47%  Sharpe 1.336  DD  -45.7%  turn  9.8x
+  lowvol_v2_clf_n8_buf16             n8   exit           16  CAGR  29.58%  Sharpe 1.301  DD  -43.1%  turn  8.9x
+  lowvol_v2_clf_n8_buf24             n8   exit           24  CAGR  29.28%  Sharpe 1.279  DD  -42.9%  turn  8.2x
+  lowvol_v2_clf_n20                  n20  exit         none  CAGR  22.29%  Sharpe 1.180  DD  -47.0%  turn  9.2x
+  lowvol_v2_clf_n20_buf40            n20  exit           40  CAGR  23.90%  Sharpe 1.255  DD  -40.7%  turn  7.4x
+  lowvol_v2_clf_n20_buf60            n20  exit           60  CAGR  22.39%  Sharpe 1.188  DD  -40.3%  turn  6.4x
+  lowvol_v2_clf_tb_n8                n8   exit         none  CAGR  21.51%  Sharpe 1.172  DD  -38.4%  turn 10.9x
+  lowvol_v2_clf_tb_n8_buf16          n8   exit           16  CAGR  19.72%  Sharpe 1.084  DD  -39.1%  turn  9.9x
+  lowvol_v2_clf_tb_n8_buf24          n8   exit           24  CAGR  18.75%  Sharpe 1.050  DD  -40.5%  turn  9.1x
+  lowvol_v2_clf_tb_n20               n20  exit         none  CAGR  17.75%  Sharpe 1.111  DD  -38.1%  turn  9.8x
+  lowvol_v2_clf_tb_n20_buf40         n20  exit           40  CAGR  18.27%  Sharpe 1.140  DD  -38.7%  turn  8.4x
+  lowvol_v2_clf_tb_n20_buf60         n20  exit           60  CAGR  19.08%  Sharpe 1.183  DD  -39.0%  turn  7.1x
+  lowvol_v2_reg_w_n8                 n8   exit         none  CAGR  29.23%  Sharpe 1.476  DD  -34.0%  turn 10.6x
+  lowvol_v2_reg_w_n8_buf16           n8   exit           16  CAGR  32.92%  Sharpe 1.633  DD  -33.3%  turn  9.7x
+  lowvol_v2_reg_w_n8_buf24           n8   exit           24  CAGR  31.88%  Sharpe 1.583  DD  -31.9%  turn  9.2x
+  lowvol_v2_reg_w_n20                n20  exit         none  CAGR  21.13%  Sharpe 1.261  DD  -37.2%  turn  9.6x
+  lowvol_v2_reg_w_n20_buf40          n20  exit           40  CAGR  20.51%  Sharpe 1.241  DD  -36.1%  turn  8.1x
+  lowvol_v2_reg_w_n20_buf60          n20  exit           60  CAGR  19.91%  Sharpe 1.209  DD  -37.7%  turn  6.8x
+  lowvol_v2_rank_n8                  n8   exit         none  CAGR  33.44%  Sharpe 1.446  DD  -41.4%  turn  9.1x
+  lowvol_v2_rank_n8_buf16            n8   exit           16  CAGR  33.23%  Sharpe 1.456  DD  -40.2%  turn  7.7x
+  lowvol_v2_rank_n8_buf24            n8   exit           24  CAGR  27.81%  Sharpe 1.259  DD  -40.2%  turn  7.0x
+  lowvol_v2_rank_n20                 n20  exit         none  CAGR  25.73%  Sharpe 1.341  DD  -41.2%  turn  8.2x
+  lowvol_v2_rank_n20_buf40           n20  exit           40  CAGR  27.69%  Sharpe 1.440  DD  -37.5%  turn  6.5x
+  lowvol_v2_rank_n20_buf60           n20  exit           60  CAGR  26.48%  Sharpe 1.381  DD  -40.4%  turn  5.7x
+  lowvol_ctl_mom121_n8               n8   exit         none  CAGR  29.90%  Sharpe 1.388  DD  -35.8%  turn  7.0x
+  lowvol_ctl_mom121_n8_buf16         n8   exit           16  CAGR  28.98%  Sharpe 1.352  DD  -45.0%  turn  5.1x
+  lowvol_ctl_mom121_n8_buf24         n8   exit           24  CAGR  28.71%  Sharpe 1.352  DD  -39.9%  turn  4.3x
+  lowvol_ctl_mom121_n20              n20  exit         none  CAGR  21.48%  Sharpe 1.183  DD  -40.1%  turn  5.7x
+  lowvol_ctl_mom121_n20_buf40        n20  exit           40  CAGR  23.70%  Sharpe 1.308  DD  -37.4%  turn  3.8x
+  lowvol_ctl_mom121_n20_buf60        n20  exit           60  CAGR  25.32%  Sharpe 1.394  DD  -37.8%  turn  3.2x
+  v1_reg_bufwf                       n20  exit walk-forward  CAGR  19.60%  Sharpe 0.958  DD  -51.0%  turn  8.9x
+  v2_clf_bufwf                       n20  exit walk-forward  CAGR   7.51%  Sharpe 0.409  DD  -80.1%  turn  4.8x
+  v2_clf_tb_bufwf                    n20  exit walk-forward  CAGR  15.55%  Sharpe 0.874  DD  -45.8%  turn  8.9x
+  v2_reg_w_bufwf                     n20  exit walk-forward  CAGR  16.07%  Sharpe 0.814  DD  -50.1%  turn  8.6x
+  v2_rank_bufwf                      n20  exit walk-forward  CAGR   4.74%  Sharpe 0.310  DD  -84.1%  turn  4.4x
+  ctl_mom121_bufwf                   n20  exit walk-forward  CAGR  25.35%  Sharpe 1.073  DD  -45.5%  turn  2.0x
+cost stress at 25 bps ...
+best learned objective by full-universe CAGR: v1_reg (reg)
+per-seed books ...
+  seed 0: no-buffer Sharpe 0.997  buf40 Sharpe 1.022
+  seed 1: no-buffer Sharpe 1.073  buf40 Sharpe 1.095
+  seed 2: no-buffer Sharpe 0.926  buf40 Sharpe 0.963
+diagnostics ...
+  permutation importance ...
+
+==============================================================================
+v1_reg       best main variant v1_reg                     CAGR  21.37%  Sharpe 1.033  IC +0.0571  turn  9.8x
+v2_clf       best main variant v2_clf_buf60               CAGR   8.59%  Sharpe 0.445  IC -0.0103  turn  4.7x
+v2_clf_tb    best main variant v2_clf_tb                  CAGR  17.17%  Sharpe 0.949  IC +0.0551  turn 10.1x
+v2_reg_w     best main variant v2_reg_w_buf60             CAGR  16.66%  Sharpe 0.834  IC +0.0570  turn  7.7x
+v2_rank      best main variant v2_rank_buf60              CAGR   6.66%  Sharpe 0.376  IC -0.0171  turn  4.0x
+ctl_mom121   best main variant ctl_mom121_buf60           CAGR  27.12%  Sharpe 1.116  IC +0.0437  turn  1.6x
+
+CHAMPION (full universe) ctl_mom121_buf60: 27.12% / 1.116 / -42.1%  turnover 1.6x
+CHAMPION (low-vol pool)  lowvol_v2_rank_n8: 33.44% / 1.446 / -41.4%  turnover 9.1x
+BAR mom_lowvol 28.89% / 1.44 / -35.6%
+wrote /Users/mananagarwal/Desktop/consolidated momentum/backtest/ml_ranker_v2/outputs  (626s)

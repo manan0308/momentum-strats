@@ -1,0 +1,36 @@
+# wf_cpd_throttle/mom_lowvol_signed
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest
+# argv: python3 wf_cpd_throttle.py --book mom_lowvol --signed --out outputs/wf_cpd_throttle_rerun3/mom_lowvol_signed
+# started: 2026-08-02T05:02:50+00:00
+
+/Users/mananagarwal/Desktop/consolidated momentum/backtest/wf_cpd_throttle.py:602: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  lagged = state.reindex(book_returns.index).shift(1).astype(object).fillna(False).astype(bool)
+/Users/mananagarwal/Desktop/consolidated momentum/backtest/wf_cpd_throttle.py:602: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  lagged = state.reindex(book_returns.index).shift(1).astype(object).fillna(False).astype(bool)
+/Users/mananagarwal/Desktop/consolidated momentum/backtest/wf_cpd_throttle.py:602: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  lagged = state.reindex(book_returns.index).shift(1).astype(object).fillna(False).astype(bool)
+[mom_lowvol] loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108)
+  book mom_lowvol (n8_median): 2014-01-01 -> 2026-07-24, CAGR 31.50%
+  SIGNED severity: 53.3% of scored sessions have a downward shift
+  9 throttle combos x 10 folds (expanding train from 2014-01-01, select by sharpe)
+  fold 1/10 [2017-01-01..2017-12-31]: chose no_throttle (train sharpe 1.49) -> OOS +75.6% vs book +75.6%
+  fold 2/10 [2018-01-01..2018-12-31]: chose no_throttle (train sharpe 1.96) -> OOS +2.2% vs book +2.2%
+  fold 3/10 [2019-01-01..2019-12-31]: chose q0.85_e0.5_don3 (train sharpe 1.62) -> OOS +9.3% vs book +10.7%
+  fold 4/10 [2020-01-01..2020-12-31]: chose q0.85_e0.5_don3 (train sharpe 1.49) -> OOS +48.5% vs book +38.7%
+  fold 5/10 [2021-01-01..2021-12-31]: chose q0.85_e0_don3 (train sharpe 1.59) -> OOS +69.1% vs book +87.9%
+  fold 6/10 [2022-01-01..2022-12-31]: chose q0.85_e0_don3 (train sharpe 1.75) -> OOS +1.3% vs book +19.7%
+  fold 7/10 [2023-01-01..2023-12-31]: chose q0.85_e0.5_don3 (train sharpe 1.59) -> OOS +44.6% vs book +48.1%
+  fold 8/10 [2024-01-01..2024-12-31]: chose q0.85_e0.5_don3 (train sharpe 1.68) -> OOS +48.7% vs book +49.2%
+  fold 9/10 [2025-01-01..2025-12-31]: chose q0.85_e0.5_don3 (train sharpe 1.71) -> OOS +5.1% vs book +3.9%
+  fold 10/10 [2026-01-01..2026-07-24]: chose q0.85_e0.5_don3 (train sharpe 1.61) -> OOS -2.1% vs book -2.1%
+
+Blind 2017-01-01 -> 2026-07-24
+  throttled  : CAGR 28.58%  Sharpe 1.44  MaxDD -32.0%  Calmar 0.89
+  unthrottled: CAGR 31.73%  Sharpe 1.46  MaxDD -35.6%  Calmar 0.89
+  constant E=0.916: CAGR 29.59%  Sharpe 1.49  MaxDD -33.0%  Calmar 0.90   <- the control that matters
+  paired fold diff vs book    : {'n_folds': 10, 'mean_pp': -3.164, 'std_pp': 8.839, 't_stat': -1.132}
+  paired fold diff vs constant: {'n_folds': 10, 'mean_pp': -0.576, 'std_pp': 8.331, 't_stat': -0.219}
+  switches 24 (raw gate: {'q0.85': {'switches': 190, 'fired_sessions': 363, 'episodes_ge_8': 13, 'forward_spread': {'sessions_high': 363, 'sessions_low': 2006, 'book_annualised_after_high_pct': 21.17, 'book_annualised_after_low_pct': 34.46}}, 'q0.92': {'switches': 108, 'fired_sessions': 197, 'episodes_ge_8': 9, 'forward_spread': {'sessions_high': 197, 'sessions_low': 2172, 'book_annualised_after_high_pct': 18.13, 'book_annualised_after_low_pct': 33.7}}}), throttled 282/2369 sessions, no-throttle chosen in 2/10 folds
+wrote outputs/wf_cpd_throttle_rerun3/mom_lowvol_signed  (11s)

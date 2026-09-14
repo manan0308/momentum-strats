@@ -1,0 +1,31 @@
+/Users/mananagarwal/Desktop/consolidated momentum/backtest/wf_cpd_throttle.py:593: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  lagged = state.reindex(book_returns.index).shift(1).astype(object).fillna(False).astype(bool)
+/Users/mananagarwal/Desktop/consolidated momentum/backtest/wf_cpd_throttle.py:593: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  lagged = state.reindex(book_returns.index).shift(1).astype(object).fillna(False).astype(bool)
+/Users/mananagarwal/Desktop/consolidated momentum/backtest/wf_cpd_throttle.py:593: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  lagged = state.reindex(book_returns.index).shift(1).astype(object).fillna(False).astype(bool)
+[rotation] loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108)
+  book rotation (k40_m5_b10): 2014-01-01 -> 2026-07-24, CAGR 26.07%
+  SIGNED severity: 53.3% of scored sessions have a downward shift
+  9 throttle combos x 10 folds (expanding train from 2014-01-01, select by calmar)
+  fold 1/10 [2017-01-01..2017-12-31]: chose no_throttle (train calmar 1.89) -> OOS +54.9% vs book +54.9%
+  fold 2/10 [2018-01-01..2018-12-31]: chose no_throttle (train calmar 1.97) -> OOS -15.4% vs book -15.4%
+  fold 3/10 [2019-01-01..2019-12-31]: chose q0.85_e0.5_don3 (train calmar 1.26) -> OOS +24.3% vs book +25.8%
+  fold 4/10 [2020-01-01..2020-12-31]: chose q0.85_e0.5_don3 (train calmar 1.21) -> OOS +70.9% vs book +63.6%
+  fold 5/10 [2021-01-01..2021-12-31]: chose q0.85_e0.5_don3 (train calmar 1.27) -> OOS +44.3% vs book +42.3%
+  fold 6/10 [2022-01-01..2022-12-31]: chose q0.85_e0.5_don3 (train calmar 1.31) -> OOS +5.6% vs book +12.4%
+  fold 7/10 [2023-01-01..2023-12-31]: chose q0.85_e0.5_don3 (train calmar 1.17) -> OOS +36.6% vs book +39.3%
+  fold 8/10 [2024-01-01..2024-12-31]: chose q0.85_e0.5_don3 (train calmar 1.19) -> OOS +19.2% vs book +19.4%
+  fold 9/10 [2025-01-01..2025-12-31]: chose q0.85_e0.5_don3 (train calmar 1.14) -> OOS -12.2% vs book -13.4%
+  fold 10/10 [2026-01-01..2026-07-24]: chose q0.85_e0.5_don3 (train calmar 0.98) -> OOS -6.0% vs book -6.0%
+
+Blind 2017-01-01 -> 2026-07-24
+  throttled  : CAGR 19.98%  Sharpe 1.06  MaxDD -32.0%  Calmar 0.63
+  unthrottled: CAGR 20.29%  Sharpe 1.00  MaxDD -39.4%  Calmar 0.52
+  constant E=0.941: CAGR 19.57%  Sharpe 1.02  MaxDD -37.5%  Calmar 0.52   <- the control that matters
+  paired fold diff vs book    : {'n_folds': 10, 'mean_pp': -0.088, 'std_pp': 3.54, 't_stat': -0.079}
+  paired fold diff vs constant: {'n_folds': 10, 'mean_pp': 0.95, 'std_pp': 4.525, 't_stat': 0.664}
+  switches 24 (raw gate: {'q0.85': {'switches': 190, 'fired_sessions': 363, 'episodes_ge_8': 13, 'forward_spread': {'sessions_high': 363, 'sessions_low': 2006, 'book_annualised_after_high_pct': 8.4, 'book_annualised_after_low_pct': 23.03}}, 'q0.92': {'switches': 108, 'fired_sessions': 197, 'episodes_ge_8': 9, 'forward_spread': {'sessions_high': 197, 'sessions_low': 2172, 'book_annualised_after_high_pct': 12.11, 'book_annualised_after_low_pct': 21.47}}}), throttled 282/2369 sessions, no-throttle chosen in 2/10 folds
+wrote outputs/wf_cpd_throttle/rotation_signed_calmar  (20s)

@@ -1,0 +1,42 @@
+{
+  "artifact_contract_version": 2,
+  "artifacts": [
+    {
+      "path": "benchmark_curve.csv",
+      "sha256": "41d6d40e3e1bd17af67e5785f8eb50ddf5e209db97a5555e531e205c71bbdb6a",
+      "size_bytes": 105921
+    },
+    {
+      "path": "config.json",
+      "sha256": "2908e12761cb1a9b9bc28365ee6708ff37d04340ad5d56cda3bb9b8ca4a6a65f",
+      "size_bytes": 15256
+    },
+    {
+      "path": "equity_curve.csv",
+      "sha256": "7fd8f1151903079d1ab5455966a470cc4f415bb28d3deb3ba83428fc4f137ce0",
+      "size_bytes": 105963
+    },
+    {
+      "path": "folds.csv",
+      "sha256": "d78a1b2563bb2ec6217ae372ec1d043ae12f02443da538daa7da4ca4969fe829",
+      "size_bytes": 1674
+    },
+    {
+      "path": "full_period_reference_curve.csv",
+      "sha256": "a4856b4db025ec4a9b87b4cbc106406fbb995e43ec44f241992f22db9b2bb024",
+      "size_bytes": 105817
+    },
+    {
+      "path": "summary.json",
+      "sha256": "1672cbdf8371a2e9559c1f963c4c642725b753b40e08f801169087d963615a83",
+      "size_bytes": 12185
+    }
+  ],
+  "contract": "consolidated-momentum.run-artifacts",
+  "metadata": {
+    "strategy": "calm_fresh",
+    "universe": "top750"
+  },
+  "producer": "backtest/pipeline/run.py",
+  "run_type": "walkforward"
+}

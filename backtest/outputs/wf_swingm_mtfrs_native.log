@@ -1,0 +1,30 @@
+loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+method mtfrs (swing method 7) from strat_mtfrs.py
+  eligible names/day: min 0 median 463 max 500
+  sector map: 801/1023 symbols classified (78.3%), 11 sectors
+  costs: flat 0.2% per side, no slippage — strategies/swing_methods/sim.py's own COST literal, so this column is comparable with out/REPORT.md
+         round trip at Rs 1 lakh = 40.0 bps
+  checking the simulator port against strategies/swing_methods/sim.py ...
+    OK: 781 trades, total return 661.5664% both ways, max NAV gap 0.0e+00
+8 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests, objective sharpe)
+  fold 1/10 [2017-01-01..2017-12-31]: chose entry_modefresh_align_exit_modesma50_top_k3 (train sharpe 1.64) -> OOS +34.6%
+  fold 2/10 [2018-01-01..2018-12-31]: chose entry_modebreakout20_exit_modesma100_top_k5 (train sharpe 2.07) -> OOS -12.9%
+  fold 3/10 [2019-01-01..2019-12-31]: chose entry_modebreakout20_exit_modesma100_top_k3 (train sharpe 1.55) -> OOS -7.6%
+  fold 4/10 [2020-01-01..2020-12-31]: chose entry_modebreakout20_exit_modesma100_top_k5 (train sharpe 1.34) -> OOS +11.3%
+  fold 5/10 [2021-01-01..2021-12-31]: chose entry_modefresh_align_exit_modesma100_top_k3 (train sharpe 1.34) -> OOS +17.2%
+  fold 6/10 [2022-01-01..2022-12-31]: chose entry_modebreakout20_exit_modesma50_top_k5 (train sharpe 1.62) -> OOS -17.0%
+  fold 7/10 [2023-01-01..2023-12-31]: chose entry_modebreakout20_exit_modesma50_top_k5 (train sharpe 1.32) -> OOS +54.9%
+  fold 8/10 [2024-01-01..2024-12-31]: chose entry_modebreakout20_exit_modesma50_top_k5 (train sharpe 1.45) -> OOS +18.4%
+  fold 9/10 [2025-01-01..2025-12-31]: chose entry_modebreakout20_exit_modesma50_top_k5 (train sharpe 1.36) -> OOS -18.1%
+  fold 10/10 [2026-01-01..2026-07-24]: chose entry_modefresh_align_exit_modesma100_top_k3 (train sharpe 1.20) -> OOS +1.2%
+hindsight reference: best single parameter set over the whole span
+  entry_modefresh_align_exit_modesma100_top_k3: CAGR 24.1309%  Sharpe 1.1625  MaxDD -33.8498%
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR 6.23%  Sharpe 0.41  MaxDD -43.8%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 13.74%  Sharpe 0.72  MaxDD -38.0%
+wrote outputs/wf_swingm_mtfrs_native  (6s)
+
+blind trades: 446 (46.7/yr)  win 28.03%  avg net -1.215%  avg hold 36.2 sessions  exposure 0.8497
+total 15s

@@ -1,0 +1,13 @@
+ n_trades  total_return_pct  cagr_pct   sharpe  sortino  max_drawdown_pct   calmar  win_rate_pct  profit_factor  exposure_avg  ann_vol_pct  n_sessions             label  turnover_per_year
+        0        639.194948 23.288049 1.576978 2.175374        -22.791879 1.021770           NaN            NaN           NaN    14.168079        2365 momentum_12m_rule           0.669383
+        0        647.376134 23.430151 1.574557 2.150800        -28.140494 0.832613           NaN            NaN           NaN    14.275003        2365          logistic           0.493168
+        0        557.603447 21.788135 1.570143 2.158153        -25.471726 0.855385           NaN            NaN           NaN    13.364395        2365      static_60_40           0.369845
+        0        601.311793 22.611107 1.561110 2.139106        -27.004723 0.837302           NaN            NaN           NaN    13.931694        2365            histgb           0.719993
+        0        610.141703 22.771765 1.552116 2.116261        -28.140494 0.809217           NaN            NaN           NaN    14.115605        2365             ridge           0.581614
+
+            label  sharpe_10bps  sharpe_50bps
+            ridge      1.552116      1.535055
+         logistic      1.574557      1.560499
+           histgb      1.561110      1.540156
+     static_60_40      1.570143      1.558906
+momentum_12m_rule      1.576978      1.557670

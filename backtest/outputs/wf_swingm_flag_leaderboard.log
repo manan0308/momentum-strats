@@ -1,0 +1,29 @@
+loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+method flag (swing method 4) from strat_flag.py
+  eligible names/day: min 0 median 463 max 500
+  costs: Groww itemised delivery costs on real rupee order values plus 5 bps slippage — the leaderboard's convention
+         round trip at Rs 1 lakh = 29.33 bps
+  checking the simulator port against strategies/swing_methods/sim.py ...
+    OK: 789 trades, total return 6.1718% both ways, max NAV gap 0.0e+00
+4 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests, objective sharpe)
+  fold 1/10 [2017-01-01..2017-12-31]: chose pole_ret0.15_flag_range0.1 (train sharpe 0.25) -> OOS +26.1%
+  fold 2/10 [2018-01-01..2018-12-31]: chose pole_ret0.15_flag_range0.1 (train sharpe 0.59) -> OOS -19.3%
+  fold 3/10 [2019-01-01..2019-12-31]: chose pole_ret0.15_flag_range0.1 (train sharpe 0.19) -> OOS -5.0%
+  fold 4/10 [2020-01-01..2020-12-31]: chose pole_ret0.15_flag_range0.1 (train sharpe 0.07) -> OOS -3.2%
+  fold 5/10 [2021-01-01..2021-12-31]: chose pole_ret0.15_flag_range0.1 (train sharpe 0.07) -> OOS +8.4%
+  fold 6/10 [2022-01-01..2022-12-31]: chose pole_ret0.2_flag_range0.1 (train sharpe 0.17) -> OOS -2.8%
+  fold 7/10 [2023-01-01..2023-12-31]: chose pole_ret0.2_flag_range0.1 (train sharpe 0.14) -> OOS +39.7%
+  fold 8/10 [2024-01-01..2024-12-31]: chose pole_ret0.2_flag_range0.1 (train sharpe 0.40) -> OOS -6.6%
+  fold 9/10 [2025-01-01..2025-12-31]: chose pole_ret0.2_flag_range0.1 (train sharpe 0.41) -> OOS -17.4%
+  fold 10/10 [2026-01-01..2026-07-24]: chose pole_ret0.2_flag_range0.1 (train sharpe 0.25) -> OOS -2.1%
+hindsight reference: best single parameter set over the whole span
+  pole_ret0.2_flag_range0.1: CAGR 2.0813%  Sharpe 0.227  MaxDD -44.6707%
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR 0.42%  Sharpe 0.10  MaxDD -43.3%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 2.96%  Sharpe 0.27  MaxDD -30.8%
+wrote outputs/wf_swingm_flag_leaderboard  (2s)
+
+blind trades: 612 (64.0/yr)  win 36.93%  avg net -0.238%  avg hold 19.3 sessions  exposure 0.5411
+total 11s

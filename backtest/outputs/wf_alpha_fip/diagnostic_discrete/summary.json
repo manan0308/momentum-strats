@@ -1,0 +1,157 @@
+{
+  "strategy": "alpha_fip_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2017-01-02",
+  "end": "2026-07-24",
+  "universe": "pit_nifty500;turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "monthly",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 10,
+  "grid": "pool_n=16,20,30;top_n=8,15;side=discrete",
+  "select_by": "sharpe",
+  "train_start": "2014-01-01",
+  "first_test_start": "2017-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2017-01-01",
+      "pool_n": 20,
+      "top_n": 8,
+      "side": "discrete"
+    },
+    {
+      "fold": 2,
+      "test_start": "2018-01-01",
+      "pool_n": 20,
+      "top_n": 8,
+      "side": "discrete"
+    },
+    {
+      "fold": 3,
+      "test_start": "2019-01-01",
+      "pool_n": 20,
+      "top_n": 8,
+      "side": "discrete"
+    },
+    {
+      "fold": 4,
+      "test_start": "2020-01-01",
+      "pool_n": 20,
+      "top_n": 8,
+      "side": "discrete"
+    },
+    {
+      "fold": 5,
+      "test_start": "2021-01-01",
+      "pool_n": 16,
+      "top_n": 15,
+      "side": "discrete"
+    },
+    {
+      "fold": 6,
+      "test_start": "2022-01-01",
+      "pool_n": 16,
+      "top_n": 15,
+      "side": "discrete"
+    },
+    {
+      "fold": 7,
+      "test_start": "2023-01-01",
+      "pool_n": 16,
+      "top_n": 15,
+      "side": "discrete"
+    },
+    {
+      "fold": 8,
+      "test_start": "2024-01-01",
+      "pool_n": 30,
+      "top_n": 15,
+      "side": "discrete"
+    },
+    {
+      "fold": 9,
+      "test_start": "2025-01-01",
+      "pool_n": 16,
+      "top_n": 15,
+      "side": "discrete"
+    },
+    {
+      "fold": 10,
+      "test_start": "2026-01-01",
+      "pool_n": 16,
+      "top_n": 15,
+      "side": "discrete"
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 3,
+    "pool_n_values": [
+      16,
+      20,
+      30
+    ],
+    "top_n_values": [
+      15,
+      8
+    ],
+    "side_values": [
+      "discrete"
+    ]
+  },
+  "oos_fold_returns_pct": [
+    63.31,
+    -5.09,
+    6.51,
+    -2.21,
+    69.97,
+    0.72,
+    48.25,
+    5.99,
+    8.27,
+    12.78
+  ],
+  "oos_fold_hit_rate_pct": 80.0,
+  "cagr_pct": 19.0763,
+  "sharpe": 1.0428,
+  "sortino": 1.4124,
+  "max_drawdown_pct": -44.8643,
+  "calmar": 0.4252,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 26.6623,
+    "sharpe": 1.4767,
+    "sortino": 2.1207,
+    "max_drawdown_pct": -21.2079,
+    "calmar": 1.2572
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "pool_n": 16,
+      "top_n": 15,
+      "side": "discrete"
+    },
+    "start": "2014-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": 25.5474,
+    "sharpe": 1.3512,
+    "sortino": 1.8576,
+    "max_drawdown_pct": -38.8528,
+    "calmar": 0.6575
+  },
+  "paper": "Da, Gurun & Warachka (2014), Review of Financial Studies 27(7)",
+  "panel": "pit",
+  "feature_dates_computed": 151
+}

@@ -1,0 +1,37 @@
+#!/usr/bin/env bash
+# One stable entrypoint for the strategy catalogue and repository test runner.
+set -euo pipefail
+
+repo_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+if [[ -n "${CONSOLIDATED_MOMENTUM_PYTHON:-}" ]]; then
+  py_bin="$CONSOLIDATED_MOMENTUM_PYTHON"
+elif [[ -x "$repo_dir/.venv/bin/python" ]]; then
+  py_bin="$repo_dir/.venv/bin/python"
+elif command -v python3.12 >/dev/null 2>&1; then
+  py_bin="$(command -v python3.12)"
+elif command -v python3 >/dev/null 2>&1 && \
+  [[ "$(python3 -c 'import sys; print(f"{sys.version_info.major}.{sys.version_info.minor}")')" == "3.12" ]]; then
+  py_bin="$(command -v python3)"
+else
+  echo "Python 3.12 is required (the repository pins 3.12.9)." >&2
+  echo "Create .venv with Python 3.12 and install requirements.txt, or set CONSOLIDATED_MOMENTUM_PYTHON." >&2
+  exit 2
+fi
+
+if [[ "${1:-}" == "test" ]]; then
+  shift
+  exec "$py_bin" "$repo_dir/run_tests.py" "$@"
+fi
+
+if [[ "${1:-}" == "holdout-status" ]]; then
+  shift
+  exec "$py_bin" "$repo_dir/backtest/holdout_status.py" "$@"
+fi
+
+if [[ "${1:-}" == "holdout-preregister" ]]; then
+  shift
+  exec "$py_bin" "$repo_dir/backtest/holdout_preregister.py" "$@"
+fi
+
+exec "$py_bin" "$repo_dir/backtest/run_strategy.py" "$@"

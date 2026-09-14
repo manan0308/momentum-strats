@@ -1,0 +1,1076 @@
+symbol,sector,sector_source
+360ONE,Financials,nse_industry_fallback
+3MINDIA,Industrials,nse_industry_fallback
+8KMILES,Unknown,nse_industry_fallback
+AADHARHFC,Financial Services,yfinance
+AARTIDRUGS,Healthcare,yfinance
+AARTIIND,Materials,nse_industry_fallback
+AAVAS,Financials,nse_industry_fallback
+ABAN,Unknown,nse_industry_fallback
+ABB,Industrials,nse_industry_fallback
+ABBOTINDIA,Healthcare,nse_industry_fallback
+ABCAPITAL,Financials,nse_industry_fallback
+ABDL,Consumer Staples,nse_industry_fallback
+ABFRL,Consumer Discretionary,nse_industry_fallback
+ABGSHIP,Unknown,nse_industry_fallback
+ABIRLANUVO,Unknown,nse_industry_fallback
+ABLBL,Consumer Discretionary,nse_industry_fallback
+ABREL,Real Estate,nse_industry_fallback
+ABSLAMC,Financials,nse_industry_fallback
+ACC,Materials,nse_industry_fallback
+ACE,Industrials,nse_industry_fallback
+ACI,Basic Materials,yfinance
+ACMESOLAR,Utilities,yfinance
+ACUTAAS,Healthcare,nse_industry_fallback
+ADANIENSOL,Utilities,nse_industry_fallback
+ADANIENT,Materials,nse_industry_fallback
+ADANIGAS,Energy,nse_industry_fallback
+ADANIGREEN,Utilities,nse_industry_fallback
+ADANIPORTS,Industrials,nse_industry_fallback
+ADANIPOWER,Utilities,nse_industry_fallback
+ADANITRANS,Utilities,nse_industry_fallback
+ADLABS,Unknown,nse_industry_fallback
+ADVANTA,Unknown,nse_industry_fallback
+ADVENZYMES,Basic Materials,yfinance
+AEGISCHEM,Energy,nse_industry_fallback
+AEGISLOG,Energy,nse_industry_fallback
+AEGISVOPAK,Energy,nse_industry_fallback
+AETHER,Basic Materials,yfinance
+AFCONS,Industrials,yfinance
+AFFLE,Technology,nse_industry_fallback
+AGARWALEYE,Healthcare,yfinance
+AHLUCONT,Unknown,nse_industry_fallback
+AIAENG,Industrials,nse_industry_fallback
+AIIL,Financial Services,yfinance
+AIL,Unknown,nse_industry_fallback
+AJANTPHARM,Healthcare,nse_industry_fallback
+AKUMS,Healthcare,yfinance
+AKZOINDIA,Consumer Discretionary,nse_industry_fallback
+ALBK,Unknown,nse_industry_fallback
+ALEMBICLTD,Real Estate,yfinance
+ALIVUS,Healthcare,yfinance
+ALKEM,Healthcare,nse_industry_fallback
+ALKYLAMINE,Basic Materials,yfinance
+ALLCARGO,Industrials,yfinance
+ALOKINDS,Consumer Cyclical,yfinance
+ALOKTEXT,Unknown,nse_industry_fallback
+ALSTOMT&D,Industrials,nse_industry_fallback
+AMARAJABAT,Consumer Discretionary,nse_industry_fallback
+AMBER,Consumer Discretionary,nse_industry_fallback
+AMBUJACEM,Materials,nse_industry_fallback
+AMTEKAUTO,Unknown,nse_industry_fallback
+AMTEKINDIA,Unknown,nse_industry_fallback
+ANANDRATHI,Financials,nse_industry_fallback
+ANANTRAJ,Real Estate,nse_industry_fallback
+ANDHRABANK,Unknown,nse_industry_fallback
+ANGELBRKG,Financials,nse_industry_fallback
+ANGELONE,Financials,nse_industry_fallback
+ANSALAPI,Unknown,nse_industry_fallback
+ANTHEM,Healthcare,nse_industry_fallback
+ANURAS,Materials,nse_industry_fallback
+APARINDS,Industrials,nse_industry_fallback
+APLAPOLLO,Industrials,nse_industry_fallback
+APLLTD,Healthcare,yfinance
+APOLLOHOSP,Healthcare,nse_industry_fallback
+APOLLOTYRE,Consumer Discretionary,nse_industry_fallback
+APTECHT,Unknown,nse_industry_fallback
+APTUS,Financials,nse_industry_fallback
+ARE&M,Consumer Discretionary,nse_industry_fallback
+ARVIND,Unknown,nse_industry_fallback
+ARVINDFASN,Unknown,nse_industry_fallback
+ASAHIINDIA,Consumer Discretionary,nse_industry_fallback
+ASHIANA,Unknown,nse_industry_fallback
+ASHOKA,Industrials,yfinance
+ASHOKLEY,Industrials,nse_industry_fallback
+ASIANPAINT,Consumer Discretionary,nse_industry_fallback
+ASTERDM,Healthcare,nse_industry_fallback
+ASTRAL,Industrials,nse_industry_fallback
+ASTRAZEN,Healthcare,yfinance
+ATFL,Unknown,nse_industry_fallback
+ATGL,Energy,nse_industry_fallback
+ATHERENERG,Consumer Discretionary,nse_industry_fallback
+ATUL,Materials,nse_industry_fallback
+AUBANK,Financials,nse_industry_fallback
+AUROPHARMA,Healthcare,nse_industry_fallback
+AUTOAXLES,Unknown,nse_industry_fallback
+AVANTIFEED,Consumer Defensive,yfinance
+AWL,Consumer Staples,nse_industry_fallback
+AXISBANK,Financials,nse_industry_fallback
+BAJAJ-AUTO,Consumer Discretionary,nse_industry_fallback
+BAJAJCON,Consumer Defensive,yfinance
+BAJAJCORP,Unknown,nse_industry_fallback
+BAJAJELEC,Unknown,nse_industry_fallback
+BAJAJFINSV,Financials,nse_industry_fallback
+BAJAJHFL,Financial Services,yfinance
+BAJAJHIND,Unknown,nse_industry_fallback
+BAJAJHLDNG,Financials,nse_industry_fallback
+BAJFINANCE,Financials,nse_industry_fallback
+BALAMINES,Basic Materials,yfinance
+BALKRISIND,Consumer Discretionary,nse_industry_fallback
+BALLARPUR,Unknown,nse_industry_fallback
+BALMLAWRIE,Unknown,nse_industry_fallback
+BALRAMCHIN,Consumer Staples,nse_industry_fallback
+BANDHANBNK,Financials,nse_industry_fallback
+BANKBARODA,Financials,nse_industry_fallback
+BANKINDIA,Financials,nse_industry_fallback
+BASF,Basic Materials,yfinance
+BATAINDIA,Consumer Discretionary,nse_industry_fallback
+BAYERCROP,Materials,nse_industry_fallback
+BBTC,Consumer Staples,nse_industry_fallback
+BCG,Communication Services,yfinance
+BDL,Industrials,nse_industry_fallback
+BEL,Industrials,nse_industry_fallback
+BELRISE,Consumer Discretionary,nse_industry_fallback
+BEML,Industrials,nse_industry_fallback
+BERGEPAINT,Consumer Discretionary,nse_industry_fallback
+BFUTILITIE,Unknown,nse_industry_fallback
+BGRENERGY,Unknown,nse_industry_fallback
+BHARATFIN,Unknown,nse_industry_fallback
+BHARATFORG,Consumer Discretionary,nse_industry_fallback
+BHARATRAS,Basic Materials,yfinance
+BHARTIARTL,Communication Services,nse_industry_fallback
+BHARTIHEXA,Communication Services,yfinance
+BHEL,Industrials,nse_industry_fallback
+BHUSANSTL,Unknown,nse_industry_fallback
+BIKAJI,Consumer Staples,nse_industry_fallback
+BINDALAGRO,Unknown,nse_industry_fallback
+BIOCON,Healthcare,nse_industry_fallback
+BIRLACORPN,Basic Materials,yfinance
+BLISSGVS,Unknown,nse_industry_fallback
+BLS,Consumer Discretionary,nse_industry_fallback
+BLUEDART,Industrials,nse_industry_fallback
+BLUEJET,Healthcare,nse_industry_fallback
+BLUESTARCO,Consumer Discretionary,nse_industry_fallback
+BOMDYEING,Unknown,nse_industry_fallback
+BORORENEW,Technology,yfinance
+BOSCHLTD,Consumer Discretionary,nse_industry_fallback
+BPCL,Energy,nse_industry_fallback
+BRFL,Unknown,nse_industry_fallback
+BRIGADE,Real Estate,nse_industry_fallback
+BRITANNIA,Consumer Staples,nse_industry_fallback
+BSE,Financials,nse_industry_fallback
+BSOFT,Technology,nse_industry_fallback
+BURGERKING,Unknown,nse_industry_fallback
+CADILAHC,Healthcare,nse_industry_fallback
+CAIRN,Unknown,nse_industry_fallback
+CAMLINFINE,Unknown,nse_industry_fallback
+CAMPUS,Consumer Cyclical,yfinance
+CAMS,Financials,nse_industry_fallback
+CANBK,Financials,nse_industry_fallback
+CANFINHOME,Financials,nse_industry_fallback
+CANHLIFE,Financials,nse_industry_fallback
+CAPF,Unknown,nse_industry_fallback
+CAPLIPOINT,Healthcare,nse_industry_fallback
+CARBORUNIV,Industrials,nse_industry_fallback
+CARERATING,Unknown,nse_industry_fallback
+CARTRADE,Consumer Discretionary,nse_industry_fallback
+CASTEXTECH,Unknown,nse_industry_fallback
+CASTROL,Energy,nse_industry_fallback
+CASTROLIND,Energy,nse_industry_fallback
+CCL,Consumer Staples,nse_industry_fallback
+CDSL,Financials,nse_industry_fallback
+CEATLTD,Consumer Discretionary,nse_industry_fallback
+CELLO,Consumer Cyclical,yfinance
+CEMPRO,Industrials,nse_industry_fallback
+CENTENKA,Unknown,nse_industry_fallback
+CENTRALBK,Financials,nse_industry_fallback
+CENTURYPLY,Basic Materials,yfinance
+CENTURYTEX,Real Estate,nse_industry_fallback
+CERA,Industrials,yfinance
+CESC,Utilities,nse_industry_fallback
+CGCL,Financials,nse_industry_fallback
+CGPOWER,Industrials,nse_industry_fallback
+CHALET,Consumer Discretionary,nse_industry_fallback
+CHAMBLFERT,Materials,nse_industry_fallback
+CHEMPLASTS,Basic Materials,yfinance
+CHENNPETRO,Energy,nse_industry_fallback
+CHOICEIN,Financials,nse_industry_fallback
+CHOLAFIN,Financials,nse_industry_fallback
+CHOLAHLDNG,Financials,nse_industry_fallback
+CIEINDIA,Unknown,nse_industry_fallback
+CIPLA,Healthcare,nse_industry_fallback
+CLEAN,Materials,nse_industry_fallback
+CLNINDIA,Unknown,nse_industry_fallback
+CMC,Unknown,nse_industry_fallback
+COALINDIA,Energy,nse_industry_fallback
+COCHINSHIP,Industrials,nse_industry_fallback
+COFFEEDAY,Unknown,nse_industry_fallback
+COFORGE,Technology,nse_industry_fallback
+COHANCE,Healthcare,nse_industry_fallback
+COLPAL,Consumer Staples,nse_industry_fallback
+CONCOR,Industrials,nse_industry_fallback
+CONCORDBIO,Healthcare,nse_industry_fallback
+COREEDUTEC,Unknown,nse_industry_fallback
+COROMANDEL,Materials,nse_industry_fallback
+CORPBANK,Unknown,nse_industry_fallback
+COX&KINGS,Unknown,nse_industry_fallback
+CPPLUS,Industrials,nse_industry_fallback
+CRAFTSMAN,Consumer Discretionary,nse_industry_fallback
+CREDITACC,Financials,nse_industry_fallback
+CRISIL,Financials,nse_industry_fallback
+CROMPGREAV,Industrials,nse_industry_fallback
+CROMPTON,Consumer Discretionary,nse_industry_fallback
+CSBBANK,Financial Services,yfinance
+CUB,Financials,nse_industry_fallback
+CUMMINSIND,Industrials,nse_industry_fallback
+CYIENT,Technology,nse_industry_fallback
+DABUR,Consumer Staples,nse_industry_fallback
+DALBHARAT,Materials,nse_industry_fallback
+DALMIABHA,Unknown,nse_industry_fallback
+DATAPATTNS,Industrials,nse_industry_fallback
+DBCORP,Unknown,nse_industry_fallback
+DBL,Industrials,yfinance
+DBREALTY,Real Estate,yfinance
+DCAL,Unknown,nse_industry_fallback
+DCBBANK,Financial Services,yfinance
+DCMSHRIRAM,Industrials,nse_industry_fallback
+DCMSRMCONS,Industrials,nse_industry_fallback
+DCW,Unknown,nse_industry_fallback
+DEEPAKFERT,Materials,nse_industry_fallback
+DEEPAKNTR,Materials,nse_industry_fallback
+DELHIVERY,Industrials,nse_industry_fallback
+DELTACORP,Consumer Cyclical,yfinance
+DEN,Unknown,nse_industry_fallback
+DENABANK,Unknown,nse_industry_fallback
+DEVYANI,Consumer Discretionary,nse_industry_fallback
+DHANBANK,Unknown,nse_industry_fallback
+DHANI,Unknown,nse_industry_fallback
+DHANUKA,Basic Materials,yfinance
+DHFL,Unknown,nse_industry_fallback
+DISHMAN,Unknown,nse_industry_fallback
+DISHTV,Unknown,nse_industry_fallback
+DIVISLAB,Healthcare,nse_industry_fallback
+DIXON,Consumer Discretionary,nse_industry_fallback
+DLF,Real Estate,nse_industry_fallback
+DMART,Consumer Discretionary,nse_industry_fallback
+DOMS,Consumer Staples,nse_industry_fallback
+DRDATSONS,Unknown,nse_industry_fallback
+DREDGECORP,Unknown,nse_industry_fallback
+DRREDDY,Healthcare,nse_industry_fallback
+DUMMYABFRL,Unknown,nse_industry_fallback
+DUMMYHDLVR,Unknown,nse_industry_fallback
+DUMMYITC,Unknown,nse_industry_fallback
+DUMMYRAYMD,Unknown,nse_industry_fallback
+DUMMYRAYMN,Unknown,nse_industry_fallback
+DUMMYSANOF,Unknown,nse_industry_fallback
+DUMMYSIEMS,Unknown,nse_industry_fallback
+DUMMYSKFIN,Unknown,nse_industry_fallback
+DUMMYTATAM,Unknown,nse_industry_fallback
+DYNAMATECH,Unknown,nse_industry_fallback
+EASEMYTRIP,Consumer Cyclical,yfinance
+ECLERX,Industrials,nse_industry_fallback
+EDELWEISS,Unknown,nse_industry_fallback
+EDUCOMP,Unknown,nse_industry_fallback
+EICHERMOT,Consumer Discretionary,nse_industry_fallback
+EIDPARRY,Consumer Staples,nse_industry_fallback
+EIHOTEL,Consumer Discretionary,nse_industry_fallback
+ELDERPHARM,Unknown,nse_industry_fallback
+ELECON,Industrials,nse_industry_fallback
+ELECTCAST,Unknown,nse_industry_fallback
+ELGIEQUIP,Industrials,nse_industry_fallback
+EMAMILTD,Consumer Staples,nse_industry_fallback
+EMCURE,Healthcare,nse_industry_fallback
+EMMVEE,Industrials,nse_industry_fallback
+ENDURANCE,Consumer Discretionary,nse_industry_fallback
+ENGINERSIN,Industrials,nse_industry_fallback
+ENIL,Unknown,nse_industry_fallback
+ENRIN,Industrials,nse_industry_fallback
+EPIGRAL,Unknown,nse_industry_fallback
+EPL,Consumer Cyclical,yfinance
+EQUITAS,Unknown,nse_industry_fallback
+EQUITASBNK,Financial Services,yfinance
+ERAINFRA,Unknown,nse_industry_fallback
+ERIS,Healthcare,nse_industry_fallback
+EROSMEDIA,Unknown,nse_industry_fallback
+ESABINDIA,Unknown,nse_industry_fallback
+ESCORTS,Industrials,nse_industry_fallback
+ESSAROIL,Unknown,nse_industry_fallback
+ESSDEE,Unknown,nse_industry_fallback
+ESSELPACK,Unknown,nse_industry_fallback
+ETERNAL,Consumer Discretionary,nse_industry_fallback
+EVEREADY,Unknown,nse_industry_fallback
+EXCELCROP,Unknown,nse_industry_fallback
+EXIDEIND,Consumer Discretionary,nse_industry_fallback
+FACT,Materials,nse_industry_fallback
+FAGBEARING,Consumer Discretionary,nse_industry_fallback
+FCEL,Unknown,nse_industry_fallback
+FCONSUMER,Unknown,nse_industry_fallback
+FDC,Healthcare,yfinance
+FEDERALBNK,Financials,nse_industry_fallback
+FINANTECH,Unknown,nse_industry_fallback
+FINCABLES,Industrials,nse_industry_fallback
+FINEORG,Basic Materials,yfinance
+FINPIPE,Industrials,yfinance
+FIRSTCRY,Consumer Cyclical,yfinance
+FIVESTAR,Financials,nse_industry_fallback
+FLEXITUFF,Unknown,nse_industry_fallback
+FLFL,Unknown,nse_industry_fallback
+FLUOROCHEM,Materials,nse_industry_fallback
+FMGOETZE,Unknown,nse_industry_fallback
+FORCEMOT,Consumer Discretionary,nse_industry_fallback
+FORTIS,Healthcare,nse_industry_fallback
+FRETAIL,Consumer Cyclical,yfinance
+FRL,Unknown,nse_industry_fallback
+FSL,Industrials,nse_industry_fallback
+GABRIEL,Consumer Discretionary,nse_industry_fallback
+GAEL,Consumer Defensive,yfinance
+GAIL,Energy,nse_industry_fallback
+GALAXYSURF,Basic Materials,yfinance
+GALLANTT,Industrials,nse_industry_fallback
+GAMMNINFRA,Unknown,nse_industry_fallback
+GAMMONIND,Unknown,nse_industry_fallback
+GARFIBRES,Consumer Cyclical,yfinance
+GATI,Unknown,nse_industry_fallback
+GAYAPROJ,Unknown,nse_industry_fallback
+GDL,Unknown,nse_industry_fallback
+GEOJITBNPP,Unknown,nse_industry_fallback
+GEOMETRIC,Unknown,nse_industry_fallback
+GEPIL,Unknown,nse_industry_fallback
+GESHIP,Industrials,nse_industry_fallback
+GET&D,Industrials,nse_industry_fallback
+GHCL,Unknown,nse_industry_fallback
+GICRE,Financials,nse_industry_fallback
+GILLETTE,Consumer Staples,nse_industry_fallback
+GIPCL,Unknown,nse_industry_fallback
+GITANJALI,Unknown,nse_industry_fallback
+GLAND,Healthcare,nse_industry_fallback
+GLAXO,Healthcare,nse_industry_fallback
+GLENMARK,Healthcare,nse_industry_fallback
+GLOBOFFS,Unknown,nse_industry_fallback
+GLS,Unknown,nse_industry_fallback
+GMDCLTD,Materials,nse_industry_fallback
+GMMPFAUDLR,Industrials,yfinance
+GMRAIRPORT,Industrials,nse_industry_fallback
+GMRINFRA,Industrials,nse_industry_fallback
+GNFC,Basic Materials,yfinance
+GOCOLORS,Consumer Cyclical,yfinance
+GODFRYPHLP,Consumer Staples,nse_industry_fallback
+GODIGIT,Financial Services,yfinance
+GODREJAGRO,Consumer Defensive,yfinance
+GODREJCP,Consumer Staples,nse_industry_fallback
+GODREJIND,Industrials,nse_industry_fallback
+GODREJPROP,Real Estate,nse_industry_fallback
+GPIL,Basic Materials,yfinance
+GPPL,Industrials,yfinance
+GRANULES,Healthcare,nse_industry_fallback
+GRAPHITE,Industrials,nse_industry_fallback
+GRASIM,Materials,nse_industry_fallback
+GRAVITA,Industrials,yfinance
+GREAVESCOT,Industrials,yfinance
+GREENPANEL,Basic Materials,yfinance
+GREENPLY,Unknown,nse_industry_fallback
+GRINDWELL,Industrials,yfinance
+GRINFRA,Industrials,yfinance
+GROWW,Financials,nse_industry_fallback
+GRSE,Industrials,nse_industry_fallback
+GRUH,Unknown,nse_industry_fallback
+GSFC,Basic Materials,yfinance
+GSKCONS,Unknown,nse_industry_fallback
+GSPL,Energy,nse_industry_fallback
+GTLINFRA,Unknown,nse_industry_fallback
+GTOFFSHORE,Unknown,nse_industry_fallback
+GUJALKALI,Basic Materials,yfinance
+GUJFLUORO,Unknown,nse_industry_fallback
+GUJGASLTD,Utilities,yfinance
+GUJNRECOKE,Unknown,nse_industry_fallback
+GUJRATGAS,Unknown,nse_industry_fallback
+GULFOILLUB,Unknown,nse_industry_fallback
+GVKPIL,Unknown,nse_industry_fallback
+GVT&D,Industrials,nse_industry_fallback
+HAL,Industrials,nse_industry_fallback
+HAPPSTMNDS,Technology,yfinance
+HAPPYFORGE,Industrials,yfinance
+HATHWAY,Communication Services,yfinance
+HATSUN,Consumer Defensive,yfinance
+HAVELLS,Consumer Discretionary,nse_industry_fallback
+HBLENGINE,Industrials,nse_industry_fallback
+HBLPOWER,Industrials,nse_industry_fallback
+HCC,Unknown,nse_industry_fallback
+HCL-INSYS,Unknown,nse_industry_fallback
+HCLTECH,Technology,nse_industry_fallback
+HDBFS,Financials,nse_industry_fallback
+HDFC,Unknown,nse_industry_fallback
+HDFCAMC,Financials,nse_industry_fallback
+HDFCBANK,Financials,nse_industry_fallback
+HDFCLIFE,Financials,nse_industry_fallback
+HDIL,Unknown,nse_industry_fallback
+HEG,Industrials,nse_industry_fallback
+HEIDELBERG,Basic Materials,yfinance
+HEMIPROP,Real Estate,yfinance
+HERITGFOOD,Unknown,nse_industry_fallback
+HEROMOTOCO,Consumer Discretionary,nse_industry_fallback
+HEXAWARE,Unknown,nse_industry_fallback
+HEXT,Technology,nse_industry_fallback
+HFCL,Communication Services,nse_industry_fallback
+HGS,Industrials,yfinance
+HIKAL,Healthcare,yfinance
+HIMATSEIDE,Unknown,nse_industry_fallback
+HINDALCO,Materials,nse_industry_fallback
+HINDCOPPER,Materials,nse_industry_fallback
+HINDOILEXP,Unknown,nse_industry_fallback
+HINDPETRO,Energy,nse_industry_fallback
+HINDUNILVR,Consumer Staples,nse_industry_fallback
+HINDZINC,Materials,nse_industry_fallback
+HITACHIHOM,Unknown,nse_industry_fallback
+HLEGLAS,Industrials,yfinance
+HMT,Unknown,nse_industry_fallback
+HMVL,Unknown,nse_industry_fallback
+HOMEFIRST,Financials,nse_industry_fallback
+HONASA,Consumer Staples,nse_industry_fallback
+HONAUT,Industrials,nse_industry_fallback
+HOTELEELA,Unknown,nse_industry_fallback
+HSCL,Materials,nse_industry_fallback
+HSIL,Unknown,nse_industry_fallback
+HTMEDIA,Unknown,nse_industry_fallback
+HUBTOWN,Unknown,nse_industry_fallback
+HUDCO,Financials,nse_industry_fallback
+HUHTAMAKI,Unknown,nse_industry_fallback
+HYUNDAI,Consumer Cyclical,yfinance
+IBPOW,Unknown,nse_industry_fallback
+IBREALEST,Unknown,nse_industry_fallback
+IBSEC,Unknown,nse_industry_fallback
+IBULHSGFIN,Financials,nse_industry_fallback
+IBULISL,Unknown,nse_industry_fallback
+IBVENTURES,Unknown,nse_industry_fallback
+ICICIAMC,Financials,nse_industry_fallback
+ICICIBANK,Financials,nse_industry_fallback
+ICICIGI,Financials,nse_industry_fallback
+ICICIPRULI,Financials,nse_industry_fallback
+ICIL,Consumer Cyclical,yfinance
+ICRA,Unknown,nse_industry_fallback
+IDBI,Financials,nse_industry_fallback
+IDEA,Communication Services,nse_industry_fallback
+IDFC,Unknown,nse_industry_fallback
+IDFCBANK,Financials,nse_industry_fallback
+IDFCFIRSTB,Financials,nse_industry_fallback
+IEX,Financials,nse_industry_fallback
+IFBIND,Consumer Cyclical,yfinance
+IFCI,Financials,nse_industry_fallback
+IGARASHI,Unknown,nse_industry_fallback
+IGIL,Basic Materials,yfinance
+IGL,Energy,nse_industry_fallback
+IIFL,Financials,nse_industry_fallback
+IIFLWAM,Financials,nse_industry_fallback
+IKS,Healthcare,yfinance
+IL&FSENGG,Unknown,nse_industry_fallback
+IL&FSTRANS,Unknown,nse_industry_fallback
+IMFA,Unknown,nse_industry_fallback
+INDGN,Healthcare,yfinance
+INDHOTEL,Consumer Discretionary,nse_industry_fallback
+INDIACEM,Materials,nse_industry_fallback
+INDIAGLYCO,Unknown,nse_industry_fallback
+INDIAINFO,Financials,nse_industry_fallback
+INDIAMART,Consumer Discretionary,nse_industry_fallback
+INDIANB,Financials,nse_industry_fallback
+INDIGO,Industrials,nse_industry_fallback
+INDIGOPNTS,Basic Materials,yfinance
+INDOCO,Healthcare,yfinance
+INDOSTAR,Unknown,nse_industry_fallback
+INDRAMEDCO,Unknown,nse_industry_fallback
+INDUSINDBK,Financials,nse_industry_fallback
+INDUSTOWER,Communication Services,nse_industry_fallback
+INEOSSTYRO,Unknown,nse_industry_fallback
+INFIBEAM,Unknown,nse_industry_fallback
+INFINITE,Unknown,nse_industry_fallback
+INFOTECENT,Technology,nse_industry_fallback
+INFRATEL,Communication Services,nse_industry_fallback
+INFY,Technology,nse_industry_fallback
+INGERRAND,Industrials,yfinance
+INGVYSYABK,Unknown,nse_industry_fallback
+INNOIND,Unknown,nse_industry_fallback
+INOXINDIA,Industrials,yfinance
+INOXLEISUR,Unknown,nse_industry_fallback
+INOXWIND,Industrials,nse_industry_fallback
+INTELLECT,Technology,nse_industry_fallback
+IOB,Financials,nse_industry_fallback
+IOC,Energy,nse_industry_fallback
+IOLCP,Healthcare,yfinance
+IPAPPM,Unknown,nse_industry_fallback
+IPCALAB,Healthcare,nse_industry_fallback
+IRB,Industrials,nse_industry_fallback
+IRCON,Industrials,nse_industry_fallback
+IRCTC,Consumer Discretionary,nse_industry_fallback
+IREDA,Financials,nse_industry_fallback
+IRFC,Financials,nse_industry_fallback
+ISEC,Unknown,nse_industry_fallback
+ITC,Consumer Staples,nse_industry_fallback
+ITCHOTELS,Consumer Discretionary,nse_industry_fallback
+ITDC,Unknown,nse_industry_fallback
+ITDCEM,Industrials,nse_industry_fallback
+ITI,Communication Services,nse_industry_fallback
+IVRCLINFRA,Unknown,nse_industry_fallback
+J&KBANK,Financials,nse_industry_fallback
+JAGRAN,Unknown,nse_industry_fallback
+JAIBALAJI,Basic Materials,yfinance
+JAICORPLTD,Unknown,nse_industry_fallback
+JAINREC,Materials,nse_industry_fallback
+JAMNAAUTO,Consumer Cyclical,yfinance
+JBCHEPHARM,Healthcare,nse_industry_fallback
+JBFIND,Unknown,nse_industry_fallback
+JBMA,Consumer Discretionary,nse_industry_fallback
+JCHAC,Unknown,nse_industry_fallback
+JETAIRWAYS,Unknown,nse_industry_fallback
+JINDALPOLY,Unknown,nse_industry_fallback
+JINDALSAW,Industrials,nse_industry_fallback
+JINDALSTEL,Materials,nse_industry_fallback
+JINDWORLD,Consumer Cyclical,yfinance
+JIOFIN,Financials,nse_industry_fallback
+JISLJALEQS,Unknown,nse_industry_fallback
+JKCEMENT,Materials,nse_industry_fallback
+JKIL,Unknown,nse_industry_fallback
+JKLAKSHMI,Basic Materials,yfinance
+JKPAPER,Basic Materials,yfinance
+JKTYRE,Consumer Discretionary,nse_industry_fallback
+JMFINANCIL,Financials,nse_industry_fallback
+JMTAUTOLTD,Unknown,nse_industry_fallback
+JPASSOCIAT,Unknown,nse_industry_fallback
+JPINFRATEC,Unknown,nse_industry_fallback
+JPPOWER,Utilities,nse_industry_fallback
+JSL,Materials,nse_industry_fallback
+JSLHISAR,Unknown,nse_industry_fallback
+JSWCEMENT,Materials,nse_industry_fallback
+JSWDULUX,Consumer Discretionary,nse_industry_fallback
+JSWENERGY,Utilities,nse_industry_fallback
+JSWHL,Industrials,yfinance
+JSWINFRA,Industrials,nse_industry_fallback
+JSWSTEEL,Materials,nse_industry_fallback
+JTEKTINDIA,Unknown,nse_industry_fallback
+JUBILANT,Healthcare,nse_industry_fallback
+JUBLFOOD,Consumer Discretionary,nse_industry_fallback
+JUBLINGREA,Materials,nse_industry_fallback
+JUBLPHARMA,Healthcare,nse_industry_fallback
+JUSTDIAL,Communication Services,yfinance
+JWL,Industrials,nse_industry_fallback
+JYOTHYLAB,Consumer Defensive,yfinance
+JYOTICNC,Industrials,yfinance
+JYOTISTRUC,Unknown,nse_industry_fallback
+KAJARIACER,Consumer Discretionary,nse_industry_fallback
+KALPATPOWR,Industrials,nse_industry_fallback
+KALYANKJIL,Consumer Discretionary,nse_industry_fallback
+KANSAINER,Basic Materials,yfinance
+KARURVYSYA,Financials,nse_industry_fallback
+KAYNES,Technology,yfinance
+KCP,Unknown,nse_industry_fallback
+KEC,Industrials,nse_industry_fallback
+KEI,Industrials,nse_industry_fallback
+KENNAMET,Industrials,yfinance
+KESORAMIND,Unknown,nse_industry_fallback
+KFINTECH,Financials,nse_industry_fallback
+KGL,Unknown,nse_industry_fallback
+KIMS,Healthcare,nse_industry_fallback
+KIOCL,Unknown,nse_industry_fallback
+KIRLFER,Industrials,yfinance
+KIRLOSBROS,Industrials,yfinance
+KIRLOSENG,Industrials,nse_industry_fallback
+KITEX,Unknown,nse_industry_fallback
+KKCL,Unknown,nse_industry_fallback
+KNRCON,Industrials,yfinance
+KOLTEPATIL,Unknown,nse_industry_fallback
+KOTAKBANK,Financials,nse_industry_fallback
+KPIL,Industrials,nse_industry_fallback
+KPIT,Technology,nse_industry_fallback
+KPITTECH,Technology,nse_industry_fallback
+KPRMILL,Consumer Discretionary,nse_industry_fallback
+KRBL,Consumer Defensive,yfinance
+KSB,Industrials,yfinance
+KSBPUMPS,Unknown,nse_industry_fallback
+KSCL,Basic Materials,yfinance
+KSK,Unknown,nse_industry_fallback
+KTKBANK,Unknown,nse_industry_fallback
+KWALITY,Unknown,nse_industry_fallback
+KWIL,Consumer Defensive,yfinance
+L&TFH,Financials,nse_industry_fallback
+LAKSHVILAS,Unknown,nse_industry_fallback
+LALPATHLAB,Healthcare,nse_industry_fallback
+LAOPALA,Consumer Cyclical,yfinance
+LATENTVIEW,Technology,nse_industry_fallback
+LAURUSLABS,Healthcare,nse_industry_fallback
+LAXMIMACH,Unknown,nse_industry_fallback
+LEMONTREE,Consumer Discretionary,nse_industry_fallback
+LENSKART,Consumer Discretionary,nse_industry_fallback
+LGBBROSLTD,Unknown,nse_industry_fallback
+LGEINDIA,Consumer Discretionary,nse_industry_fallback
+LICHSGFIN,Financials,nse_industry_fallback
+LICI,Financials,nse_industry_fallback
+LINDEINDIA,Materials,nse_industry_fallback
+LITL,Unknown,nse_industry_fallback
+LLOYDSME,Materials,nse_industry_fallback
+LODHA,Real Estate,nse_industry_fallback
+LOVABLE,Unknown,nse_industry_fallback
+LT,Industrials,nse_industry_fallback
+LTF,Financials,nse_industry_fallback
+LTFOODS,Consumer Defensive,yfinance
+LTI,Technology,nse_industry_fallback
+LTIM,Technology,nse_industry_fallback
+LTM,Technology,nse_industry_fallback
+LTTS,Technology,nse_industry_fallback
+LUPIN,Healthcare,nse_industry_fallback
+LUXIND,Consumer Cyclical,yfinance
+LXCHEM,Basic Materials,yfinance
+M&M,Consumer Discretionary,nse_industry_fallback
+M&MFIN,Financials,nse_industry_fallback
+MAGMA,Financials,nse_industry_fallback
+MAHABANK,Financials,nse_industry_fallback
+MAHINDCIE,Unknown,nse_industry_fallback
+MAHINDUGIN,Unknown,nse_industry_fallback
+MAHLIFE,Real Estate,yfinance
+MAHLOG,Industrials,yfinance
+MAHSCOOTER,Financial Services,yfinance
+MAHSEAMLES,Basic Materials,yfinance
+MANAPPURAM,Financials,nse_industry_fallback
+MANDHANA,Unknown,nse_industry_fallback
+MANGCHEFER,Unknown,nse_industry_fallback
+MANINDS,Unknown,nse_industry_fallback
+MANINFRA,Unknown,nse_industry_fallback
+MANKIND,Healthcare,nse_industry_fallback
+MANPASAND,Unknown,nse_industry_fallback
+MANYAVAR,Consumer Cyclical,yfinance
+MAPMYINDIA,Technology,nse_industry_fallback
+MARICO,Consumer Staples,nse_industry_fallback
+MARKSANS,Unknown,nse_industry_fallback
+MARUTI,Consumer Discretionary,nse_industry_fallback
+MASFIN,Unknown,nse_industry_fallback
+MASTEK,Technology,yfinance
+MAX,Unknown,nse_industry_fallback
+MAXHEALTH,Healthcare,nse_industry_fallback
+MAXINDIA,Unknown,nse_industry_fallback
+MAYURUNIQ,Unknown,nse_industry_fallback
+MAZDOCK,Industrials,nse_industry_fallback
+MBLINFRA,Unknown,nse_industry_fallback
+MCDOWELL-N,Consumer Staples,nse_industry_fallback
+MCLEODRUSS,Unknown,nse_industry_fallback
+MCX,Financials,nse_industry_fallback
+MEDANTA,Healthcare,nse_industry_fallback
+MEDPLUS,Healthcare,yfinance
+MEESHO,Consumer Discretionary,nse_industry_fallback
+MERCATOR,Unknown,nse_industry_fallback
+MERCK,Unknown,nse_industry_fallback
+METALFORGE,Unknown,nse_industry_fallback
+METROBRAND,Consumer Cyclical,yfinance
+METROPOLIS,Healthcare,yfinance
+MFL,Unknown,nse_industry_fallback
+MFSL,Financials,nse_industry_fallback
+MGL,Energy,nse_industry_fallback
+MHRIL,Consumer Cyclical,yfinance
+MIDHANI,Basic Materials,yfinance
+MINDACORP,Consumer Discretionary,nse_industry_fallback
+MINDAIND,Unknown,nse_industry_fallback
+MINDTREE,Unknown,nse_industry_fallback
+MMTC,Industrials,nse_industry_fallback
+MOIL,Basic Materials,yfinance
+MONNETISPA,Unknown,nse_industry_fallback
+MONSANTO,Unknown,nse_industry_fallback
+MOTHERSON,Consumer Discretionary,nse_industry_fallback
+MOTHERSUMI,Consumer Discretionary,nse_industry_fallback
+MOTILALOFS,Financials,nse_industry_fallback
+MPHASIS,Technology,nse_industry_fallback
+MRF,Consumer Discretionary,nse_industry_fallback
+MRPL,Energy,nse_industry_fallback
+MSUMI,Consumer Discretionary,nse_industry_fallback
+MTARTECH,Industrials,yfinance
+MTEDUCARE,Unknown,nse_industry_fallback
+MTNL,Unknown,nse_industry_fallback
+MUNJALSHOW,Unknown,nse_industry_fallback
+MUTHOOTFIN,Financials,nse_industry_fallback
+MYSOREBANK,Unknown,nse_industry_fallback
+NAM-INDIA,Financials,nse_industry_fallback
+NATCOPHARM,Healthcare,nse_industry_fallback
+NATIONALUM,Materials,nse_industry_fallback
+NAUKRI,Consumer Discretionary,nse_industry_fallback
+NAVA,Industrials,yfinance
+NAVINFLUOR,Materials,nse_industry_fallback
+NAVKARCORP,Unknown,nse_industry_fallback
+NAVNETEDUL,Unknown,nse_industry_fallback
+NAZARA,Communication Services,yfinance
+NBCC,Industrials,nse_industry_fallback
+NBVENTURES,Unknown,nse_industry_fallback
+NCC,Industrials,nse_industry_fallback
+NDTV,Unknown,nse_industry_fallback
+NESCO,Industrials,yfinance
+NESTLEIND,Consumer Staples,nse_industry_fallback
+NETWEB,Technology,yfinance
+NETWORK18,Communication Services,yfinance
+NEULANDLAB,Healthcare,yfinance
+NEWGEN,Technology,yfinance
+NEYVELILIG,Utilities,nse_industry_fallback
+NFL,Basic Materials,yfinance
+NH,Healthcare,nse_industry_fallback
+NHPC,Utilities,nse_industry_fallback
+NIACL,Financials,nse_industry_fallback
+NIITLTD,Consumer Defensive,yfinance
+NIITTECH,Technology,nse_industry_fallback
+NILKAMAL,Consumer Cyclical,yfinance
+NITINFIRE,Unknown,nse_industry_fallback
+NIVABUPA,Financial Services,yfinance
+NLCINDIA,Utilities,nse_industry_fallback
+NMDC,Materials,nse_industry_fallback
+NOCIL,Basic Materials,yfinance
+NOIDATOLL,Unknown,nse_industry_fallback
+NSLNISP,Materials,nse_industry_fallback
+NTPC,Utilities,nse_industry_fallback
+NTPCGREEN,Utilities,yfinance
+NUVAMA,Financials,nse_industry_fallback
+NUVOCO,Materials,nse_industry_fallback
+NYKAA,Consumer Discretionary,nse_industry_fallback
+OBEROIRLTY,Real Estate,nse_industry_fallback
+OCL,Unknown,nse_industry_fallback
+OFSS,Technology,nse_industry_fallback
+OIL,Energy,nse_industry_fallback
+OLAELEC,Consumer Cyclical,yfinance
+OLECTRA,Consumer Discretionary,nse_industry_fallback
+OMAXE,Unknown,nse_industry_fallback
+ONESOURCE,Healthcare,nse_industry_fallback
+ONGC,Energy,nse_industry_fallback
+OPTOCIRCUI,Unknown,nse_industry_fallback
+ORBITCORP,Unknown,nse_industry_fallback
+ORCHIDCHEM,Unknown,nse_industry_fallback
+ORIENTBANK,Unknown,nse_industry_fallback
+ORIENTCEM,Unknown,nse_industry_fallback
+ORIENTELEC,Consumer Cyclical,yfinance
+ORIENTREF,Industrials,nse_industry_fallback
+ORISSAMINE,Unknown,nse_industry_fallback
+PAGEIND,Consumer Discretionary,nse_industry_fallback
+PAPERPROD,Unknown,nse_industry_fallback
+PARADEEP,Materials,nse_industry_fallback
+PARAGMILK,Unknown,nse_industry_fallback
+PARSVNATH,Unknown,nse_industry_fallback
+PATANJALI,Consumer Staples,nse_industry_fallback
+PATELENG,Unknown,nse_industry_fallback
+PAYTM,Financials,nse_industry_fallback
+PCBL,Materials,nse_industry_fallback
+PCJEWELLER,Unknown,nse_industry_fallback
+PEL,Unknown,nse_industry_fallback
+PENIND,Unknown,nse_industry_fallback
+PENINLAND,Unknown,nse_industry_fallback
+PERSISTENT,Technology,nse_industry_fallback
+PETRONET,Energy,nse_industry_fallback
+PFC,Financials,nse_industry_fallback
+PFIZER,Healthcare,nse_industry_fallback
+PFOCUS,Unknown,nse_industry_fallback
+PFS,Unknown,nse_industry_fallback
+PGEL,Technology,yfinance
+PGHH,Consumer Defensive,yfinance
+PGHL,Healthcare,yfinance
+PHILIPCARB,Materials,nse_industry_fallback
+PHOENIXLTD,Real Estate,nse_industry_fallback
+PIDILITIND,Materials,nse_industry_fallback
+PIIND,Materials,nse_industry_fallback
+PINELABS,Financials,nse_industry_fallback
+PIPAVAVDOC,Unknown,nse_industry_fallback
+PIRAMALFIN,Financials,nse_industry_fallback
+PNB,Financials,nse_industry_fallback
+PNBHOUSING,Financials,nse_industry_fallback
+PNCINFRA,Industrials,yfinance
+POLARIS,Unknown,nse_industry_fallback
+POLICYBZR,Financials,nse_industry_fallback
+POLYCAB,Industrials,nse_industry_fallback
+POLYMED,Healthcare,nse_industry_fallback
+POLYPLEX,Basic Materials,yfinance
+POONAWALLA,Financials,nse_industry_fallback
+POWERGRID,Utilities,nse_industry_fallback
+POWERINDIA,Industrials,nse_industry_fallback
+PPLPHARMA,Healthcare,nse_industry_fallback
+PRAJIND,Industrials,yfinance
+PRAKASH,Unknown,nse_industry_fallback
+PREMIERENE,Technology,yfinance
+PRESTIGE,Real Estate,nse_industry_fallback
+PRINCEPIPE,Industrials,yfinance
+PRISMCEM,Unknown,nse_industry_fallback
+PRIVISCL,Basic Materials,yfinance
+PRSMJOHNSN,Basic Materials,yfinance
+PSL,Unknown,nse_industry_fallback
+PSPPROJECT,Unknown,nse_industry_fallback
+PTC,Unknown,nse_industry_fallback
+PTCIL,Industrials,yfinance
+PUNJLLOYD,Unknown,nse_industry_fallback
+PURVA,Unknown,nse_industry_fallback
+PVR,Unknown,nse_industry_fallback
+PVRINOX,Communication Services,nse_industry_fallback
+PWL,Consumer Discretionary,nse_industry_fallback
+QUESS,Unknown,nse_industry_fallback
+RADICO,Consumer Staples,nse_industry_fallback
+RAILTEL,Communication Services,nse_industry_fallback
+RAIN,Basic Materials,yfinance
+RAINBOW,Healthcare,nse_industry_fallback
+RAJESHEXPO,Consumer Cyclical,yfinance
+RAJTV,Unknown,nse_industry_fallback
+RALLIS,Basic Materials,yfinance
+RAMCOCEM,Materials,nse_industry_fallback
+RAMCOIND,Unknown,nse_industry_fallback
+RAMCOSYS,Unknown,nse_industry_fallback
+RANBAXY,Unknown,nse_industry_fallback
+RASOYPR,Unknown,nse_industry_fallback
+RATNAMANI,Basic Materials,yfinance
+RAYMOND,Industrials,yfinance
+RAYMONDLSL,Consumer Cyclical,yfinance
+RAYMONDREL,Real Estate,yfinance
+RBA,Consumer Cyclical,yfinance
+RBLBANK,Financials,nse_industry_fallback
+RCF,Basic Materials,yfinance
+RCOM,Unknown,nse_industry_fallback
+RDEL,Unknown,nse_industry_fallback
+RECLTD,Financials,nse_industry_fallback
+REDINGTON,Industrials,nse_industry_fallback
+REIAGROLTD,Unknown,nse_industry_fallback
+RELAXO,Consumer Cyclical,yfinance
+RELCAPITAL,Unknown,nse_industry_fallback
+RELIANCE,Energy,nse_industry_fallback
+RELIGARE,Unknown,nse_industry_fallback
+RELINFRA,Utilities,yfinance
+RENUKA,Consumer Defensive,yfinance
+REPCOHOME,Unknown,nse_industry_fallback
+RESPONIND,Unknown,nse_industry_fallback
+RHFL,Unknown,nse_industry_fallback
+RHIM,Industrials,nse_industry_fallback
+RICOAUTO,Unknown,nse_industry_fallback
+RIIL,Unknown,nse_industry_fallback
+RITES,Industrials,nse_industry_fallback
+RKFORGE,Consumer Discretionary,nse_industry_fallback
+RNAM,Financials,nse_industry_fallback
+RNAVAL,Unknown,nse_industry_fallback
+ROLTA,Unknown,nse_industry_fallback
+ROSSARI,Basic Materials,yfinance
+ROUTE,Communication Services,yfinance
+RPOWER,Utilities,nse_industry_fallback
+RRKABEL,Industrials,nse_industry_fallback
+RTNINDIA,Consumer Cyclical,yfinance
+RTNPOWER,Unknown,nse_industry_fallback
+RUCHISOYA,Unknown,nse_industry_fallback
+RUPA,Unknown,nse_industry_fallback
+RUSTOMJEE,Real Estate,yfinance
+RVNL,Industrials,nse_industry_fallback
+SADBHAV,Unknown,nse_industry_fallback
+SADBHIN,Unknown,nse_industry_fallback
+SAFARI,Consumer Cyclical,yfinance
+SAGILITY,Healthcare,yfinance
+SAIL,Materials,nse_industry_fallback
+SAILIFE,Healthcare,yfinance
+SAMMAANCAP,Financials,nse_industry_fallback
+SANOFI,Healthcare,yfinance
+SANOFICONR,Healthcare,yfinance
+SAPPHIRE,Consumer Discretionary,nse_industry_fallback
+SARDAEN,Basic Materials,yfinance
+SAREGAMA,Communication Services,nse_industry_fallback
+SBBJ,Unknown,nse_industry_fallback
+SBFC,Financials,nse_industry_fallback
+SBICARD,Financials,nse_industry_fallback
+SBILIFE,Financials,nse_industry_fallback
+SBIN,Financials,nse_industry_fallback
+SBT,Unknown,nse_industry_fallback
+SCHAEFFLER,Consumer Discretionary,nse_industry_fallback
+SCHNEIDER,Industrials,nse_industry_fallback
+SCI,Industrials,nse_industry_fallback
+SEINV,Unknown,nse_industry_fallback
+SEQUENT,Unknown,nse_industry_fallback
+SFCL,Unknown,nse_industry_fallback
+SFL,Consumer Cyclical,yfinance
+SHANKARA,Unknown,nse_industry_fallback
+SHANTIGEAR,Unknown,nse_industry_fallback
+SHARDACROP,Basic Materials,yfinance
+SHASUNPHAR,Unknown,nse_industry_fallback
+SHILPAMED,Healthcare,yfinance
+SHILPI,Unknown,nse_industry_fallback
+SHK,Unknown,nse_industry_fallback
+SHOPERSTOP,Consumer Cyclical,yfinance
+SHREEASHTA,Unknown,nse_industry_fallback
+SHREECEM,Materials,nse_industry_fallback
+SHRENUJ,Unknown,nse_industry_fallback
+SHRIRAMCIT,Unknown,nse_industry_fallback
+SHRIRAMFIN,Financials,nse_industry_fallback
+SHYAMMETL,Industrials,nse_industry_fallback
+SIEMENS,Industrials,nse_industry_fallback
+SIGNATURE,Real Estate,nse_industry_fallback
+SIMPLEXINF,Unknown,nse_industry_fallback
+SINTEX,Unknown,nse_industry_fallback
+SIS,Industrials,yfinance
+SITICABLE,Unknown,nse_industry_fallback
+SITINET,Unknown,nse_industry_fallback
+SJVN,Utilities,nse_industry_fallback
+SKFINDIA,Unknown,nse_industry_fallback
+SKFINDUS,Industrials,yfinance
+SKSMICRO,Unknown,nse_industry_fallback
+SKUMARSYNF,Unknown,nse_industry_fallback
+SMLISUZU,Unknown,nse_industry_fallback
+SNOWMAN,Unknown,nse_industry_fallback
+SOBHA,Real Estate,nse_industry_fallback
+SOLARA,Healthcare,yfinance
+SOLARINDS,Materials,nse_industry_fallback
+SOMANYCERA,Unknown,nse_industry_fallback
+SONACOMS,Consumer Discretionary,nse_industry_fallback
+SONASTEER,Unknown,nse_industry_fallback
+SONATSOFTW,Technology,nse_industry_fallback
+SOUTHBANK,Unknown,nse_industry_fallback
+SPANDANA,Financial Services,yfinance
+SPARC,Healthcare,yfinance
+SPICEJET,Unknown,nse_industry_fallback
+SPLPETRO,Materials,nse_industry_fallback
+SPTL,Unknown,nse_industry_fallback
+SREINFRA,Unknown,nse_industry_fallback
+SRF,Materials,nse_industry_fallback
+SRIPIPES,Unknown,nse_industry_fallback
+SRTRANSFIN,Unknown,nse_industry_fallback
+SSLT,Materials,nse_industry_fallback
+STAR,Healthcare,yfinance
+STARCEMENT,Basic Materials,yfinance
+STARHEALTH,Financials,nse_industry_fallback
+STCINDIA,Unknown,nse_industry_fallback
+STLTECH,Technology,yfinance
+STRTECH,Unknown,nse_industry_fallback
+STYABS,Unknown,nse_industry_fallback
+SUDARSCHEM,Basic Materials,yfinance
+SUMICHEM,Materials,nse_industry_fallback
+SUNCLAYLTD,Unknown,nse_industry_fallback
+SUNDARMFIN,Financials,nse_industry_fallback
+SUNDRMFAST,Consumer Cyclical,yfinance
+SUNPHARMA,Healthcare,nse_industry_fallback
+SUNTECK,Real Estate,yfinance
+SUNTV,Communication Services,nse_industry_fallback
+SUPPETRO,Unknown,nse_industry_fallback
+SUPRAJIT,Consumer Cyclical,yfinance
+SUPREMEIND,Industrials,nse_industry_fallback
+SUPREMEINF,Unknown,nse_industry_fallback
+SUVEN,Unknown,nse_industry_fallback
+SUVENPHAR,Healthcare,nse_industry_fallback
+SUZLON,Industrials,nse_industry_fallback
+SWANCORP,Materials,nse_industry_fallback
+SWANENERGY,Materials,nse_industry_fallback
+SWARAJENG,Unknown,nse_industry_fallback
+SWIGGY,Consumer Cyclical,yfinance
+SWSOLAR,Technology,yfinance
+SYMPHONY,Consumer Cyclical,yfinance
+SYNDIBANK,Unknown,nse_industry_fallback
+SYNGENE,Healthcare,nse_industry_fallback
+SYRMA,Technology,yfinance
+TAKE,Unknown,nse_industry_fallback
+TANLA,Technology,yfinance
+TARIL,Industrials,yfinance
+TASTYBITE,Consumer Defensive,yfinance
+TATACAP,Financials,nse_industry_fallback
+TATACHEM,Materials,nse_industry_fallback
+TATACOFFEE,Unknown,nse_industry_fallback
+TATACOMM,Communication Services,nse_industry_fallback
+TATACONSUM,Consumer Staples,nse_industry_fallback
+TATAELXSI,Technology,nse_industry_fallback
+TATAGLOBAL,Consumer Staples,nse_industry_fallback
+TATAINVEST,Financials,nse_industry_fallback
+TATAMOTORS,Unknown,nse_industry_fallback
+TATAMTRDVR,Unknown,nse_industry_fallback
+TATAPOWER,Utilities,nse_industry_fallback
+TATASPONGE,Unknown,nse_industry_fallback
+TATASTEEL,Materials,nse_industry_fallback
+TATASTLBSL,Unknown,nse_industry_fallback
+TATASTLLP,Unknown,nse_industry_fallback
+TATATECH,Technology,nse_industry_fallback
+TBOTEK,Consumer Cyclical,yfinance
+TBZ,Unknown,nse_industry_fallback
+TCI,Industrials,yfinance
+TCIEXP,Industrials,yfinance
+TCNSBRANDS,Unknown,nse_industry_fallback
+TCS,Technology,nse_industry_fallback
+TDPOWERSYS,Unknown,nse_industry_fallback
+TEAMLEASE,Industrials,yfinance
+TECHM,Technology,nse_industry_fallback
+TECHNO,Industrials,nse_industry_fallback
+TECHNOE,Industrials,nse_industry_fallback
+TEGA,Industrials,nse_industry_fallback
+TEJASNET,Communication Services,nse_industry_fallback
+TENNIND,Consumer Discretionary,nse_industry_fallback
+TEXRAIL,Unknown,nse_industry_fallback
+THELEELA,Consumer Discretionary,nse_industry_fallback
+THERMAX,Industrials,nse_industry_fallback
+THOMASCOOK,Unknown,nse_industry_fallback
+THYROCARE,Healthcare,yfinance
+TI,Unknown,nse_industry_fallback
+TIDEWATER,Unknown,nse_industry_fallback
+TIFIN,Financials,nse_industry_fallback
+TIINDIA,Consumer Discretionary,nse_industry_fallback
+TIMETECHNO,Unknown,nse_industry_fallback
+TIMKEN,Industrials,nse_industry_fallback
+TINPLATE,Unknown,nse_industry_fallback
+TITAGARH,Industrials,nse_industry_fallback
+TITAN,Consumer Discretionary,nse_industry_fallback
+TMB,Financial Services,yfinance
+TMCV,Industrials,nse_industry_fallback
+TMPV,Consumer Discretionary,nse_industry_fallback
+TNPL,Unknown,nse_industry_fallback
+TORNTPHARM,Healthcare,nse_industry_fallback
+TORNTPOWER,Utilities,nse_industry_fallback
+TRAVELFOOD,Consumer Discretionary,nse_industry_fallback
+TREEHOUSE,Unknown,nse_industry_fallback
+TRENT,Consumer Discretionary,nse_industry_fallback
+TRIDENT,Consumer Discretionary,nse_industry_fallback
+TRITURBINE,Industrials,nse_industry_fallback
+TRIVENI,Consumer Defensive,yfinance
+TTKPRESTIG,Consumer Cyclical,yfinance
+TTML,Communication Services,nse_industry_fallback
+TUBEINVEST,Consumer Discretionary,nse_industry_fallback
+TULIP,Unknown,nse_industry_fallback
+TV18BRDCST,Unknown,nse_industry_fallback
+TVSMOTOR,Consumer Discretionary,nse_industry_fallback
+TVSSCS,Industrials,yfinance
+TVSSRICHAK,Unknown,nse_industry_fallback
+TVTODAY,Unknown,nse_industry_fallback
+UBHOLDINGS,Unknown,nse_industry_fallback
+UBL,Consumer Staples,nse_industry_fallback
+UCOBANK,Financials,nse_industry_fallback
+UFLEX,Consumer Cyclical,yfinance
+UJJIVAN,Unknown,nse_industry_fallback
+UJJIVANSFB,Financial Services,yfinance
+ULTRACEMCO,Materials,nse_industry_fallback
+UNICHEMLAB,Unknown,nse_industry_fallback
+UNIONBANK,Financials,nse_industry_fallback
+UNITDSPR,Consumer Staples,nse_industry_fallback
+UNITECH,Unknown,nse_industry_fallback
+UNITEDBNK,Unknown,nse_industry_fallback
+UNOMINDA,Consumer Discretionary,nse_industry_fallback
+UPL,Materials,nse_industry_fallback
+URBANCO,Consumer Discretionary,nse_industry_fallback
+USHAMART,Industrials,nse_industry_fallback
+UTIAMC,Financials,nse_industry_fallback
+UTTAMSTL,Unknown,nse_industry_fallback
+VAIBHAVGBL,Consumer Cyclical,yfinance
+VAKRANGEE,Technology,yfinance
+VALIANTORG,Basic Materials,yfinance
+VARROC,Consumer Cyclical,yfinance
+VBL,Consumer Staples,nse_industry_fallback
+VEDL,Materials,nse_industry_fallback
+VENKEYS,Consumer Defensive,yfinance
+VENTIVE,Consumer Cyclical,yfinance
+VESUVIUS,Unknown,nse_industry_fallback
+VGUARD,Industrials,yfinance
+VIDEOIND,Unknown,nse_industry_fallback
+VIJAYA,Healthcare,nse_industry_fallback
+VIJAYABANK,Unknown,nse_industry_fallback
+VINATIORGA,Basic Materials,yfinance
+VIPIND,Consumer Cyclical,yfinance
+VIVIDHA,Unknown,nse_industry_fallback
+VMART,Consumer Cyclical,yfinance
+VMM,Consumer Cyclical,yfinance
+VOLTAS,Consumer Discretionary,nse_industry_fallback
+VRLLOG,Unknown,nse_industry_fallback
+VSTIND,Unknown,nse_industry_fallback
+VTL,Consumer Discretionary,nse_industry_fallback
+WAAREEENER,Technology,yfinance
+WABAG,Unknown,nse_industry_fallback
+WABCOINDIA,Consumer Discretionary,nse_industry_fallback
+WELCORP,Industrials,nse_industry_fallback
+WELSPUNIND,Consumer Discretionary,nse_industry_fallback
+WELSPUNLIV,Consumer Discretionary,nse_industry_fallback
+WESTLIFE,Consumer Cyclical,yfinance
+WHEELS,Unknown,nse_industry_fallback
+WHIRLPOOL,Consumer Discretionary,nse_industry_fallback
+WIPRO,Technology,nse_industry_fallback
+WOCKPHARMA,Healthcare,nse_industry_fallback
+WONDERLA,Unknown,nse_industry_fallback
+WSTCSTPAPR,Unknown,nse_industry_fallback
+WYETH,Unknown,nse_industry_fallback
+YESBANK,Financials,nse_industry_fallback
+ZEEL,Communication Services,nse_industry_fallback
+ZEELEARN,Unknown,nse_industry_fallback
+ZENSARTECH,Technology,nse_industry_fallback
+ZENTEC,Industrials,yfinance
+ZFCVINDIA,Consumer Discretionary,nse_industry_fallback
+ZODIACLOTH,Unknown,nse_industry_fallback
+ZOMATO,Consumer Discretionary,nse_industry_fallback
+ZYDUSLIFE,Healthcare,nse_industry_fallback
+ZYDUSWELL,Consumer Staples,nse_industry_fallback

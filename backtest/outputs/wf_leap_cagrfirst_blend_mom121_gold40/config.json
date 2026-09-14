@@ -1,0 +1,48 @@
+{
+  "argv": [
+    "combine/combine.py",
+    "--component",
+    "EQUITY:/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/wf_leap_cagrfirst_mom121_fixed/equity_curve.csv:0.6",
+    "--component",
+    "GOLD:/Users/mananagarwal/Desktop/consolidated momentum/backtest/../data/overlays/GOLDBEES.csv:0.4",
+    "--rebalance",
+    "monthly",
+    "--cost-bps",
+    "10",
+    "--out",
+    "outputs/wf_leap_cagrfirst_blend_mom121_gold40"
+  ],
+  "rebalance": "monthly",
+  "cost_bps": 10.0,
+  "cost_convention": "cost_bps per side on traded notional (buys and sells each pay)",
+  "allow_late_start": false,
+  "late_start_treatment": "weight held in cash at 0% until the series begins; the cash->asset conversion pays cost_bps once",
+  "calendar": "/Users/mananagarwal/Desktop/consolidated momentum/data/indices/NIFTY500.csv",
+  "calendar_rule": "component navs forward-filled onto reference index sessions",
+  "window_rule": "start = latest component start (or earliest with --allow-late-start); end = earliest component end",
+  "start": "2017-01-02",
+  "end": "2026-07-24",
+  "n_rebalances": 114,
+  "components": [
+    {
+      "name": "EQUITY",
+      "weight": 0.6,
+      "path": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/wf_leap_cagrfirst_mom121_fixed/equity_curve.csv",
+      "resolved_source": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/wf_leap_cagrfirst_mom121_fixed/equity_curve.csv",
+      "value_col": "nav",
+      "value_col_kind": "nav",
+      "series_start": "2017-01-02",
+      "series_end": "2026-07-24"
+    },
+    {
+      "name": "GOLD",
+      "weight": 0.4,
+      "path": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/../data/overlays/GOLDBEES.csv",
+      "resolved_source": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/../data/overlays/GOLDBEES.csv",
+      "value_col": "close",
+      "value_col_kind": "ohlcv_close",
+      "series_start": "2013-01-01",
+      "series_end": "2026-07-24"
+    }
+  ]
+}

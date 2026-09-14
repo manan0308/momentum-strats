@@ -1,0 +1,26 @@
+{
+  "status": "legacy_pre_ca_round3",
+  "source_commit": "ae502e3",
+  "source_summary": "backtest/outputs/wf_rotate3_top500/summary.json",
+  "note": "These values belong to the stored pre-round-3 output. They are provenance, not expected returns for the current canonical all_market_adjusted.parquet.",
+  "run_contract": {
+    "strategy": "rotate3_allmarket_walkforward",
+    "universe_name": "top500",
+    "first_test_start": "2018-01-01",
+    "end": "2026-07-24",
+    "rebalance": "monthly",
+    "cost_model": "groww",
+    "cost_bps": 10.0,
+    "slippage_bps": 5.0,
+    "capital": 1000000.0
+  },
+  "oos_return_pct_by_test_start": {
+    "2020-01-01": 36.25,
+    "2021-01-01": 59.06,
+    "2022-01-01": 19.05,
+    "2023-01-01": 36.9,
+    "2024-01-01": -4.2,
+    "2025-01-01": 6.85,
+    "2026-01-01": 8.69
+  }
+}

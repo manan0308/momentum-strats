@@ -1,0 +1,11 @@
+snapshot,side,symbol
+current_20260703,in_PIT_not_in_snapshot,GSPL
+current_20260703,in_snapshot_not_in_PIT,CIEINDIA
+snapshot_20221009,in_PIT_not_in_snapshot,AARTIIND
+snapshot_20221009,in_snapshot_not_in_PIT,GMRINFRA
+snapshot_20250815,in_snapshot_not_in_PIT,DUMMYDBRLT
+snapshot_20250821,in_snapshot_not_in_PIT,DUMMYDBRLT
+snapshot_20260502,in_snapshot_not_in_PIT,DUMMYVEDL1
+snapshot_20260502,in_snapshot_not_in_PIT,DUMMYVEDL2
+snapshot_20260502,in_snapshot_not_in_PIT,DUMMYVEDL3
+snapshot_20260502,in_snapshot_not_in_PIT,DUMMYVEDL4

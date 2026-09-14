@@ -1,0 +1,421 @@
+{
+  "imports": [
+    {
+      "action": "imported",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g12_kaufman_adaptive_swing_top500_wf_2000_2026",
+      "imported_at_utc": "2026-08-10T09:04:17.095706+00:00",
+      "manifest_sha256": "934f049479cf7e336d74ca0bec21d78b5f6c37835013bf656b3772c1bc3abe9a",
+      "run_name": "canonical_g12_kaufman_adaptive_swing_top500_wf_2000_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/work/modal_downloads/attested/kaufman/canonical_g12_kaufman_adaptive_swing_top500_wf_2000_2026"
+    },
+    {
+      "action": "imported",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g12_multi_timeframe_rs_swing_top500_wf_2000_2026",
+      "imported_at_utc": "2026-08-10T09:17:16.782654+00:00",
+      "manifest_sha256": "25c7d3edae699e035c971e780db50da869ec28eaae6a99ab878ee4f6eeece759",
+      "run_name": "canonical_g12_multi_timeframe_rs_swing_top500_wf_2000_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/work/modal_downloads/attested/mtfrs/canonical_g12_multi_timeframe_rs_swing_top500_wf_2000_2026"
+    },
+    {
+      "action": "imported",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g12_weinstein_stage2_swing_top500_wf_2000_2026",
+      "imported_at_utc": "2026-08-10T09:44:53.280944+00:00",
+      "manifest_sha256": "e2ba989ec8e9e82ac1e74aad16a01d0dcc17d163b792316234c62f684292b6ed",
+      "run_name": "canonical_g12_weinstein_stage2_swing_top500_wf_2000_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/work/modal_downloads/attested/weinstein/canonical_g12_weinstein_stage2_swing_top500_wf_2000_2026"
+    },
+    {
+      "action": "already_present",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g13b_kaufman_adaptive_swing_top500_wf_2000_2026",
+      "imported_at_utc": "2026-08-10T13:28:26.143813+00:00",
+      "manifest_sha256": "bbe59d3c9a664f92a5846cf2b99be6bb950336917c4cedf3fa39c5863f900120",
+      "run_name": "canonical_g13b_kaufman_adaptive_swing_top500_wf_2000_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/work/modal_downloads/g13b/kaufman_adaptive_swing/canonical_g13b_kaufman_adaptive_swing_top500_wf_2000_2026"
+    },
+    {
+      "action": "already_present",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g13b_multi_timeframe_rs_swing_top500_wf_2000_2026",
+      "imported_at_utc": "2026-08-10T13:28:26.143813+00:00",
+      "manifest_sha256": "956a1ced892145602c4addd4737c97cc45a35eb80b8f4c12e3e92a690932114d",
+      "run_name": "canonical_g13b_multi_timeframe_rs_swing_top500_wf_2000_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/work/modal_downloads/g13b/multi_timeframe_rs_swing/canonical_g13b_multi_timeframe_rs_swing_top500_wf_2000_2026"
+    },
+    {
+      "action": "already_present",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g13b_weinstein_stage2_swing_top500_wf_2000_2026",
+      "imported_at_utc": "2026-08-10T13:28:26.143813+00:00",
+      "manifest_sha256": "780db7464e740afd794134a030305f4cf389e09a812e81ede416e3b59b464939",
+      "run_name": "canonical_g13b_weinstein_stage2_swing_top500_wf_2000_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/work/modal_downloads/g13b/weinstein_stage2_swing/canonical_g13b_weinstein_stage2_swing_top500_wf_2000_2026"
+    },
+    {
+      "action": "already_present",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g14_champion_blend_lowvol_gold40_top1000_2012_2026",
+      "imported_at_utc": "2026-08-11T02:33:27.752273+00:00",
+      "manifest_sha256": "83086703ecd9e7af86c123c7049e410e3fb023ef93de957cd577c1f8d758c3b2",
+      "run_name": "canonical_g14_champion_blend_lowvol_gold40_top1000_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g14_champion_blend_lowvol_gold40_top1000_2012_2026"
+    },
+    {
+      "action": "already_present",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g14_champion_blend_lowvol_gold40_top500_2012_2026",
+      "imported_at_utc": "2026-08-11T02:33:27.692273+00:00",
+      "manifest_sha256": "980ec8a4b50514633f8810318268e5bda3bf9e307f7324aa23eea0cc3755edc2",
+      "run_name": "canonical_g14_champion_blend_lowvol_gold40_top500_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g14_champion_blend_lowvol_gold40_top500_2012_2026"
+    },
+    {
+      "action": "already_present",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g14_champion_blend_lowvol_gold40_top750_2012_2026",
+      "imported_at_utc": "2026-08-11T02:33:27.722252+00:00",
+      "manifest_sha256": "6ab3a7f69be1c5166c1c238be9cd70c0a1eed081dca547fdd15cb54f115070db",
+      "run_name": "canonical_g14_champion_blend_lowvol_gold40_top750_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g14_champion_blend_lowvol_gold40_top750_2012_2026"
+    },
+    {
+      "action": "already_present",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g14_kaufman_adaptive_swing_top1000_wf_2012_2026",
+      "imported_at_utc": "2026-08-11T02:33:27.600945+00:00",
+      "manifest_sha256": "f73a06258a045821c67ef8cd63662aa9beb1b438ea900fa4234e9daf9dcc6c1e",
+      "run_name": "canonical_g14_kaufman_adaptive_swing_top1000_wf_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g14_kaufman_adaptive_swing_top1000_wf_2012_2026"
+    },
+    {
+      "action": "already_present",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g14_kaufman_adaptive_swing_top500_wf_2012_2026",
+      "imported_at_utc": "2026-08-11T02:33:27.200151+00:00",
+      "manifest_sha256": "ba5a81cfa30dad72f0bd6891c5e60dced98c3d337bfcc564da9bd7175755dbb3",
+      "run_name": "canonical_g14_kaufman_adaptive_swing_top500_wf_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g14_kaufman_adaptive_swing_top500_wf_2012_2026"
+    },
+    {
+      "action": "already_present",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g14_kaufman_adaptive_swing_top750_wf_2012_2026",
+      "imported_at_utc": "2026-08-11T02:33:27.398331+00:00",
+      "manifest_sha256": "8787660a2fb09ba288cbc1d26b109326736e02ab8a93278798eec7cf914cbc9e",
+      "run_name": "canonical_g14_kaufman_adaptive_swing_top750_wf_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g14_kaufman_adaptive_swing_top750_wf_2012_2026"
+    },
+    {
+      "action": "already_present",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g14_multi_timeframe_rs_swing_top1000_wf_2012_2026",
+      "imported_at_utc": "2026-08-11T02:33:27.629646+00:00",
+      "manifest_sha256": "f267550827af91804e27be4a2fb55ec3d697ea463dffd267488bc640f089c418",
+      "run_name": "canonical_g14_multi_timeframe_rs_swing_top1000_wf_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g14_multi_timeframe_rs_swing_top1000_wf_2012_2026"
+    },
+    {
+      "action": "already_present",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g14_multi_timeframe_rs_swing_top500_wf_2012_2026",
+      "imported_at_utc": "2026-08-11T02:33:27.229015+00:00",
+      "manifest_sha256": "878b7b237d3b58eb7580b083f25bc1d7440dfdaa01f40504c290f1cc2a787c17",
+      "run_name": "canonical_g14_multi_timeframe_rs_swing_top500_wf_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g14_multi_timeframe_rs_swing_top500_wf_2012_2026"
+    },
+    {
+      "action": "already_present",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g14_multi_timeframe_rs_swing_top750_wf_2012_2026",
+      "imported_at_utc": "2026-08-11T02:33:27.428214+00:00",
+      "manifest_sha256": "d4691a7de980005b169b99d9f3458cb9ba0b162c85c9514cbcfe73f67895b094",
+      "run_name": "canonical_g14_multi_timeframe_rs_swing_top750_wf_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g14_multi_timeframe_rs_swing_top750_wf_2012_2026"
+    },
+    {
+      "action": "already_present",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g14_weinstein_stage2_swing_top1000_wf_2012_2026",
+      "imported_at_utc": "2026-08-11T02:33:27.659535+00:00",
+      "manifest_sha256": "35fe8bba6bf6cc56e3c256dee286a5cfdfdab7e603748ff13f5d2d813bc0f817",
+      "run_name": "canonical_g14_weinstein_stage2_swing_top1000_wf_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g14_weinstein_stage2_swing_top1000_wf_2012_2026"
+    },
+    {
+      "action": "already_present",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g14_weinstein_stage2_swing_top500_wf_2012_2026",
+      "imported_at_utc": "2026-08-11T02:33:27.258451+00:00",
+      "manifest_sha256": "bd7898120128a5020e002942d705701141d014fec8421356d87552ff13e4210e",
+      "run_name": "canonical_g14_weinstein_stage2_swing_top500_wf_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g14_weinstein_stage2_swing_top500_wf_2012_2026"
+    },
+    {
+      "action": "already_present",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g14_weinstein_stage2_swing_top750_wf_2012_2026",
+      "imported_at_utc": "2026-08-11T02:33:27.458611+00:00",
+      "manifest_sha256": "ef21ce30cae6f71967ee62cd5feb6919d08417ed66007ccb38ef91ba3ba03dc1",
+      "run_name": "canonical_g14_weinstein_stage2_swing_top750_wf_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g14_weinstein_stage2_swing_top750_wf_2012_2026"
+    },
+    {
+      "action": "imported",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g15_clean_kaufman_adaptive_swing_top1000_wf_2012_2026",
+      "imported_at_utc": "2026-08-12T12:53:57.374413+00:00",
+      "manifest_sha256": "6b53d377e93d18ed4a68965d5c4e16551d59442b7c1669edefc52c2313ac3f9a",
+      "run_name": "canonical_g15_clean_kaufman_adaptive_swing_top1000_wf_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/work/modal_downloads/g15_final/kaufman_top1000/canonical_g15_clean_kaufman_adaptive_swing_top1000_wf_2012_2026"
+    },
+    {
+      "action": "imported",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g15_clean_kaufman_adaptive_swing_top500_wf_2012_2026",
+      "imported_at_utc": "2026-08-12T12:36:55.693885+00:00",
+      "manifest_sha256": "8183fb2e4f0f2affe27b646b3c02fa1e9bc2ec9901da44349ee64b37ff0bbc26",
+      "run_name": "canonical_g15_clean_kaufman_adaptive_swing_top500_wf_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/work/modal_downloads/g15_final/kaufman_top500/canonical_g15_clean_kaufman_adaptive_swing_top500_wf_2012_2026"
+    },
+    {
+      "action": "imported",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g15_clean_kaufman_adaptive_swing_top750_wf_2012_2026",
+      "imported_at_utc": "2026-08-12T12:38:04.865598+00:00",
+      "manifest_sha256": "d8a6b64ddb707c290434eb944cf4cd709b256bc6084b65cfe8e70672ec3c010b",
+      "run_name": "canonical_g15_clean_kaufman_adaptive_swing_top750_wf_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/work/modal_downloads/g15_final/kaufman_top750/canonical_g15_clean_kaufman_adaptive_swing_top750_wf_2012_2026"
+    },
+    {
+      "action": "imported",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g15_clean_multi_timeframe_rs_swing_top1000_wf_2012_2026",
+      "imported_at_utc": "2026-08-12T13:09:31.720447+00:00",
+      "manifest_sha256": "6085ab884297ccf1b747e9556113e1bc198c6ba930b265a4456b0d8289c52c5b",
+      "run_name": "canonical_g15_clean_multi_timeframe_rs_swing_top1000_wf_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/work/modal_downloads/g15_final/mtfrs_top1000/canonical_g15_clean_multi_timeframe_rs_swing_top1000_wf_2012_2026"
+    },
+    {
+      "action": "imported",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g15_clean_multi_timeframe_rs_swing_top500_wf_2012_2026",
+      "imported_at_utc": "2026-08-12T12:51:22.875487+00:00",
+      "manifest_sha256": "8465916ea067acb0dba87483a0ceeacd1ff12504fe28811c157c3f2129c8cfb3",
+      "run_name": "canonical_g15_clean_multi_timeframe_rs_swing_top500_wf_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/work/modal_downloads/g15_final/mtfrs_top500/canonical_g15_clean_multi_timeframe_rs_swing_top500_wf_2012_2026"
+    },
+    {
+      "action": "imported",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/canonical_g15_clean_multi_timeframe_rs_swing_top750_wf_2012_2026",
+      "imported_at_utc": "2026-08-12T12:53:56.765575+00:00",
+      "manifest_sha256": "04cf1ce0ea9f7dbbf9d81b508df000369ca22ff36303945d709ced88e54b0ea2",
+      "run_name": "canonical_g15_clean_multi_timeframe_rs_swing_top750_wf_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/work/modal_downloads/g15_final/mtfrs_top750/canonical_g15_clean_multi_timeframe_rs_swing_top750_wf_2012_2026"
+    },
+    {
+      "action": "already_present",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_calm_fresh_top1000_wf_g14_common_2012_2026",
+      "imported_at_utc": "2026-08-11T02:33:27.486282+00:00",
+      "manifest_sha256": "a0b31727ea0c1f8310d8e1e35cb49f3cea65704db8743e5b7f225f080cc04f6c",
+      "run_name": "dropin_calm_fresh_top1000_wf_g14_common_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_calm_fresh_top1000_wf_g14_common_2012_2026"
+    },
+    {
+      "action": "imported",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_calm_fresh_top1000_wf_g15_clean_2012_2026",
+      "imported_at_utc": "2026-08-12T14:23:42.111323+00:00",
+      "manifest_sha256": "c8dec1dccb3ae080731c818c4e78529c3dcc9ead1571d4abaaf3058147110686",
+      "run_name": "dropin_calm_fresh_top1000_wf_g15_clean_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/work/modal_downloads/g15_final/calmfresh_top1000/dropin_calm_fresh_top1000_wf_g15_clean_2012_2026"
+    },
+    {
+      "action": "imported",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_calm_fresh_top500_wf_g13b_fhfix_top500_2000_2026",
+      "imported_at_utc": "2026-08-10T13:28:26.143813+00:00",
+      "manifest_sha256": "8ceed4c34a5516460dad580f36f61cbd641b6edb488ffa370f1d6799814d5265",
+      "run_name": "dropin_calm_fresh_top500_wf_g13b_fhfix_top500_2000_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/work/modal_downloads/g13b/calm_and_fresh_momentum/dropin_calm_fresh_top500_wf_g13b_fhfix_top500_2000_2026"
+    },
+    {
+      "action": "already_present",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_calm_fresh_top500_wf_g14_common_2012_2026",
+      "imported_at_utc": "2026-08-11T02:33:27.083963+00:00",
+      "manifest_sha256": "f4fb12ea574cb1d8b24eb93ea8001d248567b0308237d5ae313c3f6d24f2feee",
+      "run_name": "dropin_calm_fresh_top500_wf_g14_common_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_calm_fresh_top500_wf_g14_common_2012_2026"
+    },
+    {
+      "action": "imported",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_calm_fresh_top500_wf_g15_clean_2012_2026",
+      "imported_at_utc": "2026-08-12T14:22:15.524524+00:00",
+      "manifest_sha256": "834599d190d3180569bcb3d3b437783a0b30ee6b49574675ce3108cfd90f1f85",
+      "run_name": "dropin_calm_fresh_top500_wf_g15_clean_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/work/modal_downloads/g15_final/calmfresh_top500/dropin_calm_fresh_top500_wf_g15_clean_2012_2026"
+    },
+    {
+      "action": "already_present",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_calm_fresh_top750_wf_g14_common_2012_2026",
+      "imported_at_utc": "2026-08-11T02:33:27.285392+00:00",
+      "manifest_sha256": "79ef1ecae30d2ff772815c5ec9b8a5673a9d69b57b15c4c8ae84d21ac2bd89a0",
+      "run_name": "dropin_calm_fresh_top750_wf_g14_common_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_calm_fresh_top750_wf_g14_common_2012_2026"
+    },
+    {
+      "action": "imported",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_calm_fresh_top750_wf_g15_clean_2012_2026",
+      "imported_at_utc": "2026-08-12T14:07:28.847590+00:00",
+      "manifest_sha256": "a8b343f5b077491dcf15aed832c66b902435b71ce59250df66e32fcad3282c49",
+      "run_name": "dropin_calm_fresh_top750_wf_g15_clean_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/work/modal_downloads/g15_final/calmfresh_top750/dropin_calm_fresh_top750_wf_g15_clean_2012_2026"
+    },
+    {
+      "action": "already_present",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_cpd_lite_top1000_wf_g14_common_2012_2026",
+      "imported_at_utc": "2026-08-11T02:33:27.514295+00:00",
+      "manifest_sha256": "3fbae7ef38c25f38040719c96f0da6f0205c981064d89eb52e9f4b0a834bed09",
+      "run_name": "dropin_cpd_lite_top1000_wf_g14_common_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_cpd_lite_top1000_wf_g14_common_2012_2026"
+    },
+    {
+      "action": "imported",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_cpd_lite_top1000_wf_g15_clean_2012_2026",
+      "imported_at_utc": "2026-08-12T13:50:33.658681+00:00",
+      "manifest_sha256": "f8e4029f8698d0d86ac89a2624be9fc351e7ce76258908fda025477cfda67521",
+      "run_name": "dropin_cpd_lite_top1000_wf_g15_clean_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/work/modal_downloads/g15_final/cpd_top1000/dropin_cpd_lite_top1000_wf_g15_clean_2012_2026"
+    },
+    {
+      "action": "imported",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_cpd_lite_top500_wf_g13b_fhfix_top500_2000_2026",
+      "imported_at_utc": "2026-08-10T13:28:26.143813+00:00",
+      "manifest_sha256": "123ba7e089d0dbec2db86e98bbac837135b7330f4dfcf5ecced1a401c665c4c2",
+      "run_name": "dropin_cpd_lite_top500_wf_g13b_fhfix_top500_2000_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/work/modal_downloads/g13b/changepoint_momentum/dropin_cpd_lite_top500_wf_g13b_fhfix_top500_2000_2026"
+    },
+    {
+      "action": "already_present",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_cpd_lite_top500_wf_g14_common_2012_2026",
+      "imported_at_utc": "2026-08-11T02:33:27.114273+00:00",
+      "manifest_sha256": "c5ca6cb30ea0c74c159835eb49cb57f450bbb6f174976c60538899c80b8f8ef9",
+      "run_name": "dropin_cpd_lite_top500_wf_g14_common_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_cpd_lite_top500_wf_g14_common_2012_2026"
+    },
+    {
+      "action": "imported",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_cpd_lite_top500_wf_g15_clean_2012_2026",
+      "imported_at_utc": "2026-08-12T13:20:11.867035+00:00",
+      "manifest_sha256": "a388ea4bc113251deee24aa4d858639fe6e91fccc91f4d521510c438d3cdd41a",
+      "run_name": "dropin_cpd_lite_top500_wf_g15_clean_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/work/modal_downloads/g15_final/cpd_top500/dropin_cpd_lite_top500_wf_g15_clean_2012_2026"
+    },
+    {
+      "action": "already_present",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_cpd_lite_top750_wf_g14_common_2012_2026",
+      "imported_at_utc": "2026-08-11T02:33:27.313102+00:00",
+      "manifest_sha256": "359efa2850293513a3a144262abd5841a5f6547bc0378ecbe7e71d502be3ef18",
+      "run_name": "dropin_cpd_lite_top750_wf_g14_common_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_cpd_lite_top750_wf_g14_common_2012_2026"
+    },
+    {
+      "action": "imported",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_cpd_lite_top750_wf_g15_clean_2012_2026",
+      "imported_at_utc": "2026-08-12T13:13:02.565659+00:00",
+      "manifest_sha256": "1f38fa930629da7c619ecfdf175abf61268b2e19b0483474d5038cfc341741ec",
+      "run_name": "dropin_cpd_lite_top750_wf_g15_clean_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/work/modal_downloads/g15_final/cpd_top750/dropin_cpd_lite_top750_wf_g15_clean_2012_2026"
+    },
+    {
+      "action": "already_present",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_csmom_volscaled_top1000_wf_g14_common_2012_2026",
+      "imported_at_utc": "2026-08-11T02:33:27.570593+00:00",
+      "manifest_sha256": "8382a841dcb48d2b7c1f20f7c19d4d407eeeb1da336c5c9dd6c77e5641f2e161",
+      "run_name": "dropin_csmom_volscaled_top1000_wf_g14_common_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_csmom_volscaled_top1000_wf_g14_common_2012_2026"
+    },
+    {
+      "action": "imported",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_csmom_volscaled_top1000_wf_g15_clean_2012_2026",
+      "imported_at_utc": "2026-08-12T13:33:51.451608+00:00",
+      "manifest_sha256": "67dc9131bfb191a4ee2c79c8f2ec65d3d67b323b3d4aa7cd6df08179fed21ca3",
+      "run_name": "dropin_csmom_volscaled_top1000_wf_g15_clean_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/work/modal_downloads/g15_final/volscaled_top1000/dropin_csmom_volscaled_top1000_wf_g15_clean_2012_2026"
+    },
+    {
+      "action": "already_present",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_csmom_volscaled_top500_wf_g13b_fhfix_top500_2000_2026",
+      "imported_at_utc": "2026-08-10T13:28:26.143813+00:00",
+      "manifest_sha256": "f4167401d838647ff95d89c83bf704b4c947bb1820e6832b10b777ade1f62fac",
+      "run_name": "dropin_csmom_volscaled_top500_wf_g13b_fhfix_top500_2000_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/work/modal_downloads/g13b/volatility_scaled_momentum/dropin_csmom_volscaled_top500_wf_g13b_fhfix_top500_2000_2026"
+    },
+    {
+      "action": "already_present",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_csmom_volscaled_top500_wf_g14_common_2012_2026",
+      "imported_at_utc": "2026-08-11T02:33:27.171082+00:00",
+      "manifest_sha256": "a39a9205720742bf95e0aa8072d2ff83038f1a3a8920a189f003ad1bcad6b6e9",
+      "run_name": "dropin_csmom_volscaled_top500_wf_g14_common_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_csmom_volscaled_top500_wf_g14_common_2012_2026"
+    },
+    {
+      "action": "imported",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_csmom_volscaled_top500_wf_g15_clean_2012_2026",
+      "imported_at_utc": "2026-08-12T14:13:33.354644+00:00",
+      "manifest_sha256": "6be18f431b42e0ea1d6139ef1019f92b95d6332b4ee84a1525a291502795331c",
+      "run_name": "dropin_csmom_volscaled_top500_wf_g15_clean_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/work/modal_downloads/g15_final/volscaled_top500/dropin_csmom_volscaled_top500_wf_g15_clean_2012_2026"
+    },
+    {
+      "action": "already_present",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_csmom_volscaled_top750_wf_g14_common_2012_2026",
+      "imported_at_utc": "2026-08-11T02:33:27.369320+00:00",
+      "manifest_sha256": "0617740b58c30f7950208b1fc07103d2b559c750a2948c092c09982e4aa19439",
+      "run_name": "dropin_csmom_volscaled_top750_wf_g14_common_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_csmom_volscaled_top750_wf_g14_common_2012_2026"
+    },
+    {
+      "action": "imported",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_csmom_volscaled_top750_wf_g15_clean_2012_2026",
+      "imported_at_utc": "2026-08-12T13:30:01.465493+00:00",
+      "manifest_sha256": "0493b699a2215e81dd9a8ac58a2cce2147b80c55eae57bd9998e8a260acc5860",
+      "run_name": "dropin_csmom_volscaled_top750_wf_g15_clean_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/work/modal_downloads/g15_final/volscaled_top750/dropin_csmom_volscaled_top750_wf_g15_clean_2012_2026"
+    },
+    {
+      "action": "already_present",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_mom_lowvol_top1000_wf_g14_common_2012_2026",
+      "imported_at_utc": "2026-08-11T02:33:27.542549+00:00",
+      "manifest_sha256": "df8335d78d22b487e64ac789f4ac312995276649e4504f7ec611661c9977c8e4",
+      "run_name": "dropin_mom_lowvol_top1000_wf_g14_common_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_mom_lowvol_top1000_wf_g14_common_2012_2026"
+    },
+    {
+      "action": "imported",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_mom_lowvol_top1000_wf_g15_clean_2012_2026",
+      "imported_at_utc": "2026-08-12T13:58:39.954458+00:00",
+      "manifest_sha256": "0de097ab9ae2c98e8250541315bd8509328977a3412a3fd75c1eae2622b0cc0d",
+      "run_name": "dropin_mom_lowvol_top1000_wf_g15_clean_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/work/modal_downloads/g15_final/momlowvol_top1000/dropin_mom_lowvol_top1000_wf_g15_clean_2012_2026"
+    },
+    {
+      "action": "imported",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_mom_lowvol_top500_wf_g13b_fhfix_top500_2000_2026",
+      "imported_at_utc": "2026-08-10T13:28:26.143813+00:00",
+      "manifest_sha256": "86d5b21177a82f456a8fda051402365a3e139bc7e17e515867ec1cd376d8c11f",
+      "run_name": "dropin_mom_lowvol_top500_wf_g13b_fhfix_top500_2000_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/work/modal_downloads/g13b/momentum_low_volatility/dropin_mom_lowvol_top500_wf_g13b_fhfix_top500_2000_2026"
+    },
+    {
+      "action": "already_present",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_mom_lowvol_top500_wf_g14_common_2012_2026",
+      "imported_at_utc": "2026-08-11T02:33:27.142476+00:00",
+      "manifest_sha256": "4ad633e131dc0ceb53d8851f3e1f61599b9ad86034e9a6c764e9681908f56dbe",
+      "run_name": "dropin_mom_lowvol_top500_wf_g14_common_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_mom_lowvol_top500_wf_g14_common_2012_2026"
+    },
+    {
+      "action": "imported",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_mom_lowvol_top500_wf_g15_clean_2012_2026",
+      "imported_at_utc": "2026-08-12T13:38:26.196886+00:00",
+      "manifest_sha256": "37c891025a12d7645a4efccc741dda2ff23ab7c7b9dede37b737add6f31f4065",
+      "run_name": "dropin_mom_lowvol_top500_wf_g15_clean_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/work/modal_downloads/g15_final/momlowvol_top500/dropin_mom_lowvol_top500_wf_g15_clean_2012_2026"
+    },
+    {
+      "action": "already_present",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_mom_lowvol_top750_wf_g14_common_2012_2026",
+      "imported_at_utc": "2026-08-11T02:33:27.340363+00:00",
+      "manifest_sha256": "8bd3762b2265e8764a44c4a88728f763f68d8f14468dd4c8007cf6c467ce94ed",
+      "run_name": "dropin_mom_lowvol_top750_wf_g14_common_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_mom_lowvol_top750_wf_g14_common_2012_2026"
+    },
+    {
+      "action": "imported",
+      "destination": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/dropin_mom_lowvol_top750_wf_g15_clean_2012_2026",
+      "imported_at_utc": "2026-08-12T13:50:33.004795+00:00",
+      "manifest_sha256": "84af97ab8c65559ffd7c847835acee6412ef3874b665a9e916d3cbe43443001c",
+      "run_name": "dropin_mom_lowvol_top750_wf_g15_clean_2012_2026",
+      "source": "/Users/mananagarwal/Desktop/consolidated momentum/work/modal_downloads/g15_final/momlowvol_top750/dropin_mom_lowvol_top750_wf_g15_clean_2012_2026"
+    }
+  ],
+  "schema_version": 1
+}

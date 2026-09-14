@@ -1,0 +1,22 @@
+[rev] loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+  6 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests, monthly rebalance, select by calmar)
+  fold 1/10 [2017-01-01..2017-12-31]: chose nrev10_hold21_w1 (train calmar 0.59) -> OOS +17.6%  turnover 19.5x/yr
+  fold 2/10 [2018-01-01..2018-12-31]: chose nrev10_hold21_w1 (train calmar 0.70) -> OOS -28.3%  turnover 18.7x/yr
+  fold 3/10 [2019-01-01..2019-12-31]: chose nrev10_hold21_w1 (train calmar 0.13) -> OOS +27.0%  turnover 18.6x/yr
+  fold 4/10 [2020-01-01..2020-12-31]: chose nrev10_hold21_w1 (train calmar 0.20) -> OOS +13.5%  turnover 19.1x/yr
+  fold 5/10 [2021-01-01..2021-12-31]: chose nrev10_hold21_w1 (train calmar 0.22) -> OOS +11.4%  turnover 16.9x/yr
+  fold 6/10 [2022-01-01..2022-12-31]: chose nrev10_hold63_w1 (train calmar 0.29) -> OOS +23.7%  turnover 17.9x/yr
+  fold 7/10 [2023-01-01..2023-12-31]: chose nrev10_hold63_w1 (train calmar 0.34) -> OOS +54.0%  turnover 15.7x/yr
+  fold 8/10 [2024-01-01..2024-12-31]: chose nrev10_hold63_w1 (train calmar 0.43) -> OOS -3.0%  turnover 14.2x/yr
+  fold 9/10 [2025-01-01..2025-12-31]: chose nrev10_hold63_w1 (train calmar 0.39) -> OOS -12.7%  turnover 15.0x/yr
+  fold 10/10 [2026-01-01..2026-07-24]: chose nrev10_hold63_w1 (train calmar 0.31) -> OOS +5.2%  turnover 15.2x/yr
+hindsight reference: best single parameter set over the whole span
+  nrev10_hold63_w1: CAGR 11.7235%  Sharpe 0.6731  MaxDD -40.3747%
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR 9.11%  Sharpe 0.57  MaxDD -40.5%  Calmar 0.22
+turnover 17.1x/yr  cost drag 3.759%/yr  exposure 0.91
+trades: {'n_trades': 761, 'win_rate_pct': 54.01, 'avg_net_return_pct': 1.196, 'median_net_return_pct': 0.938, 'avg_win_pct': 8.932, 'avg_loss_pct': -7.887, 'win_loss_ratio': 1.132, 'profit_factor': 1.33, 'avg_hold_sessions': 24.79, 'median_hold_sessions': 21.0}
+cache: {'rev_dates_computed': 151, 'rev_dates_reused': 6270, 'rot_dates_computed': 0, 'rot_dates_reused': 0}
+wrote ../outputs/wf_leap_fastrev/rev_monthly  (77s)

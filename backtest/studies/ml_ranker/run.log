@@ -1,0 +1,85 @@
+loading PIT panel ...
+  1023 symbols, 3108 sessions 2014-01-01 -> 2026-07-24  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  eligible names/day: min 0 median 463 max 500
+building causal features ...
+  327,510 stock-dates x 38 features (720 decision dates)
+walk-forward: hgb, 10 folds, seeds (0, 1, 2)
+  [hgb] 2017: train 152 dates / 58,386 rows through 2016-12-31 -> 12 decisions
+  [hgb] 2018: train 204 dates / 81,660 rows through 2017-12-31 -> 12 decisions
+  [hgb] 2019: train 256 dates / 105,561 rows through 2018-12-31 -> 12 decisions
+  [hgb] 2020: train 309 dates / 128,676 rows through 2019-12-31 -> 12 decisions
+  [hgb] 2021: train 361 dates / 152,388 rows through 2020-12-31 -> 12 decisions
+  [hgb] 2022: train 413 dates / 177,241 rows through 2021-12-31 -> 12 decisions
+  [hgb] 2023: train 465 dates / 202,570 rows through 2022-12-31 -> 12 decisions
+  [hgb] 2024: train 517 dates / 228,047 rows through 2023-12-31 -> 12 decisions
+  [hgb] 2025: train 570 dates / 254,297 rows through 2024-12-31 -> 12 decisions
+  [hgb] 2026: train 622 dates / 280,216 rows through 2025-12-31 -> 7 decisions
+walk-forward: ridge, 10 folds, seeds (0, 1, 2)
+  [ridge] 2017: train 152 dates / 58,386 rows through 2016-12-31 -> 12 decisions
+  [ridge] 2018: train 204 dates / 81,660 rows through 2017-12-31 -> 12 decisions
+  [ridge] 2019: train 256 dates / 105,561 rows through 2018-12-31 -> 12 decisions
+  [ridge] 2020: train 309 dates / 128,676 rows through 2019-12-31 -> 12 decisions
+  [ridge] 2021: train 361 dates / 152,388 rows through 2020-12-31 -> 12 decisions
+  [ridge] 2022: train 413 dates / 177,241 rows through 2021-12-31 -> 12 decisions
+  [ridge] 2023: train 465 dates / 202,570 rows through 2022-12-31 -> 12 decisions
+  [ridge] 2024: train 517 dates / 228,047 rows through 2023-12-31 -> 12 decisions
+  [ridge] 2025: train 570 dates / 254,297 rows through 2024-12-31 -> 12 decisions
+  [ridge] 2026: train 622 dates / 280,216 rows through 2025-12-31 -> 7 decisions
+  ml_hgb           [groww ] CAGR  21.37%  Sharpe 1.033  MaxDD  -45.6%
+  ml_hgb           [stress] CAGR  20.15%  Sharpe 0.984  MaxDD  -46.2%
+  ml_ridge         [groww ] CAGR  15.94%  Sharpe 1.089  MaxDD  -31.4%
+  ml_ridge         [stress] CAGR  15.28%  Sharpe 1.050  MaxDD  -31.4%
+  control_ret126   [groww ] CAGR  18.62%  Sharpe 0.823  MaxDD  -52.1%
+  control_ret126   [stress] CAGR  18.09%  Sharpe 0.805  MaxDD  -52.2%
+  control_mom_12_1 [groww ] CAGR  24.75%  Sharpe 1.053  MaxDD  -47.0%
+  control_mom_12_1 [stress] CAGR  24.30%  Sharpe 1.037  MaxDD  -47.1%
+  ml_hgb (quarterly) CAGR  15.24%  Sharpe 0.804  turnover 3.7x
+per-seed books (the ensemble is only honest if its members agree) ...
+  seed 0: CAGR  20.47%  Sharpe 0.997
+  seed 1: CAGR  22.70%  Sharpe 1.073
+  seed 2: CAGR  18.63%  Sharpe 0.926
+diagnostics ...
+    permuting 1/38: ret_21_z
+    permuting 2/38: ret_63_z
+    permuting 3/38: ret_126_z
+    permuting 4/38: ret_252_z
+    permuting 5/38: mom_12_1_z
+    permuting 6/38: rev_5_z
+    permuting 7/38: vol_21_z
+    permuting 8/38: vol_63_z
+    permuting 9/38: rmom_63_z
+    permuting 10/38: rmom_126_z
+    permuting 11/38: rmom_252_z
+    permuting 12/38: dist_252h_z
+    permuting 13/38: ema20_rel_z
+    permuting 14/38: ema50_rel_z
+    permuting 15/38: ema200_rel_z
+    permuting 16/38: turnover_z_z
+    permuting 17/38: macd_8_24_z
+    permuting 18/38: macd_16_48_z
+    permuting 19/38: macd_32_96_z
+    permuting 20/38: ret_21_r
+    permuting 21/38: ret_63_r
+    permuting 22/38: ret_126_r
+    permuting 23/38: ret_252_r
+    permuting 24/38: mom_12_1_r
+    permuting 25/38: rev_5_r
+    permuting 26/38: vol_21_r
+    permuting 27/38: vol_63_r
+    permuting 28/38: rmom_63_r
+    permuting 29/38: rmom_126_r
+    permuting 30/38: rmom_252_r
+    permuting 31/38: dist_252h_r
+    permuting 32/38: ema20_rel_r
+    permuting 33/38: ema50_rel_r
+    permuting 34/38: ema200_rel_r
+    permuting 35/38: turnover_z_r
+    permuting 36/38: macd_8_24_r
+    permuting 37/38: macd_16_48_r
+    permuting 38/38: macd_32_96_r
+
+==============================================================================
+HGB ranker      CAGR  21.37%  Sharpe 1.033
+126d control    CAGR  18.62%  Sharpe 0.823
+mean IC (hgb) 0.0571   (control) 0.0219
+wrote /Users/mananagarwal/Desktop/consolidated momentum/backtest/ml_ranker/outputs and /Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/wf_ml_ranker  (191s)

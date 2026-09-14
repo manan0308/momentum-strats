@@ -1,0 +1,17 @@
+symbol,status,old_rows,new_rows,old_extreme,new_extreme,old_severe,new_severe,old_max,new_max,source_log
+MINDTREE,replaced,4033,3198,715,2,548,0,25.901724137931033,0.5574740517993986,price_cache_targeted_repair.csv
+TATACOFFEE,replaced,4044,3482,700,1,397,1,6.228855721393035,0.8981988257538064,price_cache_targeted_repair.csv
+HDFC,kept_old,3356,3356,1,1,0,0,0.793549244753153,0.793549244753153,price_cache_targeted_repair.csv
+PEL,replaced,2993,3900,84,0,84,0,42.61448848663286,0.4479366727225539,price_cache_targeted_repair.csv
+SREINFRA,replaced,1394,2637,482,1,480,0,81.35294117647058,0.4901185770750987,price_cache_targeted_repair.csv
+CANBK,kept_old,4046,4046,1,1,0,0,0.7899567558026652,0.7899567558026652,price_cache_targeted_repair.csv
+TDPOWERSYS,replaced,3021,3616,210,1,166,0,4.414562030306763,0.7967073470390695,price_cache_targeted_repair.csv
+JKIL,replaced,3019,4043,188,1,95,0,1.1507736595897806,0.4984726087841966,price_cache_targeted_repair.csv
+IDFCBANK,replaced,11,1719,5,0,3,0,103.14452709883103,0.4402173913043478,price_cache_targeted_repair.csv
+IDFC,kept_old,3665,3665,1,1,0,0,0.5721375398794755,0.5721375398794755,price_cache_targeted_repair.csv
+PATANJALI,kept_old,997,997,2,2,1,1,14.050475493782006,14.050475493782006,price_cache_tail_repair.csv
+SRTRANSFIN,kept_old,1564,1564,3,3,1,1,0.8106660497891347,0.8106660497891347,price_cache_tail_repair.csv
+SHRIRAMCIT,kept_old,2910,2909,0,0,0,0,0.1921557795884545,0.1921557795884545,price_cache_tail_repair.csv
+TCI,replaced,4044,4026,137,1,68,0,0.9450447669033653,0.5004076086956522,price_cache_tail_repair.csv
+M&MFIN,kept_old,4046,4046,1,1,1,1,0.8000198196412645,0.8000198196412645,price_cache_tail_repair.csv
+KKCL,kept_old,4041,4041,1,1,0,0,0.7996750489272921,0.7996750489272921,price_cache_tail_repair.csv

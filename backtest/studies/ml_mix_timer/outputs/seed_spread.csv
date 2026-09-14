@@ -1,0 +1,11 @@
+anchor,model,seed,sharpe,cagr_pct
+primary,logistic,0,1.478,23.84
+primary,histgb,0,1.474,23.43
+primary,histgb,1,1.449,23.17
+primary,histgb,2,1.481,23.51
+primary,ridge,0,1.469,23.13
+sixty_forty,logistic,0,1.463,23.9
+sixty_forty,histgb,0,1.464,23.68
+sixty_forty,histgb,1,1.432,23.36
+sixty_forty,histgb,2,1.468,23.73
+sixty_forty,ridge,0,1.465,23.71

@@ -1,0 +1,22 @@
+{
+  "artifact_contract_version": 2,
+  "beats_static_after_costs": false,
+  "cagr_pct": 22.771765363232443,
+  "code_sha256": "1be71b969a7cd36625262f9f46970a7327f1ba6c0f4c4b3db50b1395e397a3e9",
+  "data_sha256": "54ec394a01934206f792243fdfe5773418343a5995d7689af32a3ed0f460d9cb",
+  "end": "2026-07-24",
+  "max_drawdown_pct": -28.140494492146427,
+  "mode": "portfolio-walkforward",
+  "primary_model": "ridge",
+  "research_label": "fold-causal, research-selected challenger; never untouched",
+  "run_type": "study_aggregate",
+  "sharpe": 1.5521158183835506,
+  "start": "2017-01-02",
+  "static_control": {
+    "cagr_pct": 21.78813504514845,
+    "max_drawdown_pct": -25.471726288057994,
+    "sharpe": 1.5701427383099686
+  },
+  "strategy": "ml_anchored_residual_top1000_g14",
+  "universe": "top1000"
+}

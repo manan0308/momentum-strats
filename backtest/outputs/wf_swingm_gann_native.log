@@ -1,0 +1,29 @@
+loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+method gann (swing method 2) from strat_gann.py
+  eligible names/day: min 0 median 463 max 500
+  costs: flat 0.2% per side, no slippage — strategies/swing_methods/sim.py's own COST literal, so this column is comparable with out/REPORT.md
+         round trip at Rs 1 lakh = 40.0 bps
+  checking the simulator port against strategies/swing_methods/sim.py ...
+    OK: 5808 trades, total return -75.9922% both ways, max NAV gap 0.0e+00
+3 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests, objective sharpe)
+  fold 1/10 [2017-01-01..2017-12-31]: chose days3 (train sharpe 0.82) -> OOS +38.8%
+  fold 2/10 [2018-01-01..2018-12-31]: chose days3 (train sharpe 1.07) -> OOS -25.1%
+  fold 3/10 [2019-01-01..2019-12-31]: chose days3 (train sharpe 0.74) -> OOS -4.2%
+  fold 4/10 [2020-01-01..2020-12-31]: chose days3 (train sharpe 0.68) -> OOS +14.7%
+  fold 5/10 [2021-01-01..2021-12-31]: chose days3 (train sharpe 0.67) -> OOS +54.0%
+  fold 6/10 [2022-01-01..2022-12-31]: chose days3 (train sharpe 0.88) -> OOS -7.1%
+  fold 7/10 [2023-01-01..2023-12-31]: chose days3 (train sharpe 0.76) -> OOS +16.7%
+  fold 8/10 [2024-01-01..2024-12-31]: chose days3 (train sharpe 0.81) -> OOS +9.8%
+  fold 9/10 [2025-01-01..2025-12-31]: chose days3 (train sharpe 0.75) -> OOS -25.5%
+  fold 10/10 [2026-01-01..2026-07-24]: chose days4 (train sharpe 0.64) -> OOS -3.1%
+hindsight reference: best single parameter set over the whole span
+  days4: CAGR 10.654%  Sharpe 0.6152  MaxDD -44.4425%
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR 4.43%  Sharpe 0.32  MaxDD -43.5%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 7.10%  Sharpe 0.45  MaxDD -43.2%
+wrote outputs/wf_swingm_gann_native  (4s)
+
+blind trades: 1898 (198.6/yr)  win 37.93%  avg net 0.166%  avg hold 11.6 sessions  exposure 0.9708
+total 14s

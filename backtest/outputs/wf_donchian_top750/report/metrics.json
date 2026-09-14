@@ -1,0 +1,466 @@
+{
+  "run_dir": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/wf_donchian_top750",
+  "label": "donchian_allmarket_walkforward (portfolio-walkforward)",
+  "generated_at_utc": "2026-07-28T19:03:55+00:00",
+  "rolling_window": 63,
+  "capital": 1000000.0,
+  "rebalance": "Event-driven",
+  "strategy": {
+    "label": "donchian_allmarket_walkforward (portfolio-walkforward)",
+    "start": "2018-01-01",
+    "end": "2026-07-24",
+    "n_observations": 2108,
+    "years": 8.558521560574949,
+    "total_return_pct": -87.28072141103624,
+    "cagr_pct": -21.410765515869322,
+    "ann_volatility_pct": 24.33220251207909,
+    "sharpe": -0.8896409175631921,
+    "sortino": -1.096328406381371,
+    "max_drawdown_pct": -88.39084810959996,
+    "max_dd_peak": "2018-01-11",
+    "max_dd_trough": "2026-03-23",
+    "max_dd_recovery": null,
+    "max_dd_recovery_days": null,
+    "calmar": -0.24222830727137168,
+    "best_month_pct": 18.127399696562918,
+    "worst_month_pct": -19.427938990558534,
+    "positive_months_pct": 43.689320388349515,
+    "n_months": 103
+  },
+  "strategy_gross": null,
+  "benchmarks": {
+    "NIFTY500": {
+      "label": "NIFTY500",
+      "start": "2018-01-01",
+      "end": "2026-07-24",
+      "n_observations": 2108,
+      "years": 8.558521560574949,
+      "total_return_pct": 142.8671365732153,
+      "cagr_pct": 10.924502863663932,
+      "ann_volatility_pct": 16.913179617099374,
+      "sharpe": 0.7129790657746016,
+      "sortino": 0.9617494767414607,
+      "max_drawdown_pct": -38.30235109253166,
+      "max_dd_peak": "2020-01-17",
+      "max_dd_trough": "2020-03-23",
+      "max_dd_recovery": "2020-11-09",
+      "max_dd_recovery_days": 231.0,
+      "calmar": 0.28521755328471293,
+      "best_month_pct": 14.523171472469354,
+      "worst_month_pct": -24.24521305103371,
+      "positive_months_pct": 60.19417475728155,
+      "n_months": 103
+    },
+    "NIFTY_MIDCAP150": {
+      "label": "NIFTY_MIDCAP150",
+      "start": "2018-01-01",
+      "end": "2026-07-24",
+      "n_observations": 2108,
+      "years": 8.558521560574949,
+      "total_return_pct": 210.62451476151944,
+      "cagr_pct": 14.160038700495804,
+      "ann_volatility_pct": 18.303847108900246,
+      "sharpe": 0.8332757337146917,
+      "sortino": 1.106678131621096,
+      "max_drawdown_pct": -44.22524651399424,
+      "max_dd_peak": "2018-01-08",
+      "max_dd_trough": "2020-03-23",
+      "max_dd_recovery": "2020-12-01",
+      "max_dd_recovery_days": 253.0,
+      "calmar": 0.32017998353078997,
+      "best_month_pct": 14.795140653147953,
+      "worst_month_pct": -28.405831739961762,
+      "positive_months_pct": 62.13592233009708,
+      "n_months": 103
+    },
+    "NIFTY_SMALLCAP250": {
+      "label": "NIFTY_SMALLCAP250",
+      "start": "2019-01-14",
+      "end": "2026-07-24",
+      "n_observations": 1854,
+      "years": 7.523613963039014,
+      "total_return_pct": 236.10601894286586,
+      "cagr_pct": 17.4834024263546,
+      "ann_volatility_pct": 19.91113573593693,
+      "sharpe": 0.9289894441851088,
+      "sortino": 1.2165998860421294,
+      "max_drawdown_pct": -46.3143040642611,
+      "max_dd_peak": "2019-04-16",
+      "max_dd_trough": "2020-03-24",
+      "max_dd_recovery": "2020-11-27",
+      "max_dd_recovery_days": 248.0,
+      "calmar": 0.3774946591466942,
+      "best_month_pct": 17.0959761205729,
+      "worst_month_pct": -33.72869252025957,
+      "positive_months_pct": 60.43956043956044,
+      "n_months": 91
+    }
+  },
+  "costs": {
+    "breakdown_rs": null,
+    "total_rs": null,
+    "total_cost_pct": null,
+    "cost_model": "groww"
+  },
+  "monthly_returns_pct": {
+    "2018": {
+      "Jan": -8.887303035695659,
+      "Feb": -10.990435351197615,
+      "Mar": -7.267389808564895,
+      "Apr": 6.845723420435901,
+      "May": -10.28120391947801,
+      "Jun": -8.701710700457054,
+      "Jul": 3.777933181481785,
+      "Aug": 8.528150516594145,
+      "Sep": -13.631859626010211,
+      "Oct": -6.94008854772007,
+      "Nov": 1.3448552106291478,
+      "Dec": -3.7708755682631323,
+      "Year": -41.89370989572876
+    },
+    "2019": {
+      "Jan": -9.218573602671654,
+      "Feb": -3.5573729858295433,
+      "Mar": 3.122206465156041,
+      "Apr": 0.08307724512708337,
+      "May": -4.142782775562992,
+      "Jun": -4.721898094008148,
+      "Jul": -13.129318713539572,
+      "Aug": -0.38188093279031277,
+      "Sep": -2.9836555849420576,
+      "Oct": 1.988215931583892,
+      "Nov": -8.259015503618205,
+      "Dec": 5.345124199442042,
+      "Year": -31.706228589917508
+    },
+    "2020": {
+      "Jan": 1.2098351545940522,
+      "Feb": -10.713374989949786,
+      "Mar": -7.43493077891948,
+      "Apr": 0.7655774786066827,
+      "May": 3.119735453536099,
+      "Jun": 4.172585673009066,
+      "Jul": 5.422737568384406,
+      "Aug": 3.430363198659059,
+      "Sep": -7.702856774765721,
+      "Oct": 7.9059366111249085,
+      "Nov": 13.756597268275073,
+      "Dec": -9.645783514909867,
+      "Year": 1.065898470542126
+    },
+    "2021": {
+      "Jan": -9.75809372700972,
+      "Feb": 14.662457391863338,
+      "Mar": -11.4511838279864,
+      "Apr": 9.803106206965051,
+      "May": 1.9689684356441362,
+      "Jun": 2.522139818756619,
+      "Jul": 18.127399696562918,
+      "Aug": -12.27231534124369,
+      "Sep": -0.38186301013940493,
+      "Oct": -11.371703454682347,
+      "Nov": 0.11874660164499229,
+      "Dec": -6.552372404971396,
+      "Year": -9.968519351089068
+    },
+    "2022": {
+      "Jan": -6.895724656303138,
+      "Feb": -12.934108005016887,
+      "Mar": 1.8930181195911278,
+      "Apr": -2.46053848915051,
+      "May": -10.009179184930106,
+      "Jun": -6.9868294145092875,
+      "Jul": 4.829674455385402,
+      "Aug": 0.9160413080324004,
+      "Sep": -7.602648592205985,
+      "Oct": -2.2122108130823492,
+      "Nov": -0.5970115730129621,
+      "Dec": -13.100747926462585,
+      "Year": -44.32128646829002
+    },
+    "2023": {
+      "Jan": -6.750097288320999,
+      "Feb": -0.42333583803660924,
+      "Mar": -3.5034096432848827,
+      "Apr": 5.222966458562617,
+      "May": 2.4549870997546464,
+      "Jun": 8.250933296505302,
+      "Jul": 17.269103990738177,
+      "Aug": 5.819805699452796,
+      "Sep": -7.525429306907672,
+      "Oct": -9.1014717829622,
+      "Nov": 10.913003776560437,
+      "Dec": 9.836509571848095,
+      "Year": 32.87771602822092
+    },
+    "2024": {
+      "Jan": 9.385014631989218,
+      "Feb": -5.561489157491062,
+      "Mar": -11.53938201057102,
+      "Apr": -0.9836697365565805,
+      "May": 3.9223668908433096,
+      "Jun": -7.83303222802828,
+      "Jul": -5.751012442378056,
+      "Aug": -0.11230725299881117,
+      "Sep": 13.80260377808571,
+      "Oct": -19.427938990558534,
+      "Nov": -1.119818508838022,
+      "Dec": -4.325516957627428,
+      "Year": -29.22517398759159
+    },
+    "2025": {
+      "Jan": -17.492030262599258,
+      "Feb": -6.939628639344642,
+      "Mar": 4.363334942085895,
+      "Apr": -10.047647005775884,
+      "May": 8.32244161122182,
+      "Jun": 1.0772913408654494,
+      "Jul": 1.7023404887323013,
+      "Aug": -2.649382314702975,
+      "Sep": 3.676996298241919,
+      "Oct": 3.9529162272290197,
+      "Nov": -1.329134167052648,
+      "Dec": 2.1627836144546997,
+      "Year": -15.108619952375879
+    },
+    "2026": {
+      "Jan": -12.647181904694804,
+      "Feb": 1.308417000293649,
+      "Mar": -14.530947344604183,
+      "Apr": 13.520045272935688,
+      "May": 2.7662706601217835,
+      "Jun": -5.12450090061879,
+      "Jul": -5.339916182606275,
+      "Aug": null,
+      "Sep": null,
+      "Oct": null,
+      "Nov": null,
+      "Dec": null,
+      "Year": -20.75434666745206
+    }
+  },
+  "trade_stats": null,
+  "summary_json": {
+    "strategy": "donchian_allmarket_walkforward",
+    "mode": "portfolio-walkforward",
+    "start": "2018-01-01",
+    "end": "2026-07-24",
+    "universe": "all_market_top750(top500+501_750);turnover>=1cr/63d",
+    "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/db/all_market_adjusted.parquet",
+    "cost_model": "groww",
+    "cost_bps": 10.0,
+    "slippage_bps": 5.0,
+    "capital": 1000000.0,
+    "rebalance": "event",
+    "n_trades": null,
+    "win_rate_pct": null,
+    "profit_factor": null,
+    "exposure_avg": null,
+    "n_folds": 9,
+    "grid": "lookback=20,55;trend_ma=100,200;target_r=2,3",
+    "select_by": "sharpe",
+    "train_start": "2016-01-01",
+    "first_test_start": "2018-01-01",
+    "test_months": 12,
+    "glitch_filter": false,
+    "n_glitch_dropped": 0,
+    "chosen_params_by_fold": [
+      {
+        "fold": 1,
+        "test_start": "2018-01-01",
+        "lookback": 55,
+        "trend_ma": 100,
+        "target_r": 2.0
+      },
+      {
+        "fold": 2,
+        "test_start": "2019-01-01",
+        "lookback": 55,
+        "trend_ma": 100,
+        "target_r": 3.0
+      },
+      {
+        "fold": 3,
+        "test_start": "2020-01-01",
+        "lookback": 55,
+        "trend_ma": 100,
+        "target_r": 3.0
+      },
+      {
+        "fold": 4,
+        "test_start": "2021-01-01",
+        "lookback": 20,
+        "trend_ma": 100,
+        "target_r": 3.0
+      },
+      {
+        "fold": 5,
+        "test_start": "2022-01-01",
+        "lookback": 55,
+        "trend_ma": 200,
+        "target_r": 3.0
+      },
+      {
+        "fold": 6,
+        "test_start": "2023-01-01",
+        "lookback": 20,
+        "trend_ma": 100,
+        "target_r": 2.0
+      },
+      {
+        "fold": 7,
+        "test_start": "2024-01-01",
+        "lookback": 20,
+        "trend_ma": 100,
+        "target_r": 2.0
+      },
+      {
+        "fold": 8,
+        "test_start": "2025-01-01",
+        "lookback": 20,
+        "trend_ma": 100,
+        "target_r": 2.0
+      },
+      {
+        "fold": 9,
+        "test_start": "2026-01-01",
+        "lookback": 20,
+        "trend_ma": 100,
+        "target_r": 2.0
+      }
+    ],
+    "param_stability": {
+      "distinct_combos_chosen": 5,
+      "lookback_values": [
+        20,
+        55
+      ],
+      "trend_ma_values": [
+        100,
+        200
+      ],
+      "target_r_values": [
+        2.0,
+        3.0
+      ]
+    },
+    "oos_fold_returns_pct": [
+      -41.89,
+      -31.71,
+      1.07,
+      -9.97,
+      -44.32,
+      32.88,
+      -29.23,
+      -15.11,
+      -20.75
+    ],
+    "oos_fold_hit_rate_pct": 22.2,
+    "cagr_pct": -21.4108,
+    "sharpe": -0.8896,
+    "sortino": -1.0963,
+    "max_drawdown_pct": -88.3908,
+    "calmar": -0.2422,
+    "subslice": {
+      "start": "2020-07-01",
+      "end": "2026-07-24",
+      "cagr_pct": -15.8305,
+      "sharpe": -0.5375,
+      "sortino": -0.6649,
+      "max_drawdown_pct": -76.4968,
+      "calmar": -0.2069
+    },
+    "full_period_reference": {
+      "note": "in-sample: parameters picked with full knowledge of the whole period",
+      "params": {
+        "lookback": 20,
+        "trend_ma": 100,
+        "target_r": 3.0
+      },
+      "start": "2016-01-01",
+      "end": "2026-07-24",
+      "cagr_pct": -7.0351,
+      "sharpe": -0.1722,
+      "sortino": -0.2183,
+      "max_drawdown_pct": -74.1971,
+      "calmar": -0.0948
+    },
+    "family": "donchian",
+    "universe_name": "top750",
+    "universe_bands": [
+      "top500",
+      "501_750"
+    ],
+    "eligible_names_median_by_year": {
+      "2016": 685,
+      "2017": 745,
+      "2018": 743,
+      "2019": 646,
+      "2020": 704,
+      "2021": 748,
+      "2022": 747,
+      "2023": 747,
+      "2024": 745,
+      "2025": 746,
+      "2026": 745
+    },
+    "band_median_turnover_cr_by_year": {
+      "2016": {
+        "top500": 8.59,
+        "501_750": 0.84
+      },
+      "2017": {
+        "top500": 16.06,
+        "501_750": 1.66
+      },
+      "2018": {
+        "top500": 16.7,
+        "501_750": 1.33
+      },
+      "2019": {
+        "top500": 10.54,
+        "501_750": 0.68
+      },
+      "2020": {
+        "top500": 15.85,
+        "501_750": 1.16
+      },
+      "2021": {
+        "top500": 34.02,
+        "501_750": 4.07
+      },
+      "2022": {
+        "top500": 34.34,
+        "501_750": 4.32
+      },
+      "2023": {
+        "top500": 49.36,
+        "501_750": 7.09
+      },
+      "2024": {
+        "top500": 88.06,
+        "501_750": 13.32
+      },
+      "2025": {
+        "top500": 74.14,
+        "501_750": 12.09
+      },
+      "2026": {
+        "top500": 101.62,
+        "501_750": 15.65
+      }
+    },
+    "mode_note": "event-driven replay, not a rebalanced book: entries at t+1, stop/target/time exits, 10 concurrent slots",
+    "slots": 10,
+    "signals_built": {
+      "d20_ma100": 54422,
+      "d20_ma200": 47282,
+      "d55_ma100": 37904,
+      "d55_ma200": 33578
+    },
+    "cache": {
+      "signal_lists_built": 4,
+      "reused": 85
+    }
+  }
+}

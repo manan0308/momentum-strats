@@ -1,0 +1,51 @@
+{
+  "artifact_contract_version": 2,
+  "artifacts": [
+    {
+      "path": "benchmark_curve.csv",
+      "sha256": "2c1d74b9904e1e159a43f7b4c669ad5c4b8df8e41f3f1750aa664c2c354f3df7",
+      "size_bytes": 193904
+    },
+    {
+      "path": "candidates.csv",
+      "sha256": "9c8079683461dd926b573e61ada652eb842439616a51025dd0b59879904cbb2d",
+      "size_bytes": 306138
+    },
+    {
+      "path": "config.json",
+      "sha256": "ddbb174f203bf52f8e96044bd81ba8535dc2d52fe4f3ee9694954c665ba8cf2e",
+      "size_bytes": 21385
+    },
+    {
+      "path": "equity_curve.csv",
+      "sha256": "92c71118d44a600099b9b455548a9f144c4d71040c8983b86e593ba447c71cf2",
+      "size_bytes": 194422
+    },
+    {
+      "path": "folds.csv",
+      "sha256": "9bc20d4d8605699401397f70dea0912e9dccb4b33c5720deae8a93cb0e5345de",
+      "size_bytes": 3030
+    },
+    {
+      "path": "full_period_reference_curve.csv",
+      "sha256": "25103adf518e290422c3f8c3a49ffa08322ad51592d0544d2f21797ee1322179",
+      "size_bytes": 194374
+    },
+    {
+      "path": "signal_quality.json",
+      "sha256": "a0b2df66b0912e012ae2c0cb7badbddb205f76f406c137eb360adb8bfeab116d",
+      "size_bytes": 11462
+    },
+    {
+      "path": "summary.json",
+      "sha256": "9208a9062f2fb8340ae210f16ed981a7377f854a28de1a487d5bd4bb56cd927d",
+      "size_bytes": 15018
+    }
+  ],
+  "contract": "consolidated-momentum.run-artifacts",
+  "metadata": {
+    "publication": "dedicated-dispatcher"
+  },
+  "producer": "strategies/weinstein_stage2_swing/strategy.py",
+  "run_type": "walkforward"
+}

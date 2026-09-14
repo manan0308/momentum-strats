@@ -1,0 +1,77 @@
+symbol,date,ret_pct,implied_factor,flagged_clean,in_membership_window,verdict,note
+ABFRL,2025-05-22,-66.6,3.091,True,True,CONFIRMED,ratio step 2.7443 at 2025-05-22 (2.7443 -> 1); implied was 3.091
+ABIRLANUVO,2016-01-20,-57.3,2.489,True,False,UNREACHABLE,no equities_csv counterpart (delisted or merged); cannot be verified or patched
+ADANIENT,2015-06-03,-82.8,7.785,True,False,REFUTED,"equities_csv shows the same move: real price action, not a missed adjustment"
+AFFLE,2021-10-07,-79.0,4.629,False,True,CONFIRMED,ratio step 5 at 2021-10-07 (5 -> 1); implied was 4.629
+AJANTPHARM,2012-08-09,-48.5,1.905,False,False,CONFIRMED,ratio step 1.99999 at 2012-08-09 (11.2498 -> 5.62492); implied was 1.905
+AJANTPHARM,2015-03-20,-63.1,2.527,True,True,CONFIRMED,ratio step 2.5 at 2015-03-20 (3.74998 -> 1.49999); implied was 2.527
+ALEMBICLTD,2011-04-11,-64.6,3.193,False,False,REFUTED,"equities_csv shows the same move: real price action, not a missed adjustment"
+ALKYLAMINE,2014-09-08,-51.4,1.725,True,False,CONFIRMED,ratio step 2 at 2014-09-08 (5 -> 2.5); implied was 1.725
+ALKYLAMINE,2021-05-11,-56.0,2.268,False,True,CONFIRMED,ratio step 2.5 at 2021-05-11 (2.5 -> 1); implied was 2.268
+ALLCARGO,2011-01-03,-68.1,3.371,False,False,REFUTED,"equities_csv shows the same move: real price action, not a missed adjustment"
+ANANDRATHI,2025-03-05,-53.3,2.313,False,True,CONFIRMED,ratio step 2.00001 at 2025-03-05 (4 -> 1.99999); implied was 2.313
+ANANTRAJ,2020-10-20,-46.2,1.603,False,False,CONFIRMED,ratio step 1.95003 at 2020-10-20 (1.95003 -> 1); implied was 1.603
+APLAPOLLO,2020-12-15,-79.5,4.751,False,True,CONFIRMED,ratio step 5.00004 at 2020-12-15 (10.0001 -> 2); implied was 4.751
+APLAPOLLO,2021-09-16,-48.6,2.0,True,True,CONFIRMED,ratio step 2 at 2021-09-16 (2 -> 1); implied was 2.0
+ASHOKLEY,2011-08-02,-49.7,2.046,True,False,CONFIRMED,ratio step 2.00079 at 2011-08-02 (4 -> 1.99921); implied was 2.046
+ASHOKLEY,2025-07-16,-50.3,2.024,True,True,CONFIRMED,ratio step 1.99996 at 2025-07-16 (1.99996 -> 1); implied was 2.024
+ASTRAL,2010-09-15,-47.7,1.789,False,False,CONFIRMED,ratio step 2.00039 at 2010-09-15 (22.2251 -> 11.1104); implied was 1.789
+ASTRAL,2013-09-05,-55.7,2.39,False,False,CONFIRMED,ratio step 2.50007 at 2013-09-05 (11.1114 -> 4.44444); implied was 2.39
+ASTRAL,2014-09-25,-52.4,2.122,False,True,CONFIRMED,ratio step 1.99999 at 2014-09-25 (4.44443 -> 2.22222); implied was 2.122
+AUROPHARMA,2011-02-10,-79.2,5.092,True,False,CONFIRMED,ratio step 5 at 2011-02-10 (10 -> 2); implied was 5.092
+AUROPHARMA,2015-07-20,-49.1,1.94,True,True,CONFIRMED,ratio step 2 at 2015-07-20 (2 -> 1); implied was 1.94
+AXISBANK,2014-07-28,-80.1,5.131,True,True,CONFIRMED,ratio step 5 at 2014-07-28 (5 -> 1); implied was 5.131
+BAJAJFINSV,2022-09-13,-89.6,9.67,True,True,CONFIRMED,ratio step 10 at 2022-09-13 (10 -> 1); implied was 9.67
+BCG,2025-07-14,102.0,1.788,False,False,REFUTED,"equities_csv shows the same move: real price action, not a missed adjustment"
+BEML,2011-01-03,-50.2,2.052,True,False,REFUTED,"equities_csv shows the same move: real price action, not a missed adjustment"
+BRITANNIA,2010-09-08,-77.3,4.702,False,False,CONFIRMED,ratio step 5 at 2010-09-08 (10 -> 2); implied was 4.702
+BRITANNIA,2018-11-29,-49.1,1.951,True,True,CONFIRMED,ratio step 2 at 2018-11-29 (2 -> 1); implied was 1.951
+BSOFT,2014-02-07,63.2,1.701,True,False,REFUTED,"equities_csv shows the same move: real price action, not a missed adjustment"
+CANBK,2024-05-15,-79.0,4.963,True,True,CONFIRMED,ratio step 5 at 2024-05-15 (5 -> 1); implied was 4.963
+CCAVENUE,2018-09-28,-70.8,3.847,True,True,REFUTED,"equities_csv shows the same move: real price action, not a missed adjustment"
+CENTURYTEX,2019-10-11,-55.4,2.266,False,False,CONFIRMED,ratio step 2.29456 at 2019-10-11 (2.29456 -> 1); implied was 2.266
+COFFEEDAY,2021-04-26,75.0,1.731,True,False,REFUTED,"equities_csv shows the same move: real price action, not a missed adjustment"
+CORPBANK,2015-01-22,-80.9,4.97,True,True,UNREACHABLE,no equities_csv counterpart (delisted or merged); cannot be verified or patched
+DHFL,2015-09-09,-48.6,2.013,True,True,UNREACHABLE,no equities_csv counterpart (delisted or merged); cannot be verified or patched
+DHFL,2018-09-25,-55.1,2.917,True,True,UNREACHABLE,no equities_csv counterpart (delisted or merged); cannot be verified or patched
+DHFL,2019-10-24,-52.4,2.436,True,True,UNREACHABLE,no equities_csv counterpart (delisted or merged); cannot be verified or patched
+DISHMAN,2016-05-02,-50.1,2.158,False,True,UNREACHABLE,no equities_csv counterpart (delisted or merged); cannot be verified or patched
+GRUH,2014-06-09,-49.0,1.767,False,True,UNREACHABLE,no equities_csv counterpart (delisted or merged); cannot be verified or patched
+GRUH,2018-06-06,-47.7,2.014,True,True,UNREACHABLE,no equities_csv counterpart (delisted or merged); cannot be verified or patched
+HDFC,2010-08-18,-79.4,4.831,True,False,UNREACHABLE,no equities_csv counterpart (delisted or merged); cannot be verified or patched
+IDFC,2015-10-01,-57.2,2.252,False,False,UNREACHABLE,no equities_csv counterpart (delisted or merged); cannot be verified or patched
+IDFCBANK,2020-03-20,-44.0,1.891,False,False,REFUTED,"equities_csv shows the same move: real price action, not a missed adjustment"
+INFIBEAM,2018-09-28,-70.8,3.847,True,True,REFUTED,"equities_csv shows the same move: real price action, not a missed adjustment"
+JETAIRWAYS,2019-06-18,-40.8,1.748,False,True,UNREACHABLE,no equities_csv counterpart (delisted or merged); cannot be verified or patched
+JKIL,2015-12-10,-49.8,2.082,False,True,CONFIRMED,ratio step 1.99999 at 2015-12-10 (1.99999 -> 1); implied was 2.082
+JMTAUTOLTD,2016-09-21,-45.5,1.701,True,True,UNREACHABLE,no equities_csv counterpart (delisted or merged); cannot be verified or patched
+JSL,2015-11-19,-60.9,2.294,False,False,REFUTED,"equities_csv shows the same move: real price action, not a missed adjustment"
+KKCL,2021-12-16,-80.0,5.33,False,False,CONFIRMED,ratio step 5 at 2021-12-16 (5 -> 1); implied was 5.33
+M&MFIN,2013-02-15,-80.0,5.179,True,False,CONFIRMED,ratio step 5.00008 at 2013-02-15 (8.42849 -> 1.68567); implied was 5.179
+MANPASAND,2017-09-27,-51.8,2.058,True,True,UNREACHABLE,no equities_csv counterpart (delisted or merged); cannot be verified or patched
+MASTEK,2015-06-12,-66.0,2.913,True,False,REFUTED,"equities_csv shows the same move: real price action, not a missed adjustment"
+MINDAIND,2018-07-11,-66.4,3.021,True,True,CONFIRMED,ratio step 3.00005 at 2018-07-11 (6.00002 -> 1.99998); implied was 3.021
+MINDAIND,2022-07-07,-48.8,1.798,False,True,CONFIRMED,ratio step 2 at 2022-07-07 (2 -> 1); implied was 1.798
+MINDTREE,2014-06-03,-48.9,1.733,True,True,UNREACHABLE,no equities_csv counterpart (delisted or merged); cannot be verified or patched
+MINDTREE,2016-03-09,-55.7,2.184,False,True,UNREACHABLE,no equities_csv counterpart (delisted or merged); cannot be verified or patched
+NBVENTURES,2016-09-01,-52.2,2.12,False,False,UNREACHABLE,no equities_csv counterpart (delisted or merged); cannot be verified or patched
+PATANJALI,2020-06-16,1405.0,24.493,False,False,REFUTED,"equities_csv shows the same move: real price action, not a missed adjustment"
+PATANJALI,2025-09-11,-66.8,2.999,True,True,CONFIRMED,ratio step 3.00003 at 2025-09-11 (3.00003 -> 1); implied was 2.999
+PEL,2022-08-30,-44.8,1.909,False,False,UNREACHABLE,no equities_csv counterpart (delisted or merged); cannot be verified or patched
+SHRENUJ,2014-07-15,-46.4,2.018,True,True,UNREACHABLE,no equities_csv counterpart (delisted or merged); cannot be verified or patched
+SREINFRA,2011-02-10,-44.0,1.887,False,False,UNREACHABLE,no equities_csv counterpart (delisted or merged); cannot be verified or patched
+SREINFRA,2021-10-12,-49.0,2.559,True,False,UNREACHABLE,no equities_csv counterpart (delisted or merged); cannot be verified or patched
+SRTRANSFIN,2020-03-26,-45.5,1.757,False,True,REFUTED,"equities_csv shows the same move: real price action, not a missed adjustment"
+SRTRANSFIN,2025-01-10,-81.1,5.534,False,False,CONFIRMED,ratio step 5 at 2025-01-10 (5 -> 1); implied was 5.534
+STAR,2013-12-19,-57.6,2.414,True,False,REFUTED,"equities_csv shows the same move: real price action, not a missed adjustment"
+SUNDARMFIN,2012-12-13,-51.8,2.011,True,False,CONFIRMED,ratio step 3.99994 at 2012-12-13 (3.99994 -> 1); implied was 2.011
+SUVEN,2020-01-21,-94.7,15.158,False,False,REFUTED,"equities_csv shows the same move: real price action, not a missed adjustment"
+TATACHEM,2020-03-04,-56.5,2.717,False,False,REFUTED,"equities_csv shows the same move: real price action, not a missed adjustment"
+TATACOFFEE,2015-01-23,-89.8,10.148,True,True,UNREACHABLE,no equities_csv counterpart (delisted or merged); cannot be verified or patched
+TATAMOTORS,2025-10-14,-40.2,1.695,True,True,CONFIRMED,ratio step 1.65188 at 2025-10-14 (1.65188 -> 1); implied was 1.695
+TCI,2016-09-12,-50.0,1.769,False,False,CONFIRMED,ratio step 1.83998 at 2016-09-12 (1.83998 -> 1); implied was 1.769
+TDPOWERSYS,2022-10-31,-79.7,5.502,False,False,CONFIRMED,ratio step 5 at 2022-10-31 (5 -> 1); implied was 5.502
+TECHNO,2016-09-06,-49.0,1.98,True,True,UNREACHABLE,no equities_csv counterpart (delisted or merged); cannot be verified or patched
+THOMASCOOK,2019-12-19,-53.5,2.213,False,False,REFUTED,"equities_csv shows the same move: real price action, not a missed adjustment"
+TMPV,2011-01-03,-39.5,1.774,False,False,REFUTED,"equities_csv shows the same move: real price action, not a missed adjustment"
+TRIVENI,2011-05-03,-60.0,2.583,True,False,REFUTED,"equities_csv shows the same move: real price action, not a missed adjustment"

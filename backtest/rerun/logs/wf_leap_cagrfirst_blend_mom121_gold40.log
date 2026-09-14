@@ -1,0 +1,37 @@
+# wf_leap_cagrfirst_blend_mom121_gold40
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest
+# argv: python3 combine/combine.py --component EQUITY:outputs/wf_leap_cagrfirst_mom121_fixed_rerun3/equity_curve.csv:0.6 --component GOLD:../data/overlays/GOLDBEES.csv:0.4 --rebalance monthly --cost-bps 10 --out outputs/wf_leap_cagrfirst_blend_mom121_gold40_rerun3
+# started: 2026-08-02T05:03:50+00:00
+
+Blend: combine:EQUITY@0.6+GOLD@0.4
+Window: 2017-01-02 .. 2026-07-24  (2369 sessions, rebalance=monthly, cost=10.0bps)
+
+  CAGR                22.54%
+  Total return       597.36%
+  Sharpe               1.43
+  Sortino              1.99
+  Max drawdown       -26.94%
+  Calmar               0.84
+  Ann vol             15.33%
+  Rebalances            114
+  Total cost           0.36% of NAV (per-day normalised)
+
+Standalone components over the same window:
+  EQUITY       weight 60.0%  CAGR   24.12%  Sharpe  1.07  MaxDD  -47.12%
+  GOLD         weight 40.0%  CAGR   17.34%  Sharpe  1.10  MaxDD  -24.44%
+
+Attribution (contribution to return, %):
+period  EQUITY_contrib_pct  GOLD_contrib_pct  cost_pct  total_return_pct
+  2017               34.38              1.10     -0.03             35.45
+  2018              -14.87              2.56     -0.04            -12.35
+  2019                6.64              9.13     -0.03             15.74
+  2020               19.44              9.54     -0.05             28.93
+  2021               52.15             -1.50     -0.05             50.61
+  2022               -3.35              4.93     -0.04              1.54
+  2023               41.13              6.38     -0.05             47.46
+  2024                8.82              7.84     -0.04             16.62
+  2025               10.33             25.73     -0.05             36.02
+  2026                6.98              3.09     -0.03             10.04
+   ALL              371.30            227.11     -1.05            597.36
+
+Wrote outputs/wf_leap_cagrfirst_blend_mom121_gold40_rerun3/: equity_curve.csv summary.json config.json components.csv attribution.csv yearly_returns.csv

@@ -1,0 +1,28 @@
+# wf_mlive_winner_trail
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest
+# argv: python3 wf_mlive_variants.py --rule winner_trail --out outputs/wf_mlive_winner_trail_rerun3
+# started: 2026-08-02T03:53:58+00:00
+
+rule winner_trail: 14 combos -> ['g0_c0_k25_m7_b10', 'g0_c0_k999_m7_b10', 'g10_c1_k25_m7_b10', 'g10_c1_k999_m7_b10', 'g10_c2_k25_m7_b10', 'g10_c2_k999_m7_b10', 'g25_c1_k25_m7_b10', 'g25_c1_k999_m7_b10', 'g25_c2_k25_m7_b10', 'g25_c2_k999_m7_b10', 'g40_c1_k25_m7_b10', 'g40_c1_k999_m7_b10', 'g40_c2_k25_m7_b10', 'g40_c2_k999_m7_b10']
+loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+  verified against wf_rotate3::rotate3_score on 6 sampled dates
+14 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests, objective sharpe)
+  fold 1/10 [2017-01-01..2017-12-31]: chose g10_c1_k25_m7_b10 (train sharpe 1.97) -> OOS +28.8%
+  fold 2/10 [2018-01-01..2018-12-31]: chose g10_c1_k25_m7_b10 (train sharpe 2.05) -> OOS -12.4%
+  fold 3/10 [2019-01-01..2019-12-31]: chose g10_c1_k25_m7_b10 (train sharpe 1.54) -> OOS +10.3%
+  fold 4/10 [2020-01-01..2020-12-31]: chose g10_c2_k25_m7_b10 (train sharpe 1.53) -> OOS +48.0%
+  fold 5/10 [2021-01-01..2021-12-31]: chose g25_c1_k25_m7_b10 (train sharpe 1.49) -> OOS +50.0%
+  fold 6/10 [2022-01-01..2022-12-31]: chose g10_c1_k999_m7_b10 (train sharpe 1.64) -> OOS +0.1%
+  fold 7/10 [2023-01-01..2023-12-31]: chose g25_c1_k25_m7_b10 (train sharpe 1.52) -> OOS +52.3%
+  fold 8/10 [2024-01-01..2024-12-31]: chose g25_c1_k25_m7_b10 (train sharpe 1.59) -> OOS +7.0%
+  fold 9/10 [2025-01-01..2025-12-31]: chose g25_c1_k25_m7_b10 (train sharpe 1.51) -> OOS +4.8%
+  fold 10/10 [2026-01-01..2026-07-24]: chose g25_c1_k25_m7_b10 (train sharpe 1.35) -> OOS +2.2%
+hindsight reference: best single parameter set over the whole span
+  g25_c1_k25_m7_b10: CAGR 27.9275%  Sharpe 1.2671  MaxDD -41.3928%
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR 17.91%  Sharpe 0.92  MaxDD -34.8%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 25.66%  Sharpe 1.24  MaxDD -24.2%
+wrote outputs/wf_mlive_winner_trail_rerun3  (89s)
+cache: 151 cross-sections computed, 14678 reused

@@ -1,0 +1,514 @@
+{
+  "artifact_contract_version": 2,
+  "band_median_turnover_cr_by_year": {
+    "2007": {
+      "top500": 3.65
+    },
+    "2008": {
+      "top500": 2.14
+    },
+    "2009": {
+      "top500": 3.58
+    },
+    "2010": {
+      "top500": 6.17
+    },
+    "2011": {
+      "top500": 4.11
+    },
+    "2012": {
+      "top500": 3.76
+    },
+    "2013": {
+      "top500": 2.55
+    },
+    "2014": {
+      "top500": 6.19
+    },
+    "2015": {
+      "top500": 7.69
+    },
+    "2016": {
+      "top500": 7.32
+    },
+    "2017": {
+      "top500": 16.06
+    },
+    "2018": {
+      "top500": 16.7
+    },
+    "2019": {
+      "top500": 10.54
+    },
+    "2020": {
+      "top500": 15.85
+    },
+    "2021": {
+      "top500": 34.02
+    },
+    "2022": {
+      "top500": 34.34
+    },
+    "2023": {
+      "top500": 49.36
+    },
+    "2024": {
+      "top500": 88.16
+    },
+    "2025": {
+      "top500": 74.14
+    },
+    "2026": {
+      "top500": 105.63
+    }
+  },
+  "benchmark": null,
+  "cagr_pct": 20.4612,
+  "calmar": 0.4764,
+  "capital": 1000000.0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "gold_w": 0.0,
+      "test_start": "2012-01-02",
+      "top_n": 25,
+      "vol_split": "tercile"
+    },
+    {
+      "fold": 2,
+      "gold_w": 0.0,
+      "test_start": "2013-01-02",
+      "top_n": 25,
+      "vol_split": "tercile"
+    },
+    {
+      "fold": 3,
+      "gold_w": 0.0,
+      "test_start": "2014-01-02",
+      "top_n": 25,
+      "vol_split": "tercile"
+    },
+    {
+      "fold": 4,
+      "gold_w": 0.0,
+      "test_start": "2015-01-02",
+      "top_n": 25,
+      "vol_split": "median"
+    },
+    {
+      "fold": 5,
+      "gold_w": 0.0,
+      "test_start": "2016-01-02",
+      "top_n": 25,
+      "vol_split": "tercile"
+    },
+    {
+      "fold": 6,
+      "gold_w": 0.0,
+      "test_start": "2017-01-02",
+      "top_n": 25,
+      "vol_split": "tercile"
+    },
+    {
+      "fold": 7,
+      "gold_w": 0.0,
+      "test_start": "2018-01-02",
+      "top_n": 25,
+      "vol_split": "median"
+    },
+    {
+      "fold": 8,
+      "gold_w": 0.0,
+      "test_start": "2019-01-02",
+      "top_n": 25,
+      "vol_split": "tercile"
+    },
+    {
+      "fold": 9,
+      "gold_w": 0.0,
+      "test_start": "2020-01-02",
+      "top_n": 25,
+      "vol_split": "median"
+    },
+    {
+      "fold": 10,
+      "gold_w": 0.0,
+      "test_start": "2021-01-02",
+      "top_n": 25,
+      "vol_split": "median"
+    },
+    {
+      "fold": 11,
+      "gold_w": 0.0,
+      "test_start": "2022-01-02",
+      "top_n": 15,
+      "vol_split": "median"
+    },
+    {
+      "fold": 12,
+      "gold_w": 0.0,
+      "test_start": "2023-01-02",
+      "top_n": 15,
+      "vol_split": "median"
+    },
+    {
+      "fold": 13,
+      "gold_w": 0.0,
+      "test_start": "2024-01-02",
+      "top_n": 15,
+      "vol_split": "median"
+    },
+    {
+      "fold": 14,
+      "gold_w": 0.0,
+      "test_start": "2025-01-02",
+      "top_n": 15,
+      "vol_split": "median"
+    },
+    {
+      "fold": 15,
+      "gold_w": 0.2,
+      "test_start": "2026-01-02",
+      "top_n": 15,
+      "vol_split": "median"
+    }
+  ],
+  "cost_bps": 10.0,
+  "cost_model": "groww",
+  "data_generation_id": "20260812T115652.406683Z-cc4c723088b1",
+  "data_generation_legacy": false,
+  "data_manifest_sha256": "20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+  "data_posture": "canonical",
+  "eligible_names_median_by_year": {
+    "2007": 282,
+    "2008": 291,
+    "2009": 348,
+    "2010": 445,
+    "2011": 362,
+    "2012": 341,
+    "2013": 301,
+    "2014": 490,
+    "2015": 482,
+    "2016": 471,
+    "2017": 474,
+    "2018": 473,
+    "2019": 482,
+    "2020": 482,
+    "2021": 470,
+    "2022": 466,
+    "2023": 475,
+    "2024": 474,
+    "2025": 459,
+    "2026": 462
+  },
+  "end": "2026-07-24",
+  "execution_claim": "continuous-live",
+  "exposure_avg": null,
+  "extra_frame_alignment": {
+    "GOLDBEES": {
+      "aligned_bars": 3351,
+      "alignment_rule": "external price observations not on the equity session grid are dropped; the next common-session close preserves cumulative price return",
+      "off_grid_bars_dropped": 7,
+      "off_grid_dates": [
+        "2013-05-11",
+        "2014-03-22",
+        "2015-02-28",
+        "2020-02-01",
+        "2024-03-02",
+        "2025-02-01",
+        "2026-02-01"
+      ],
+      "off_grid_first_date": "2013-05-11",
+      "off_grid_last_date": "2026-02-01",
+      "source_bars": 3358
+    }
+  },
+  "feature_dates_computed": 235,
+  "first_test_start": "2012-01-02",
+  "full_period_reference": null,
+  "glitch_filter": false,
+  "glitch_filter_mode": "off",
+  "gold_symbol": "GOLDBEES",
+  "gold_tradable_from": "2013-01-28",
+  "grid": "top_n=8,15,25;vol_split=median,tercile;gold_w=0.0,0.2,0.3,0.4,0.5,0.6",
+  "max_drawdown_pct": -42.9537,
+  "mode": "portfolio-walkforward",
+  "n_complete_folds": 14,
+  "n_folds": 15,
+  "n_glitch_dropped": 0,
+  "n_glitch_quarantined": 0,
+  "n_joint_combos": 36,
+  "n_partial_folds": 1,
+  "n_trades": null,
+  "oos_complete_fold_hit_rate_pct": 92.9,
+  "oos_execution": "continuous-live",
+  "oos_fold_hit_rate_pct": 92.9,
+  "oos_fold_returns_pct": [
+    22.55,
+    9.46,
+    54.73,
+    17.57,
+    1.13,
+    42.59,
+    -11.7,
+    4.4,
+    18.96,
+    52.51,
+    3.62,
+    64.65,
+    46.67,
+    4.96,
+    -2.78
+  ],
+  "oos_normalization": {
+    "first_visible_seed_normalized_nav_before_anchor": 0.9977264304347828,
+    "hidden_seed_date": "2011-12-30",
+    "hidden_seed_nav_raw": 1.0,
+    "initial_purchase_cost_treatment": "first visible row is anchored at 1.0; subsequent seed-normalized levels therefore charge first-fill friction in the first published return and retain it in first-fold and total performance",
+    "method": "divide entire seeded curve by hidden prior-session NAV",
+    "published_first_nav": 1.0,
+    "seed_row_published": false
+  },
+  "param_stability": {
+    "distinct_combos_chosen": 3,
+    "gold_w_values": [
+      0.0
+    ],
+    "n_complete_folds": 14,
+    "n_partial_folds_excluded": 1,
+    "top_n_values": [
+      15,
+      25
+    ],
+    "vol_split_values": [
+      "median",
+      "tercile"
+    ]
+  },
+  "price_source": "/__modal/volumes/vo-kGcVZaQsUdpUpqqxgLGvX9/data/db/generations/20260812T115652.406683Z-cc4c723088b1/all_market_adjusted.parquet",
+  "profit_factor": null,
+  "provenance": {
+    "argv": [
+      "--train-start",
+      "2007-01-31",
+      "--first-test-start",
+      "2012-01-02",
+      "--end",
+      "2026-07-24",
+      "--out",
+      "backtest/outputs/canonical_g16_champion_nested_parallel_top500_wf_2012_2026",
+      "--candidate-workers",
+      "6",
+      "--no-full-reference"
+    ],
+    "code": {
+      "aggregate_sha256": "e7579b2c33cdcf4704f502215e802deb0a44e0f504db44e5fc22b09d68675b66",
+      "inputs": {
+        "code_00": {
+          "bytes": 30076,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/all_market_data.py",
+          "sha256": "8f19b49f9d2a7cf009430b6c86fd84381981af9f6e4ce1139f93cac895aec948"
+        },
+        "code_01": {
+          "bytes": 29698,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/artifact_contract.py",
+          "sha256": "6ac2789b6ab535cc5fc9bd4f6d454e612192977cd46406f00c68e341fb5fea1e"
+        },
+        "code_02": {
+          "bytes": 2615,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/canonical_data.py",
+          "sha256": "e746bddc37c5f6fa2c0495cb6caa4c8a14a609c3a24efd8d64525711abb45ba5"
+        },
+        "code_03": {
+          "bytes": 7536,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/costs.py",
+          "sha256": "ee8c0a92419cc8ef12f1b3a39d25e3cb3713f688ae275aa71ab4ceddac116461"
+        },
+        "code_04": {
+          "bytes": 48625,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/data_api.py",
+          "sha256": "f7711364fd360d87eaf81ab279a64fd5636ee36541cd1242dc6a4adf52835d42"
+        },
+        "code_05": {
+          "bytes": 26259,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/data_sources.py",
+          "sha256": "fa0abe3b5d6da1ec0d729a4b8a2fe618dd113e30d0094204a32a51b5efa5616d"
+        },
+        "code_06": {
+          "bytes": 115196,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/engine.py",
+          "sha256": "462022239cb274bcd86ff999a61228789ba6f85a33b3aa5ab1e8e936b3664bd6"
+        },
+        "code_07": {
+          "bytes": 10709,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/metrics_contract.py",
+          "sha256": "664f627a915e5e33c195f42be1b197e660abceba85dc18beadae99fdc1a5096e"
+        },
+        "code_08": {
+          "bytes": 879,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/pipeline/__init__.py",
+          "sha256": "7205636db1bd6be5ffcf2205f38f6d450f47ad75ced1aea450383db811c1535a"
+        },
+        "code_09": {
+          "bytes": 17116,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/pipeline/data.py",
+          "sha256": "509c1600d41a77bf535c97bc00230c60a441f4879c5a536e20c90529f06ff049"
+        },
+        "code_10": {
+          "bytes": 7689,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/pipeline/provenance.py",
+          "sha256": "5c9380cb4ed38fe52d6a9165613f29cf518d74ddcd62e89b8b89905786aa0fb8"
+        },
+        "code_11": {
+          "bytes": 4703,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/pipeline/publication.py",
+          "sha256": "900bb44be36dfc4f964e0ee9306cd89748dc35db9baca33e84ec318da44e28a1"
+        },
+        "code_12": {
+          "bytes": 5830,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/research_protocol.py",
+          "sha256": "407cdaac68467d5cc7a4b17b42e67daef608034a445977b1231db8cc601917be"
+        },
+        "code_13": {
+          "bytes": 2100,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/studies/_bootstrap.py",
+          "sha256": "e33a9ca88f3dce1a0ed30f7a4bcc2577dceb7542d1faad2868b31e86362e327f"
+        },
+        "code_14": {
+          "bytes": 24450,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/wf_csmom_variants.py",
+          "sha256": "94149a66c5d1be85d55fdd1d6f3ba43169d97b618f8120538a0e584ad464200a"
+        },
+        "code_15": {
+          "bytes": 45133,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/wf_family.py",
+          "sha256": "54ebe66b975f3d3449676a6e52f41f29b7985917d75ecd19528f36f9cc4b6e4d"
+        },
+        "code_16": {
+          "bytes": 40540,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/wf_ram15.py",
+          "sha256": "f31ee478da5ce16a8f9462353a366e7c29c0486cfb8784720700c95882ba450e"
+        }
+      },
+      "version": "sha256-tree-v1"
+    },
+    "data": {
+      "aggregate_sha256": "8ce0eef0329b6227642d397603d63f6d6857127f248ca512769315dc13f93f37",
+      "inputs": {
+        "data_00": {
+          "bytes": 331347767,
+          "files": 1,
+          "kind": "file",
+          "path": "/__modal/volumes/vo-kGcVZaQsUdpUpqqxgLGvX9/data/db/generations/20260812T115652.406683Z-cc4c723088b1/all_market_adjusted.parquet",
+          "sha256": "6f58f1957278a0172f8cf5cdba624e2d13a058c6f90a117aec69d3e1b23f0ded"
+        }
+      },
+      "version": "sha256-tree-v1"
+    },
+    "data_generation": {
+      "generation_id": "20260812T115652.406683Z-cc4c723088b1",
+      "legacy": false,
+      "manifest_sha256": "20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf"
+    },
+    "strategy": {
+      "aggregate_sha256": "e9034f8322dcc4c3ed4f1a13295bef25fb3338f087c94fe08de07fc2dd0bd97d",
+      "inputs": {
+        "strategy_file": {
+          "bytes": 21355,
+          "files": 1,
+          "kind": "file",
+          "path": "/opt/consolidated-momentum/backtest/studies/wf_champion_nested.py",
+          "sha256": "3c050e26f6b1a46755d6fcfc9eb748a897eb78c1b6b08a247f9166741b49186f"
+        }
+      },
+      "version": "sha256-tree-v1"
+    }
+  },
+  "rebalance": "monthly",
+  "research_label": "fold-causal, research-selected walk-forward estimate",
+  "research_protocol": {
+    "historical_label": "fold-causal, research-selected walk-forward estimate",
+    "holdout_label": "prospective untouched holdout",
+    "locked_at": "2026-08-09",
+    "minimum_holdout_sessions": 252,
+    "prospective_holdout_start": "2026-07-27",
+    "research_cutoff": "2026-07-24"
+  },
+  "run_type": "study_aggregate",
+  "select_by": "sharpe",
+  "selection_design": "joint Cartesian selection of top_n, vol_split and gold_w inside each expanding train fold; no frozen/modal equity sleeve",
+  "sharpe": 1.1512,
+  "slippage_bps": 5.0,
+  "sortino": 1.5467,
+  "start": "2012-01-02",
+  "strategy": "champion_mom_lowvol_gold_joint_walkforward",
+  "subslice": {
+    "cagr_pct": 31.1449,
+    "calmar": 1.2014,
+    "end": "2026-07-24",
+    "max_drawdown_pct": -25.9248,
+    "sharpe": 1.5269,
+    "sortino": 2.103,
+    "start": "2020-07-01"
+  },
+  "test_months": 12,
+  "train_start": "2007-01-31",
+  "training_simulation_cache": {
+    "candidate_workers_effective": 6,
+    "candidate_workers_requested": 6,
+    "feature_precompute": "first candidate in parent before POSIX fork",
+    "fixed_candidate_simulations": 36,
+    "mode": "causal-full-curve-prefix-slicing",
+    "parent_precompute_candidates": 1,
+    "selection_rule": "each expanding training metric sees only its requested NAV prefix"
+  },
+  "uncertainty": {
+    "complete_fold_return_mean_pct": 23.7214,
+    "complete_fold_return_std_pct": 24.0317,
+    "multiple_testing_adjustment": null,
+    "n_complete_folds": 14,
+    "n_daily_returns": 3597,
+    "note": "IID Sharpe SE is descriptive; no family-wise search correction is applied",
+    "sharpe_se_iid_normal_approx": 0.0215
+  },
+  "universe": "all_market_top500(top500);turnover_median>=1cr/63d;history>=280bars;identity=entity_id;ca_risk=known_only",
+  "universe_bands": [
+    "top500"
+  ],
+  "universe_name": "top500",
+  "win_rate_pct": null
+}

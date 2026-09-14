@@ -1,0 +1,30 @@
+/Users/mananagarwal/Desktop/consolidated momentum/data/apply_pit_patches.py:118: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '[1303854.984355 3210197.85163  2024526.56483  ... 2781710.
+ 4976035.       5408205.      ]' has dtype incompatible with int64, please explicitly cast to a compatible dtype first.
+  out.loc[touched, "volume"] = out.loc[touched, "volume"] * scale[touched]
+/Users/mananagarwal/Desktop/consolidated momentum/data/apply_pit_patches.py:118: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '[11452729.66200558  9311914.456225   18933085.17531442 ...
+ 26765149.307029   26545536.949616   54988813.61395501]' has dtype incompatible with int64, please explicitly cast to a compatible dtype first.
+  out.loc[touched, "volume"] = out.loc[touched, "volume"] * scale[touched]
+  refused TATASTEEL 2018-01-31: the matching 2011-01-03 step is equities_csv reporting -1.41% on a day TATASTEEL traded 680.40 -> 704.05 (+3.48%) with PREV_CLOSE unchanged in the raw NSE bhavcopy, so no action occurred; the two steps cancel to 4 decimals, making them one reference artifact rather than two events
+CA patch table: 49 factors across 27 symbols
+loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  CA patch: rescaled 48,916 bars across 27 of 27 patched symbols present in the panel
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+6 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests, objective sharpe)
+  fold 1/10 [2017-01-01..2017-12-31]: chose n25_median (train sharpe 1.59) -> OOS +44.4%
+  fold 2/10 [2018-01-01..2018-12-31]: chose n25_median (train sharpe 2.05) -> OOS -8.3%
+  fold 3/10 [2019-01-01..2019-12-31]: chose n8_median (train sharpe 1.52) -> OOS +7.3%
+  fold 4/10 [2020-01-01..2020-12-31]: chose n8_median (train sharpe 1.41) -> OOS +36.0%
+  fold 5/10 [2021-01-01..2021-12-31]: chose n8_median (train sharpe 1.35) -> OOS +93.0%
+  fold 6/10 [2022-01-01..2022-12-31]: chose n8_median (train sharpe 1.58) -> OOS +16.6%
+  fold 7/10 [2023-01-01..2023-12-31]: chose n8_median (train sharpe 1.50) -> OOS +47.0%
+  fold 8/10 [2024-01-01..2024-12-31]: chose n8_median (train sharpe 1.59) -> OOS +38.7%
+  fold 9/10 [2025-01-01..2025-12-31]: chose n8_median (train sharpe 1.62) -> OOS +15.5%
+  fold 10/10 [2026-01-01..2026-07-24]: chose n8_median (train sharpe 1.52) -> OOS +6.6%
+hindsight reference: best single parameter set over the whole span
+  n8_median: CAGR 30.5577%  Sharpe 1.4278  MaxDD -35.6821%
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR 28.41%  Sharpe 1.42  MaxDD -35.6%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 40.50%  Sharpe 1.85  MaxDD -21.1%
+wrote outputs/wf_mom_lowvol_capatch  (34s)
+cache: 151 cross-sections computed, 6270 reused

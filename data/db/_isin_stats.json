@@ -1,0 +1,12 @@
+{
+  "rows_with_native_isin": 1534871,
+  "symbols_with_native_isin": 2167,
+  "symbols_isin_bhavcopy": 2167,
+  "symbols_isin_nse_master": 1824,
+  "symbols_isin_rename_chain": 115,
+  "symbols_isin_unmapped": 283,
+  "etf_symbols_flagged": 478,
+  "rights_symbols_flagged": 211,
+  "native_isin_first_date": "2016-01-01",
+  "native_isin_last_date": "2019-09-30"
+}

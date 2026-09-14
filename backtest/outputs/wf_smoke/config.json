@@ -1,0 +1,48 @@
+{
+  "argv": [
+    "--grid",
+    "lookback=63,126;top_n=10,15",
+    "--start",
+    "2022-01-01",
+    "--end",
+    "2024-06-30",
+    "--train-years",
+    "1",
+    "--test-months",
+    "6",
+    "--out",
+    "outputs/wf_smoke"
+  ],
+  "folds": [
+    {
+      "fold": 1,
+      "train_start": "2022-01-03",
+      "test_start": "2023-01-03",
+      "test_end": "2023-07-03",
+      "chosen_lookback": 63,
+      "chosen_top_n": 10,
+      "train_sharpe": 0.736,
+      "oos_return_pct": 13.5
+    },
+    {
+      "fold": 2,
+      "train_start": "2022-01-03",
+      "test_start": "2023-07-03",
+      "test_end": "2024-01-03",
+      "chosen_lookback": 63,
+      "chosen_top_n": 15,
+      "train_sharpe": 0.721,
+      "oos_return_pct": 25.71
+    },
+    {
+      "fold": 3,
+      "train_start": "2022-01-03",
+      "test_start": "2024-01-03",
+      "test_end": "2024-06-29",
+      "chosen_lookback": 63,
+      "chosen_top_n": 15,
+      "train_sharpe": 1.214,
+      "oos_return_pct": 10.29
+    }
+  ]
+}

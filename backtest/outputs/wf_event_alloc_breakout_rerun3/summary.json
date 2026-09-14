@@ -1,0 +1,335 @@
+{
+  "strategy": "event_alloc_breakout_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2017-01-02",
+  "end": "2026-07-24",
+  "universe": "pit_nifty500;turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "event",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 10,
+  "grid": "slots=10,20,40;ranking=momentum126,signal_score,fifo;sizing=equal,risk",
+  "select_by": "sharpe",
+  "train_start": "2014-01-01",
+  "first_test_start": "2017-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2017-01-01",
+      "slots": 10,
+      "ranking": "momentum126",
+      "sizing": "equal"
+    },
+    {
+      "fold": 2,
+      "test_start": "2018-01-01",
+      "slots": 10,
+      "ranking": "momentum126",
+      "sizing": "equal"
+    },
+    {
+      "fold": 3,
+      "test_start": "2019-01-01",
+      "slots": 10,
+      "ranking": "momentum126",
+      "sizing": "equal"
+    },
+    {
+      "fold": 4,
+      "test_start": "2020-01-01",
+      "slots": 10,
+      "ranking": "momentum126",
+      "sizing": "equal"
+    },
+    {
+      "fold": 5,
+      "test_start": "2021-01-01",
+      "slots": 40,
+      "ranking": "fifo",
+      "sizing": "risk"
+    },
+    {
+      "fold": 6,
+      "test_start": "2022-01-01",
+      "slots": 10,
+      "ranking": "momentum126",
+      "sizing": "equal"
+    },
+    {
+      "fold": 7,
+      "test_start": "2023-01-01",
+      "slots": 10,
+      "ranking": "momentum126",
+      "sizing": "equal"
+    },
+    {
+      "fold": 8,
+      "test_start": "2024-01-01",
+      "slots": 10,
+      "ranking": "momentum126",
+      "sizing": "equal"
+    },
+    {
+      "fold": 9,
+      "test_start": "2025-01-01",
+      "slots": 10,
+      "ranking": "momentum126",
+      "sizing": "equal"
+    },
+    {
+      "fold": 10,
+      "test_start": "2026-01-01",
+      "slots": 10,
+      "ranking": "momentum126",
+      "sizing": "equal"
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 2,
+    "slots_values": [
+      10,
+      40
+    ],
+    "ranking_values": [
+      "fifo",
+      "momentum126"
+    ],
+    "sizing_values": [
+      "equal",
+      "risk"
+    ]
+  },
+  "oos_fold_returns_pct": [
+    43.1,
+    -40.49,
+    12.48,
+    21.95,
+    24.06,
+    -24.31,
+    37.99,
+    6.24,
+    -31.13,
+    -18.24
+  ],
+  "oos_fold_hit_rate_pct": 60.0,
+  "cagr_pct": -1.0351,
+  "sharpe": 0.0698,
+  "sortino": 0.09,
+  "max_drawdown_pct": -55.37,
+  "calmar": -0.0187,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 0.8505,
+    "sharpe": 0.1589,
+    "sortino": 0.2024,
+    "max_drawdown_pct": -55.37,
+    "calmar": 0.0154
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "slots": 40,
+      "ranking": "momentum126",
+      "sizing": "equal"
+    },
+    "start": "2014-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": 9.0839,
+    "sharpe": 0.5804,
+    "sortino": 0.7374,
+    "max_drawdown_pct": -35.695,
+    "calmar": 0.2545
+  },
+  "family": "event_allocation",
+  "sleeve": "breakout",
+  "question": "does any allocation rule turn this sleeve's positive per-signal edge into a positive book?",
+  "frozen_signal": {
+    "hh_lookback": 40.0,
+    "vol_mult": 1.5,
+    "target_r": 3.0,
+    "chosen_in_published_walkforward": "8 of 10",
+    "source_study": "backtest/wf_fable_swings.py"
+  },
+  "setup_quality_score": {
+    "definition": "volume / vol20 on the breakout bar: the sleeve's own volume confirmation, ranked by how far it exceeds the threshold",
+    "note": "constructed by this module; sw.py has no scoring function, its setups are boolean and run_swing ranks surplus signals by mom126"
+  },
+  "fifo_note": "no ranking: within a signal date the engine takes candidates in the panel's column order (alphabetical), earlier signal dates ahead of later ones",
+  "ranking_rank_correlation": {
+    "rank_momentum126": {
+      "rank_momentum126": 1.0,
+      "rank_signal_score": 0.0086,
+      "rank_fifo": 0.0637,
+      "rank_random0": 0.0006,
+      "rank_random1": -0.004,
+      "rank_random2": -0.0028
+    },
+    "rank_signal_score": {
+      "rank_momentum126": 0.0086,
+      "rank_signal_score": 1.0,
+      "rank_fifo": -0.0419,
+      "rank_random0": -0.0058,
+      "rank_random1": 0.0083,
+      "rank_random2": 0.0048
+    },
+    "rank_fifo": {
+      "rank_momentum126": 0.0637,
+      "rank_signal_score": -0.0419,
+      "rank_fifo": 1.0,
+      "rank_random0": -0.0029,
+      "rank_random1": -0.0008,
+      "rank_random2": -0.0011
+    },
+    "rank_random0": {
+      "rank_momentum126": 0.0006,
+      "rank_signal_score": -0.0058,
+      "rank_fifo": -0.0029,
+      "rank_random0": 1.0,
+      "rank_random1": -0.0014,
+      "rank_random2": 0.0004
+    },
+    "rank_random1": {
+      "rank_momentum126": -0.004,
+      "rank_signal_score": 0.0083,
+      "rank_fifo": -0.0008,
+      "rank_random0": -0.0014,
+      "rank_random1": 1.0,
+      "rank_random2": 0.0066
+    },
+    "rank_random2": {
+      "rank_momentum126": -0.0028,
+      "rank_signal_score": 0.0048,
+      "rank_fifo": -0.0011,
+      "rank_random0": 0.0004,
+      "rank_random1": 0.0066,
+      "rank_random2": 1.0
+    }
+  },
+  "exit_policy": {
+    "engine_stop_atr": 2.5,
+    "engine_max_hold_days": 60,
+    "engine_max_stop_pct": 0.25,
+    "not_represented_by_engine": [
+      "chandelier trail 3.0xATR",
+      "EMA50 break exit"
+    ]
+  },
+  "sizing_note": {
+    "equal": "1/slots of NAV per position",
+    "risk": "1.0% of equity over the distance to the stop, capped at 10% - unchanged as slots widen, so a wide risk-sized book runs out of cash before it runs out of slots"
+  },
+  "nominal_order_inr": 100000.0,
+  "population_signal_quality": {
+    "n_candidates": 34731,
+    "win_rate_pct": 39.03,
+    "avg_net_return_pct": 1.231,
+    "median_net_return_pct": -5.811,
+    "avg_net_r": 0.147,
+    "profit_factor": 1.241,
+    "avg_hold_sessions": 26.2,
+    "exit_reason_pct": {
+      "stop": 53.9,
+      "target": 18.1,
+      "time_stop": 15.8,
+      "period_end": 12.3
+    }
+  },
+  "baseline_cell": {
+    "label": "s10_momentum126_risk",
+    "slots": 10,
+    "ranking": "momentum126",
+    "sizing": "risk",
+    "cagr_pct": 0.88,
+    "sharpe": 0.151,
+    "max_drawdown_pct": -54.1,
+    "calmar": 0.016,
+    "fold_hits": 6,
+    "n_folds": 10,
+    "fold_returns_pct": [
+      42.74,
+      -39.0,
+      9.92,
+      22.38,
+      47.2,
+      -23.94,
+      37.52,
+      5.13,
+      -29.97,
+      -18.13
+    ],
+    "candidate_plans": 34731,
+    "trades_taken": 1050,
+    "taken_pct": 3.0,
+    "trades_per_year": 110.0,
+    "avg_open_positions": 10.12,
+    "friction_drag_pp": 4.17,
+    "taken_profit_factor": 1.079,
+    "taken_win_rate_pct": 35.9,
+    "taken_avg_net_pct": 0.454,
+    "population_profit_factor": 1.241,
+    "population_win_rate_pct": 39.03,
+    "population_avg_net_pct": 1.231
+  },
+  "reconciliation": {
+    "note": "the baseline cell is the published configuration, on this study's frozen signal parameters rather than the published run's per-fold choices",
+    "published": {
+      "cagr_pct": -1.5741,
+      "sharpe": 0.0361,
+      "max_drawdown_pct": -54.1154
+    },
+    "baseline_cell": {
+      "cagr_pct": 0.88,
+      "sharpe": 0.151,
+      "max_drawdown_pct": -54.1
+    }
+  },
+  "hindsight_best_cell": {
+    "label": "s40_momentum126_equal",
+    "slots": 40,
+    "ranking": "momentum126",
+    "sizing": "equal",
+    "cagr_pct": 5.22,
+    "sharpe": 0.38,
+    "max_drawdown_pct": -39.6,
+    "calmar": 0.132,
+    "fold_hits": 6,
+    "n_folds": 10,
+    "fold_returns_pct": [
+      29.29,
+      -29.4,
+      1.76,
+      21.9,
+      36.7,
+      -8.08,
+      33.35,
+      5.24,
+      -12.61,
+      -6.84
+    ],
+    "candidate_plans": 34731,
+    "trades_taken": 3642,
+    "taken_pct": 10.5,
+    "trades_per_year": 381.0,
+    "avg_open_positions": 38.15,
+    "friction_drag_pp": 6.1,
+    "taken_profit_factor": 1.184,
+    "taken_win_rate_pct": 37.2,
+    "taken_avg_net_pct": 0.999,
+    "population_profit_factor": 1.241,
+    "population_win_rate_pct": 39.03,
+    "population_avg_net_pct": 1.231
+  },
+  "plan_builds": 21,
+  "engine_agreement_max_abs_nav_diff": 0.0
+}

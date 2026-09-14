@@ -1,0 +1,25 @@
+{
+  "pipeline": "backtest/pipeline/run.py",
+  "strategy_file": "/Users/mananagarwal/Desktop/consolidated momentum/strategies_dropin/dropin_mom_lowvol.py",
+  "strategy_name": "mom_lowvol",
+  "mode": "portfolio",
+  "kind": "weight",
+  "params": {
+    "top_n": 15,
+    "vol_split": "median"
+  },
+  "universe": "nifty500",
+  "universe_label": "pit_nifty500;turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "coverage": {
+    "primary_only": 147,
+    "spliced": 876,
+    "tail_only": 0,
+    "missing": 52,
+    "glitch_dropped": []
+  },
+  "description": "12-1 momentum ranked inside the low-volatility half of the universe.",
+  "in_sample": true,
+  "in_sample_note": "full-period run: one parameter set applied over the whole history, so every point is in-sample. The walk-forward run directory (_wf suffix) is the blind number.",
+  "runtime_seconds": 1.6
+}

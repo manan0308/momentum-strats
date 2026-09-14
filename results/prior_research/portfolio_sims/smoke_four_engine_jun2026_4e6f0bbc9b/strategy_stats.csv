@@ -1,0 +1,6 @@
+strategy,trades,pnl,win_rate_pct,avg_net_r,avg_net_return_pct,profit_factor
+absorption_memory+short_reversal,1,3786.2545695775334,100.0,0.8862392609017778,3.1600266718532,
+absorption_memory+pole_base,2,3690.8963072815095,100.0,0.20003247345205033,1.5399111007670774,
+absorption_memory+prebreak_watch+short_reversal,1,3339.913003198264,100.0,0.3485367634408439,2.7855085989278328,
+absorption_memory+prebreak_watch,1,2184.3039239704085,100.0,0.22766136388543576,1.8194714396438494,
+absorption_memory+pole_base+prebreak_watch+short_reversal,1,1502.499790526388,100.0,0.15677866320713513,1.2529763293277485,

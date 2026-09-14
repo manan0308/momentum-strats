@@ -1,0 +1,13 @@
+9 parameter combos x 9 folds (train 2.0y expanding, test 6m)
+  fold 1/9: chose {'lookback': 252, 'top_n': 15} (train sharpe 2.05) -> OOS +16.5%
+  fold 2/9: chose {'lookback': 63, 'top_n': 10} (train sharpe 1.73) -> OOS -8.7%
+  fold 3/9: chose {'lookback': 63, 'top_n': 25} (train sharpe 1.40) -> OOS +30.0%
+  fold 4/9: chose {'lookback': 252, 'top_n': 10} (train sharpe 1.84) -> OOS +29.4%
+  fold 5/9: chose {'lookback': 252, 'top_n': 10} (train sharpe 1.87) -> OOS -13.8%
+  fold 6/9: chose {'lookback': 252, 'top_n': 10} (train sharpe 1.55) -> OOS -18.5%
+  fold 7/9: chose {'lookback': 252, 'top_n': 25} (train sharpe 1.27) -> OOS -10.1%
+  fold 8/9: chose {'lookback': 252, 'top_n': 25} (train sharpe 1.16) -> OOS +12.2%
+  fold 9/9: chose {'lookback': 252, 'top_n': 25} (train sharpe 1.18) -> OOS -2.6%
+
+Stitched OOS: CAGR 5.22%  Sharpe 0.34  MaxDD -48.5%
+wrote outputs/wf_momentum_full

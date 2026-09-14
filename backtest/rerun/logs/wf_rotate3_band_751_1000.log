@@ -1,0 +1,26 @@
+# wf_rotate3_band_751_1000
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest
+# argv: python3 wf_all_market.py --family rotate3 --universe band_751_1000 --out outputs/wf_rotate3_band_751_1000_rerun3
+# started: 2026-08-01T20:49:28+00:00
+
+loading 3182 ever-members of band_751_1000 (751_1000) from all_market_adjusted.parquet
+  store: 2080 symbols with bars in window
+  eligible names/day: min 1 median 238 max 250
+  sessions 2016-01-01 -> 2026-07-24 (2612)
+12 parameter combos x 9 folds (expanding train from 2016-01-01, 12m tests, objective sharpe)
+  fold 1/9 [2018-01-01..2018-12-31]: chose k40_m7_b10 (train sharpe 2.08) -> OOS -14.4%
+  fold 2/9 [2019-01-01..2019-12-31]: chose k15_m5_b15 (train sharpe 0.72) -> OOS -48.1%
+  fold 3/9 [2020-01-01..2020-12-31]: chose k15_m5_b15 (train sharpe -0.28) -> OOS -23.6%
+  fold 4/9 [2021-01-01..2021-12-31]: chose k25_m7_b15 (train sharpe -0.35) -> OOS +124.3%
+  fold 5/9 [2022-01-01..2022-12-31]: chose k40_m7_b15 (train sharpe 0.22) -> OOS +9.5%
+  fold 6/9 [2023-01-01..2023-12-31]: chose k40_m7_b15 (train sharpe 0.25) -> OOS +58.7%
+  fold 7/9 [2024-01-01..2024-12-31]: chose k40_m7_b15 (train sharpe 0.45) -> OOS +45.3%
+  fold 8/9 [2025-01-01..2025-12-31]: chose k25_m7_b15 (train sharpe 0.62) -> OOS -2.3%
+  fold 9/9 [2026-01-01..2026-07-24]: chose k40_m5_b15 (train sharpe 0.56) -> OOS +1.0%
+hindsight reference: best single parameter set over the whole span
+  k40_m5_b15: CAGR 10.3907%  Sharpe 0.5222  MaxDD -82.0589%
+
+Stitched OOS 2018-01-01 -> 2026-07-24: CAGR 7.76%  Sharpe 0.42  MaxDD -80.6%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 44.08%  Sharpe 1.73  MaxDD -28.7%
+wrote outputs/wf_rotate3_band_751_1000_rerun3  (149s)
+total 172s

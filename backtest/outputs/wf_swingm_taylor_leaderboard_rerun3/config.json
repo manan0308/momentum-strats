@@ -1,0 +1,149 @@
+{
+  "argv": [
+    "--method",
+    "taylor",
+    "--costs",
+    "leaderboard",
+    "--out",
+    "outputs/wf_swingm_taylor_leaderboard_rerun3"
+  ],
+  "folds": [
+    {
+      "fold": 1,
+      "train_start": "2014-01-01",
+      "train_end": "2016-12-31",
+      "test_start": "2017-01-01",
+      "test_end": "2017-12-31",
+      "chosen_down_days": 3,
+      "chosen_max_hold": 8,
+      "train_sharpe": 1.234,
+      "train_sharpe_worst": 0.44,
+      "oos_return_pct": 30.56,
+      "oos_max_drawdown_pct": -9.13
+    },
+    {
+      "fold": 2,
+      "train_start": "2014-01-01",
+      "train_end": "2017-12-31",
+      "test_start": "2018-01-01",
+      "test_end": "2018-12-31",
+      "chosen_down_days": 3,
+      "chosen_max_hold": 8,
+      "train_sharpe": 1.331,
+      "train_sharpe_worst": 0.499,
+      "oos_return_pct": -22.41,
+      "oos_max_drawdown_pct": -28.42
+    },
+    {
+      "fold": 3,
+      "train_start": "2014-01-01",
+      "train_end": "2018-12-31",
+      "test_start": "2019-01-01",
+      "test_end": "2019-12-31",
+      "chosen_down_days": 3,
+      "chosen_max_hold": 8,
+      "train_sharpe": 0.909,
+      "train_sharpe_worst": 0.126,
+      "oos_return_pct": -6.41,
+      "oos_max_drawdown_pct": -19.46
+    },
+    {
+      "fold": 4,
+      "train_start": "2014-01-01",
+      "train_end": "2019-12-31",
+      "test_start": "2020-01-01",
+      "test_end": "2020-12-31",
+      "chosen_down_days": 3,
+      "chosen_max_hold": 8,
+      "train_sharpe": 0.763,
+      "train_sharpe_worst": -0.027,
+      "oos_return_pct": 13.28,
+      "oos_max_drawdown_pct": -30.2
+    },
+    {
+      "fold": 5,
+      "train_start": "2014-01-01",
+      "train_end": "2020-12-31",
+      "test_start": "2021-01-01",
+      "test_end": "2021-12-31",
+      "chosen_down_days": 3,
+      "chosen_max_hold": 8,
+      "train_sharpe": 0.771,
+      "train_sharpe_worst": 0.041,
+      "oos_return_pct": 63.42,
+      "oos_max_drawdown_pct": -9.23
+    },
+    {
+      "fold": 6,
+      "train_start": "2014-01-01",
+      "train_end": "2021-12-31",
+      "test_start": "2022-01-01",
+      "test_end": "2022-12-31",
+      "chosen_down_days": 3,
+      "chosen_max_hold": 8,
+      "train_sharpe": 1.022,
+      "train_sharpe_worst": 0.242,
+      "oos_return_pct": -0.46,
+      "oos_max_drawdown_pct": -21.48
+    },
+    {
+      "fold": 7,
+      "train_start": "2014-01-01",
+      "train_end": "2022-12-31",
+      "test_start": "2023-01-01",
+      "test_end": "2023-12-31",
+      "chosen_down_days": 3,
+      "chosen_max_hold": 8,
+      "train_sharpe": 0.918,
+      "train_sharpe_worst": 0.141,
+      "oos_return_pct": 61.83,
+      "oos_max_drawdown_pct": -7.64
+    },
+    {
+      "fold": 8,
+      "train_start": "2014-01-01",
+      "train_end": "2023-12-31",
+      "test_start": "2024-01-01",
+      "test_end": "2024-12-31",
+      "chosen_down_days": 3,
+      "chosen_max_hold": 8,
+      "train_sharpe": 1.11,
+      "train_sharpe_worst": 0.314,
+      "oos_return_pct": 12.7,
+      "oos_max_drawdown_pct": -15.07
+    },
+    {
+      "fold": 9,
+      "train_start": "2014-01-01",
+      "train_end": "2024-12-31",
+      "test_start": "2025-01-01",
+      "test_end": "2025-12-31",
+      "chosen_down_days": 3,
+      "chosen_max_hold": 8,
+      "train_sharpe": 1.088,
+      "train_sharpe_worst": 0.363,
+      "oos_return_pct": -19.44,
+      "oos_max_drawdown_pct": -25.78
+    },
+    {
+      "fold": 10,
+      "train_start": "2014-01-01",
+      "train_end": "2025-12-31",
+      "test_start": "2026-01-01",
+      "test_end": "2026-07-24",
+      "chosen_down_days": 3,
+      "chosen_max_hold": 8,
+      "train_sharpe": 0.948,
+      "train_sharpe_worst": 0.226,
+      "oos_return_pct": -14.69,
+      "oos_max_drawdown_pct": -17.83
+    }
+  ],
+  "coverage": {
+    "primary_only": 147,
+    "spliced": 876,
+    "tail_only": 0,
+    "missing": 52
+  },
+  "glitch_dropped": []
+}

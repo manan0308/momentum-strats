@@ -1,0 +1,26 @@
+# wf_momentum_band_751_1000
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest
+# argv: python3 wf_all_market.py --family momentum --universe band_751_1000 --out outputs/wf_momentum_band_751_1000_rerun3
+# started: 2026-08-01T20:45:56+00:00
+
+loading 3182 ever-members of band_751_1000 (751_1000) from all_market_adjusted.parquet
+  store: 2080 symbols with bars in window
+  eligible names/day: min 1 median 238 max 250
+  sessions 2016-01-01 -> 2026-07-24 (2612)
+9 parameter combos x 9 folds (expanding train from 2016-01-01, 12m tests, objective sharpe)
+  fold 1/9 [2018-01-01..2018-12-31]: chose lb252_n25 (train sharpe 2.18) -> OOS -30.1%
+  fold 2/9 [2019-01-01..2019-12-31]: chose lb63_n10 (train sharpe 1.09) -> OOS -9.3%
+  fold 3/9 [2020-01-01..2020-12-31]: chose lb63_n10 (train sharpe 0.77) -> OOS +12.2%
+  fold 4/9 [2021-01-01..2021-12-31]: chose lb63_n25 (train sharpe 0.99) -> OOS +67.8%
+  fold 5/9 [2022-01-01..2022-12-31]: chose lb252_n25 (train sharpe 1.29) -> OOS -10.0%
+  fold 6/9 [2023-01-01..2023-12-31]: chose lb252_n25 (train sharpe 0.95) -> OOS +73.1%
+  fold 7/9 [2024-01-01..2024-12-31]: chose lb252_n25 (train sharpe 1.26) -> OOS +14.5%
+  fold 8/9 [2025-01-01..2025-12-31]: chose lb252_n25 (train sharpe 1.18) -> OOS -4.7%
+  fold 9/9 [2026-01-01..2026-07-24]: chose lb252_n25 (train sharpe 0.98) -> OOS +14.1%
+hindsight reference: best single parameter set over the whole span
+  lb252_n25: CAGR 18.0802%  Sharpe 0.9489  MaxDD -38.968%
+
+Stitched OOS 2018-01-01 -> 2026-07-24: CAGR 10.31%  Sharpe 0.58  MaxDD -50.1%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 28.25%  Sharpe 1.21  MaxDD -33.1%
+wrote outputs/wf_momentum_band_751_1000_rerun3  (87s)
+total 105s

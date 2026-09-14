@@ -1,0 +1,153 @@
+{
+  "strategy": "final_stack_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2017-01-02",
+  "end": "2026-07-24",
+  "universe": "pit_nifty500;turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "monthly",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 10,
+  "grid": "sector_k=5;regime_ma=0",
+  "select_by": "sharpe",
+  "train_start": "2014-01-01",
+  "first_test_start": "2017-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2017-01-01",
+      "sector_k": 5,
+      "regime_ma": 0
+    },
+    {
+      "fold": 2,
+      "test_start": "2018-01-01",
+      "sector_k": 5,
+      "regime_ma": 0
+    },
+    {
+      "fold": 3,
+      "test_start": "2019-01-01",
+      "sector_k": 5,
+      "regime_ma": 0
+    },
+    {
+      "fold": 4,
+      "test_start": "2020-01-01",
+      "sector_k": 5,
+      "regime_ma": 0
+    },
+    {
+      "fold": 5,
+      "test_start": "2021-01-01",
+      "sector_k": 5,
+      "regime_ma": 0
+    },
+    {
+      "fold": 6,
+      "test_start": "2022-01-01",
+      "sector_k": 5,
+      "regime_ma": 0
+    },
+    {
+      "fold": 7,
+      "test_start": "2023-01-01",
+      "sector_k": 5,
+      "regime_ma": 0
+    },
+    {
+      "fold": 8,
+      "test_start": "2024-01-01",
+      "sector_k": 5,
+      "regime_ma": 0
+    },
+    {
+      "fold": 9,
+      "test_start": "2025-01-01",
+      "sector_k": 5,
+      "regime_ma": 0
+    },
+    {
+      "fold": 10,
+      "test_start": "2026-01-01",
+      "sector_k": 5,
+      "regime_ma": 0
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 1,
+    "sector_k_values": [
+      5
+    ],
+    "regime_ma_values": [
+      0
+    ]
+  },
+  "oos_fold_returns_pct": [
+    46.85,
+    -12.3,
+    7.43,
+    12.21,
+    79.55,
+    -7.17,
+    68.43,
+    31.63,
+    8.51,
+    8.87
+  ],
+  "oos_fold_hit_rate_pct": 80.0,
+  "cagr_pct": 22.1715,
+  "sharpe": 1.0283,
+  "sortino": 1.3899,
+  "max_drawdown_pct": -44.5598,
+  "calmar": 0.4976,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 35.7227,
+    "sharpe": 1.4793,
+    "sortino": 2.0652,
+    "max_drawdown_pct": -31.964,
+    "calmar": 1.1176
+  },
+  "full_period_reference": null,
+  "study": "final_stack_on_our_book",
+  "book": {
+    "note": "PINNED, not retuned",
+    "name": "mom121",
+    "score": "12-1 cross-sectional momentum (lookback=252, skip_recent=21), top 20",
+    "reference": "backtest/outputs/wf_leap_cagrfirst_mom121_fixed (24.12% CAGR / 1.08 Sharpe / -47.1% MaxDD, blind); results/LEAP_CAGRFIRST_REPORT.md"
+  },
+  "attribution": "sector crosswalk and top-k allow ported from strategies/columbia/code/sector_overlay.py; stack composition from strategies/columbia/code/final_stack.py",
+  "short_leg": "n/a for this study",
+  "sector_coverage_pct_by_year": {
+    "2014": 58.4,
+    "2015": 61.2,
+    "2016": 63.1,
+    "2017": 64.7,
+    "2018": 67.8,
+    "2019": 76.5,
+    "2020": 82.3,
+    "2021": 87.2,
+    "2022": 88.5,
+    "2023": 91.2,
+    "2024": 92.1,
+    "2025": 92.6,
+    "2026": 94.0
+  },
+  "sector_gate_measurable": false,
+  "sector_coverage_note": "top_k_allow DROPS unclassified (OTHER-bucket) names rather than letting them bypass the gate. On this panel the unclassified tail is dominated by delisted companies, so a low-coverage gate would be deleting the dead names again. Worst-year classified share of the eligible universe is 58.4% against the 60% bar in wf_sectors.py.",
+  "median_names_held": {
+    "sec5_noreg": 20
+  }
+}

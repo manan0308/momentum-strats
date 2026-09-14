@@ -1,0 +1,187 @@
+{
+  "strategy": "champ_blend_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2017-01-02",
+  "end": "2026-07-24",
+  "universe": "pit_nifty500;turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "monthly",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 10,
+  "grid": "equity_w=0.5,0.6,0.7;pattern=gold",
+  "select_by": "sharpe",
+  "train_start": "2014-01-01",
+  "first_test_start": "2017-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2017-01-01",
+      "equity_w": 1.0,
+      "pattern": "none"
+    },
+    {
+      "fold": 2,
+      "test_start": "2018-01-01",
+      "equity_w": 1.0,
+      "pattern": "none"
+    },
+    {
+      "fold": 3,
+      "test_start": "2019-01-01",
+      "equity_w": 0.7,
+      "pattern": "gold"
+    },
+    {
+      "fold": 4,
+      "test_start": "2020-01-01",
+      "equity_w": 0.6,
+      "pattern": "gold"
+    },
+    {
+      "fold": 5,
+      "test_start": "2021-01-01",
+      "equity_w": 0.6,
+      "pattern": "gold"
+    },
+    {
+      "fold": 6,
+      "test_start": "2022-01-01",
+      "equity_w": 0.6,
+      "pattern": "gold"
+    },
+    {
+      "fold": 7,
+      "test_start": "2023-01-01",
+      "equity_w": 0.6,
+      "pattern": "gold"
+    },
+    {
+      "fold": 8,
+      "test_start": "2024-01-01",
+      "equity_w": 0.6,
+      "pattern": "gold"
+    },
+    {
+      "fold": 9,
+      "test_start": "2025-01-01",
+      "equity_w": 0.6,
+      "pattern": "gold"
+    },
+    {
+      "fold": 10,
+      "test_start": "2026-01-01",
+      "equity_w": 0.5,
+      "pattern": "gold"
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 4,
+    "equity_w_values": [
+      0.5,
+      0.6,
+      0.7,
+      1.0
+    ],
+    "pattern_values": [
+      "gold",
+      "none"
+    ]
+  },
+  "oos_fold_returns_pct": [
+    54.11,
+    -0.97,
+    10.95,
+    32.09,
+    48.13,
+    15.95,
+    30.66,
+    32.92,
+    31.83,
+    2.61
+  ],
+  "oos_fold_hit_rate_pct": 90.0,
+  "cagr_pct": 25.8909,
+  "sharpe": 1.6498,
+  "sortino": 2.3981,
+  "max_drawdown_pct": -26.9712,
+  "calmar": 0.9599,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 30.3762,
+    "sharpe": 2.0136,
+    "sortino": 2.9818,
+    "max_drawdown_pct": -15.5511,
+    "calmar": 1.9533
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "equity_w": 0.6,
+      "pattern": "gold"
+    },
+    "start": "2014-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": 24.4228,
+    "sharpe": 1.696,
+    "sortino": 2.4418,
+    "max_drawdown_pct": -24.495,
+    "calmar": 0.997
+  },
+  "equity_sleeve": {
+    "note": "frozen at mom_lowvol top-8 median with Study 1's buffer; not retuned here",
+    "top_n": 8,
+    "vol_split": "median",
+    "exit_rank": 8,
+    "weighting": "equal"
+  },
+  "defensive_patterns": {
+    "gold": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "silver": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "gilt": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "gold_silver": [
+      0.5,
+      0.5,
+      0.0
+    ],
+    "gold_gilt": [
+      0.5,
+      0.0,
+      0.5
+    ],
+    "thirds": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ]
+  },
+  "etf_tradable_from": {
+    "GOLDBEES": "2013-01-28",
+    "SILVERBEES": "2022-03-07",
+    "LTGILTBEES": "2019-11-28"
+  },
+  "late_start_rule": "a defensive share whose ETF does not yet trade is held in GOLDBEES; every pattern is therefore identical to gold-only before its asset exists",
+  "feature_dates_computed": 151
+}

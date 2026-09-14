@@ -1,0 +1,184 @@
+{
+  "strategy": "fable_swing_episodic_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2017-01-02",
+  "end": "2026-07-24",
+  "universe": "pit_nifty500;turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "event",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 10,
+  "grid": "gap_pct=0.04,0.05;vol_mult=2.5,3.0;target_r=2,3",
+  "select_by": "sharpe",
+  "train_start": "2014-01-01",
+  "first_test_start": "2017-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2017-01-01",
+      "gap_pct": 0.05,
+      "vol_mult": 2.5,
+      "target_r": 2.0
+    },
+    {
+      "fold": 2,
+      "test_start": "2018-01-01",
+      "gap_pct": 0.04,
+      "vol_mult": 2.5,
+      "target_r": 3.0
+    },
+    {
+      "fold": 3,
+      "test_start": "2019-01-01",
+      "gap_pct": 0.05,
+      "vol_mult": 2.5,
+      "target_r": 3.0
+    },
+    {
+      "fold": 4,
+      "test_start": "2020-01-01",
+      "gap_pct": 0.05,
+      "vol_mult": 2.5,
+      "target_r": 2.0
+    },
+    {
+      "fold": 5,
+      "test_start": "2021-01-01",
+      "gap_pct": 0.04,
+      "vol_mult": 2.5,
+      "target_r": 2.0
+    },
+    {
+      "fold": 6,
+      "test_start": "2022-01-01",
+      "gap_pct": 0.05,
+      "vol_mult": 3.0,
+      "target_r": 3.0
+    },
+    {
+      "fold": 7,
+      "test_start": "2023-01-01",
+      "gap_pct": 0.05,
+      "vol_mult": 2.5,
+      "target_r": 2.0
+    },
+    {
+      "fold": 8,
+      "test_start": "2024-01-01",
+      "gap_pct": 0.05,
+      "vol_mult": 2.5,
+      "target_r": 2.0
+    },
+    {
+      "fold": 9,
+      "test_start": "2025-01-01",
+      "gap_pct": 0.05,
+      "vol_mult": 2.5,
+      "target_r": 2.0
+    },
+    {
+      "fold": 10,
+      "test_start": "2026-01-01",
+      "gap_pct": 0.05,
+      "vol_mult": 2.5,
+      "target_r": 2.0
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 5,
+    "gap_pct_values": [
+      0.04,
+      0.05
+    ],
+    "vol_mult_values": [
+      2.5,
+      3.0
+    ],
+    "target_r_values": [
+      2.0,
+      3.0
+    ]
+  },
+  "oos_fold_returns_pct": [
+    -6.38,
+    -19.2,
+    -13.94,
+    11.81,
+    -11.15,
+    1.62,
+    10.17,
+    -5.31,
+    4.68,
+    3.15
+  ],
+  "oos_fold_hit_rate_pct": 50.0,
+  "cagr_pct": -3.0985,
+  "sharpe": -0.356,
+  "sortino": -0.5073,
+  "max_drawdown_pct": -38.4886,
+  "calmar": -0.0805,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 1.1624,
+    "sharpe": 0.1913,
+    "sortino": 0.2835,
+    "max_drawdown_pct": -13.5614,
+    "calmar": 0.0857
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "gap_pct": 0.05,
+      "vol_mult": 3.0,
+      "target_r": 3.0
+    },
+    "start": "2014-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": -1.033,
+    "sharpe": -0.095,
+    "sortino": -0.1362,
+    "max_drawdown_pct": -43.8489,
+    "calmar": -0.0236
+  },
+  "family": "fable_swing",
+  "sleeve": "episodic",
+  "source": "strategies/fable15/engine/sw.py",
+  "mode_note": "event-driven replay, not a rebalanced book: entries at t+1 open, stop/target/time exits, 10 concurrent slots, risk-sized",
+  "slots": 10,
+  "sizing": {
+    "mode": "risk",
+    "risk_per_trade_pct": 1.0,
+    "max_weight": 0.1
+  },
+  "exit_policy": {
+    "sw_py_exit": "stop 2.5xATR floored at 0.995x the entry-bar low, chandelier 3.0xATR",
+    "engine_stop_atr": 2.5,
+    "engine_max_hold_days": 60,
+    "engine_max_stop_pct": 0.25,
+    "gap_low_stop": true,
+    "not_represented_by_engine": [
+      "chandelier trail 3.0xATR"
+    ]
+  },
+  "signals_built": {
+    "gap_pct0.04_vol_mult2.5": 989,
+    "gap_pct0.04_vol_mult3": 891,
+    "gap_pct0.05_vol_mult2.5": 572,
+    "gap_pct0.05_vol_mult3": 520
+  },
+  "cache": {
+    "signal_lists_built": 4,
+    "reused": 94
+  }
+}

@@ -1,0 +1,5 @@
+capture_date,wayback_timestamp,nearest_trading_day_compared,wayback_count,reconstruction_count,false_negatives_count,false_positives_count,false_negatives,false_positives,wayback_url
+2022-05-04,20220504103923,2022-05-04,501,501,0,0,,,https://web.archive.org/web/20220504103923id_/https://archives.nseindia.com/content/indices/ind_nifty500list.csv
+2022-10-10,20221009160959,2022-10-10,501,501,0,0,,,https://web.archive.org/web/20221009160959id_/https://archives.nseindia.com/content/indices/ind_nifty500list.csv
+2023-04-03,20230404164710,2023-04-03,501,501,0,0,,,https://web.archive.org/web/20230404164710id_/https://archives.nseindia.com/content/indices/ind_nifty500list.csv
+2024-02-26,20240226224931,2024-02-26,501,501,0,0,,,https://web.archive.org/web/20240226224931id_/https://archives.nseindia.com/content/indices/ind_nifty500list.csv

@@ -1,0 +1,48 @@
+{
+  "argv": [
+    "--mode",
+    "portfolio",
+    "--signals",
+    "mom126_top15",
+    "--start",
+    "2020-06-01",
+    "--end",
+    "2026-07-24",
+    "--pit",
+    "--cost-model",
+    "groww",
+    "--slippage-bps",
+    "5",
+    "--capital",
+    "1000000",
+    "--out",
+    "outputs/demo_mom126_top15_pit"
+  ],
+  "mode": "portfolio",
+  "strategy": "mom126_top15",
+  "start": "2020-06-01",
+  "end": "2026-07-24",
+  "universe": "pit_nifty500;glitch_filtered",
+  "universe_spec": {
+    "pit_nifty500": true,
+    "min_turnover_cr": 0.0,
+    "turnover_window": 20,
+    "min_history_days": 0,
+    "symbols": null
+  },
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "n_symbols_loaded": 1220,
+  "portfolio_config": {
+    "strategy": "mom126_top15",
+    "rebalance": "monthly",
+    "top_n": 15,
+    "cost_model": "groww",
+    "cost_bps": 10.0,
+    "capital": 1000000.0,
+    "slippage_bps": 5.0,
+    "max_weight": 0.0,
+    "min_names": 1
+  },
+  "lookback": 126
+}

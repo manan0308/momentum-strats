@@ -1,0 +1,184 @@
+{
+  "strategy": "fable_swing_breakout_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2017-01-02",
+  "end": "2026-07-24",
+  "universe": "pit_nifty500;turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "event",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 10,
+  "grid": "hh_lookback=40,60;vol_mult=1.5,2.0;target_r=2,3",
+  "select_by": "sharpe",
+  "train_start": "2014-01-01",
+  "first_test_start": "2017-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2017-01-01",
+      "hh_lookback": 40.0,
+      "vol_mult": 1.5,
+      "target_r": 3.0
+    },
+    {
+      "fold": 2,
+      "test_start": "2018-01-01",
+      "hh_lookback": 40.0,
+      "vol_mult": 1.5,
+      "target_r": 3.0
+    },
+    {
+      "fold": 3,
+      "test_start": "2019-01-01",
+      "hh_lookback": 60.0,
+      "vol_mult": 2.0,
+      "target_r": 3.0
+    },
+    {
+      "fold": 4,
+      "test_start": "2020-01-01",
+      "hh_lookback": 60.0,
+      "vol_mult": 2.0,
+      "target_r": 3.0
+    },
+    {
+      "fold": 5,
+      "test_start": "2021-01-01",
+      "hh_lookback": 40.0,
+      "vol_mult": 1.5,
+      "target_r": 3.0
+    },
+    {
+      "fold": 6,
+      "test_start": "2022-01-01",
+      "hh_lookback": 40.0,
+      "vol_mult": 1.5,
+      "target_r": 3.0
+    },
+    {
+      "fold": 7,
+      "test_start": "2023-01-01",
+      "hh_lookback": 40.0,
+      "vol_mult": 1.5,
+      "target_r": 3.0
+    },
+    {
+      "fold": 8,
+      "test_start": "2024-01-01",
+      "hh_lookback": 40.0,
+      "vol_mult": 1.5,
+      "target_r": 3.0
+    },
+    {
+      "fold": 9,
+      "test_start": "2025-01-01",
+      "hh_lookback": 40.0,
+      "vol_mult": 1.5,
+      "target_r": 3.0
+    },
+    {
+      "fold": 10,
+      "test_start": "2026-01-01",
+      "hh_lookback": 40.0,
+      "vol_mult": 1.5,
+      "target_r": 3.0
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 2,
+    "hh_lookback_values": [
+      40.0,
+      60.0
+    ],
+    "vol_mult_values": [
+      1.5,
+      2.0
+    ],
+    "target_r_values": [
+      3.0
+    ]
+  },
+  "oos_fold_returns_pct": [
+    42.74,
+    -39.0,
+    8.36,
+    -1.86,
+    47.2,
+    -23.94,
+    37.52,
+    5.13,
+    -29.97,
+    -18.13
+  ],
+  "oos_fold_hit_rate_pct": 50.0,
+  "cagr_pct": -1.5741,
+  "sharpe": 0.0361,
+  "sortino": 0.0464,
+  "max_drawdown_pct": -54.1154,
+  "calmar": -0.0291,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": -0.0801,
+    "sharpe": 0.1141,
+    "sortino": 0.1454,
+    "max_drawdown_pct": -54.1154,
+    "calmar": -0.0015
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "hh_lookback": 40.0,
+      "vol_mult": 1.5,
+      "target_r": 3.0
+    },
+    "start": "2014-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": 8.3824,
+    "sharpe": 0.4904,
+    "sortino": 0.645,
+    "max_drawdown_pct": -50.943,
+    "calmar": 0.1645
+  },
+  "family": "fable_swing",
+  "sleeve": "breakout",
+  "source": "strategies/fable15/engine/sw.py",
+  "mode_note": "event-driven replay, not a rebalanced book: entries at t+1 open, stop/target/time exits, 10 concurrent slots, risk-sized",
+  "slots": 10,
+  "sizing": {
+    "mode": "risk",
+    "risk_per_trade_pct": 1.0,
+    "max_weight": 0.1
+  },
+  "exit_policy": {
+    "sw_py_exit": "stop 2.5xATR, chandelier 3.0xATR, exit on EMA50 break, no time stop",
+    "engine_stop_atr": 2.5,
+    "engine_max_hold_days": 60,
+    "engine_max_stop_pct": 0.25,
+    "gap_low_stop": false,
+    "not_represented_by_engine": [
+      "chandelier trail 3.0xATR",
+      "EMA50 break exit"
+    ]
+  },
+  "signals_built": {
+    "hh_lookback40_vol_mult1.5": 42920,
+    "hh_lookback40_vol_mult2": 28418,
+    "hh_lookback60_vol_mult1.5": 37944,
+    "hh_lookback60_vol_mult2": 25185
+  },
+  "cache": {
+    "signal_lists_built": 4,
+    "reused": 94
+  }
+}

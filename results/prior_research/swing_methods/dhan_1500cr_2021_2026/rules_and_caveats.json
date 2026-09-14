@@ -1,0 +1,12 @@
+{
+  "source_transcript": "Seven swing-identification methods from the attached transcript.",
+  "no_lookahead": "Signals use data through date t close; portfolio enters/holds t+1 open to t+2 open using open-to-open return.",
+  "method_6": "Daily 50DMA>200DMA with both rising, weekly 10/20/40 EMA stack rising, and monthly 6M trend positive.",
+  "method_7": "Method 6 plus top stock RS and strongest available group proxy. Current cache has no sector, so group proxy is market-cap bucket.",
+  "caveats": [
+    "Universe is current mcap >1500cr, not point-in-time constituents.",
+    "Dhan cache currently ends 2026-06-04.",
+    "No intraday stops; costs are modeled as turnover * cost_bps.",
+    "Sector-relative version needs sector metadata to replace market-cap buckets."
+  ]
+}

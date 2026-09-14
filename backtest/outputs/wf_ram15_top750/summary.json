@@ -1,0 +1,201 @@
+{
+  "strategy": "ram15_allmarket_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2018-01-01",
+  "end": "2026-07-24",
+  "universe": "all_market_top750(top500+501_750);turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/db/all_market_adjusted.parquet",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "monthly",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 9,
+  "grid": "w6m=0.5,0.7,0.9;n_hold=10,15,20",
+  "select_by": "sharpe",
+  "train_start": "2016-01-01",
+  "first_test_start": "2018-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2018-01-01",
+      "w6m": 0.5,
+      "n_hold": 10
+    },
+    {
+      "fold": 2,
+      "test_start": "2019-01-01",
+      "w6m": 0.5,
+      "n_hold": 10
+    },
+    {
+      "fold": 3,
+      "test_start": "2020-01-01",
+      "w6m": 0.5,
+      "n_hold": 10
+    },
+    {
+      "fold": 4,
+      "test_start": "2021-01-01",
+      "w6m": 0.7,
+      "n_hold": 20
+    },
+    {
+      "fold": 5,
+      "test_start": "2022-01-01",
+      "w6m": 0.7,
+      "n_hold": 20
+    },
+    {
+      "fold": 6,
+      "test_start": "2023-01-01",
+      "w6m": 0.7,
+      "n_hold": 20
+    },
+    {
+      "fold": 7,
+      "test_start": "2024-01-01",
+      "w6m": 0.5,
+      "n_hold": 20
+    },
+    {
+      "fold": 8,
+      "test_start": "2025-01-01",
+      "w6m": 0.5,
+      "n_hold": 20
+    },
+    {
+      "fold": 9,
+      "test_start": "2026-01-01",
+      "w6m": 0.5,
+      "n_hold": 20
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 3,
+    "w6m_values": [
+      0.5,
+      0.7
+    ],
+    "n_hold_values": [
+      10,
+      20
+    ]
+  },
+  "oos_fold_returns_pct": [
+    -12.76,
+    11.22,
+    11.4,
+    32.44,
+    -3.7,
+    39.33,
+    16.31,
+    -1.6,
+    28.38
+  ],
+  "oos_fold_hit_rate_pct": 66.7,
+  "cagr_pct": 12.8887,
+  "sharpe": 0.645,
+  "sortino": 0.8642,
+  "max_drawdown_pct": -47.6589,
+  "calmar": 0.2704,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 22.6748,
+    "sharpe": 1.0095,
+    "sortino": 1.3477,
+    "max_drawdown_pct": -30.1589,
+    "calmar": 0.7518
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "w6m": 0.5,
+      "n_hold": 20
+    },
+    "start": "2016-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": 21.1138,
+    "sharpe": 0.9403,
+    "sortino": 1.2606,
+    "max_drawdown_pct": -40.8561,
+    "calmar": 0.5168
+  },
+  "family": "ram15",
+  "universe_name": "top750",
+  "universe_bands": [
+    "top500",
+    "501_750"
+  ],
+  "eligible_names_median_by_year": {
+    "2016": 685,
+    "2017": 745,
+    "2018": 743,
+    "2019": 646,
+    "2020": 704,
+    "2021": 748,
+    "2022": 747,
+    "2023": 747,
+    "2024": 745,
+    "2025": 746,
+    "2026": 745
+  },
+  "band_median_turnover_cr_by_year": {
+    "2016": {
+      "top500": 8.59,
+      "501_750": 0.84
+    },
+    "2017": {
+      "top500": 16.06,
+      "501_750": 1.66
+    },
+    "2018": {
+      "top500": 16.7,
+      "501_750": 1.33
+    },
+    "2019": {
+      "top500": 10.54,
+      "501_750": 0.68
+    },
+    "2020": {
+      "top500": 15.85,
+      "501_750": 1.16
+    },
+    "2021": {
+      "top500": 34.02,
+      "501_750": 4.07
+    },
+    "2022": {
+      "top500": 34.34,
+      "501_750": 4.32
+    },
+    "2023": {
+      "top500": 49.36,
+      "501_750": 7.09
+    },
+    "2024": {
+      "top500": 88.06,
+      "501_750": 13.32
+    },
+    "2025": {
+      "top500": 74.14,
+      "501_750": 12.09
+    },
+    "2026": {
+      "top500": 101.62,
+      "501_750": 15.65
+    }
+  },
+  "cache": {
+    "dates_computed": 127,
+    "reused": 6951
+  }
+}

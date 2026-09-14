@@ -1,0 +1,21 @@
+{
+  "source": "Nifty Indices monthly Indices Market Capitalisation & Weightage archives",
+  "source_months": 108,
+  "source_first": "2013-04",
+  "source_last": "2022-03",
+  "membership_coverage": [
+    "2013-04-30",
+    "2014-01-30"
+  ],
+  "membership_seam": "2014-01-31",
+  "membership_rows": 1836,
+  "sector_coverage": [
+    "2013-04-30",
+    "2022-04-29"
+  ],
+  "sector_rows": 54072,
+  "sector_symbols": 917,
+  "unresolved_sector_isin_rows": 0,
+  "publication_policy": "first NIFTY500_PRICE session strictly after ZIP member date",
+  "post_2022_policy": "fail closed; no carry or interpolation after 2022-04-29"
+}

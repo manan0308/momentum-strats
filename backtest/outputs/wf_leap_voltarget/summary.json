@@ -1,0 +1,633 @@
+{
+  "wf_futures_monthly": {
+    "financing_model": "futures",
+    "financing_label": "NIFTY futures overlay (5.5% basis + 2bps roll)",
+    "cadence": "monthly",
+    "select_by": "calmar",
+    "blind": {
+      "total_return_pct": 223.0050205325293,
+      "cagr_pct": 19.57959322877505,
+      "sharpe": 1.3708738895195027,
+      "sortino": 1.8858241591535791,
+      "max_drawdown_pct": -26.404481629748943,
+      "calmar": 0.7415253782795513,
+      "ann_vol_pct": 14.013346415789835,
+      "n_sessions": 1623
+    },
+    "mean_leverage": 1.0118695786450769,
+    "median_leverage": 0.9935541430877585,
+    "pct_sessions_levered": 49.599507085643864,
+    "pct_sessions_at_cap": 0.0,
+    "pct_sessions_at_floor": 4.805914972273567,
+    "financing_paid_total_pct": 3.9978528713595223,
+    "cash_earned_total_pct": 4.227837910351798,
+    "overlay_cost_total_pct": 0.6023308090021466,
+    "sigma_targets_chosen": [
+      0.12
+    ]
+  },
+  "wf_futures_monthly_cagrcap": {
+    "financing_model": "futures",
+    "financing_label": "NIFTY futures overlay (5.5% basis + 2bps roll)",
+    "cadence": "monthly",
+    "select_by": "cagr_capped",
+    "blind": {
+      "total_return_pct": 223.0050205325293,
+      "cagr_pct": 19.57959322877505,
+      "sharpe": 1.3708738895195027,
+      "sortino": 1.8858241591535791,
+      "max_drawdown_pct": -26.404481629748943,
+      "calmar": 0.7415253782795513,
+      "ann_vol_pct": 14.013346415789835,
+      "n_sessions": 1623
+    },
+    "mean_leverage": 1.0118695786450769,
+    "median_leverage": 0.9935541430877585,
+    "pct_sessions_levered": 49.599507085643864,
+    "pct_sessions_at_cap": 0.0,
+    "pct_sessions_at_floor": 4.805914972273567,
+    "financing_paid_total_pct": 3.9978528713595223,
+    "cash_earned_total_pct": 4.227837910351798,
+    "overlay_cost_total_pct": 0.6023308090021466,
+    "sigma_targets_chosen": [
+      0.12
+    ]
+  },
+  "wf_futures_daily": {
+    "financing_model": "futures",
+    "financing_label": "NIFTY futures overlay (5.5% basis + 2bps roll)",
+    "cadence": "daily",
+    "select_by": "calmar",
+    "blind": {
+      "total_return_pct": 282.296949156598,
+      "cagr_pct": 22.6928251093921,
+      "sharpe": 1.2770045653720463,
+      "sortino": 1.7492145169680868,
+      "max_drawdown_pct": -30.192501338823142,
+      "calmar": 0.7516046734495776,
+      "ann_vol_pct": 17.534767497987293,
+      "n_sessions": 1623
+    },
+    "mean_leverage": 1.246275872035375,
+    "median_leverage": 1.1620469863325913,
+    "pct_sessions_levered": 72.39679605668515,
+    "pct_sessions_at_cap": 6.284658040665435,
+    "pct_sessions_at_floor": 0.0,
+    "financing_paid_total_pct": 9.75587456805197,
+    "cash_earned_total_pct": 1.2197996581995596,
+    "overlay_cost_total_pct": 1.2370079706736348,
+    "sigma_targets_chosen": [
+      0.12,
+      0.22
+    ]
+  },
+  "wf_futures_daily_cagrcap": {
+    "financing_model": "futures",
+    "financing_label": "NIFTY futures overlay (5.5% basis + 2bps roll)",
+    "cadence": "daily",
+    "select_by": "cagr_capped",
+    "blind": {
+      "total_return_pct": 236.57163188425048,
+      "cagr_pct": 20.33225932339169,
+      "sharpe": 1.5441021441078042,
+      "sortino": 2.175717644276499,
+      "max_drawdown_pct": -17.806994115147567,
+      "calmar": 1.1418131096082071,
+      "ann_vol_pct": 12.743099393288002,
+      "n_sessions": 1623
+    },
+    "mean_leverage": 1.0054464413683613,
+    "median_leverage": 0.9981739380770198,
+    "pct_sessions_levered": 49.599507085643864,
+    "pct_sessions_at_cap": 0.0,
+    "pct_sessions_at_floor": 4.867529266789895,
+    "financing_paid_total_pct": 3.8393669146323943,
+    "cash_earned_total_pct": 4.30942873267133,
+    "overlay_cost_total_pct": 0.9283775237471179,
+    "sigma_targets_chosen": [
+      0.12
+    ]
+  },
+  "wf_mtf_monthly": {
+    "financing_model": "mtf",
+    "financing_label": "MTF broker funding (12% flat)",
+    "cadence": "monthly",
+    "select_by": "calmar",
+    "blind": {
+      "total_return_pct": 203.9261239004466,
+      "cagr_pct": 18.474434510832793,
+      "sharpe": 1.3036260370870094,
+      "sortino": 1.7879021323117088,
+      "max_drawdown_pct": -26.51509299900392,
+      "calmar": 0.6967516392089145,
+      "ann_vol_pct": 14.009781860264647,
+      "n_sessions": 1623
+    },
+    "mean_leverage": 1.0118695786450769,
+    "median_leverage": 0.9935541430877585,
+    "pct_sessions_levered": 49.599507085643864,
+    "pct_sessions_at_cap": 0.0,
+    "pct_sessions_at_floor": 4.805914972273567,
+    "financing_paid_total_pct": 8.72258808296623,
+    "cash_earned_total_pct": 4.227837910351798,
+    "overlay_cost_total_pct": 2.024191431805574,
+    "sigma_targets_chosen": [
+      0.12
+    ]
+  },
+  "wf_mtf_monthly_cagrcap": {
+    "financing_model": "mtf",
+    "financing_label": "MTF broker funding (12% flat)",
+    "cadence": "monthly",
+    "select_by": "cagr_capped",
+    "blind": {
+      "total_return_pct": 203.9261239004466,
+      "cagr_pct": 18.474434510832793,
+      "sharpe": 1.3036260370870094,
+      "sortino": 1.7879021323117088,
+      "max_drawdown_pct": -26.51509299900392,
+      "calmar": 0.6967516392089145,
+      "ann_vol_pct": 14.009781860264647,
+      "n_sessions": 1623
+    },
+    "mean_leverage": 1.0118695786450769,
+    "median_leverage": 0.9935541430877585,
+    "pct_sessions_levered": 49.599507085643864,
+    "pct_sessions_at_cap": 0.0,
+    "pct_sessions_at_floor": 4.805914972273567,
+    "financing_paid_total_pct": 8.72258808296623,
+    "cash_earned_total_pct": 4.227837910351798,
+    "overlay_cost_total_pct": 2.024191431805574,
+    "sigma_targets_chosen": [
+      0.12
+    ]
+  },
+  "wf_mtf_daily": {
+    "financing_model": "mtf",
+    "financing_label": "MTF broker funding (12% flat)",
+    "cadence": "daily",
+    "select_by": "calmar",
+    "blind": {
+      "total_return_pct": 210.53481554684467,
+      "cagr_pct": 18.863739409679603,
+      "sharpe": 1.4458050796485595,
+      "sortino": 2.0281533036077617,
+      "max_drawdown_pct": -17.912429201153824,
+      "calmar": 1.053108944512367,
+      "ann_vol_pct": 12.743747474331213,
+      "n_sessions": 1623
+    },
+    "mean_leverage": 1.0054464413683613,
+    "median_leverage": 0.9981739380770198,
+    "pct_sessions_levered": 49.599507085643864,
+    "pct_sessions_at_cap": 0.0,
+    "pct_sessions_at_floor": 4.867529266789895,
+    "financing_paid_total_pct": 8.376800541016133,
+    "cash_earned_total_pct": 4.30942873267133,
+    "overlay_cost_total_pct": 4.533124196198893,
+    "sigma_targets_chosen": [
+      0.12
+    ]
+  },
+  "wf_mtf_daily_cagrcap": {
+    "financing_model": "mtf",
+    "financing_label": "MTF broker funding (12% flat)",
+    "cadence": "daily",
+    "select_by": "cagr_capped",
+    "blind": {
+      "total_return_pct": 210.53481554684467,
+      "cagr_pct": 18.863739409679603,
+      "sharpe": 1.4458050796485595,
+      "sortino": 2.0281533036077617,
+      "max_drawdown_pct": -17.912429201153824,
+      "calmar": 1.053108944512367,
+      "ann_vol_pct": 12.743747474331213,
+      "n_sessions": 1623
+    },
+    "mean_leverage": 1.0054464413683613,
+    "median_leverage": 0.9981739380770198,
+    "pct_sessions_levered": 49.599507085643864,
+    "pct_sessions_at_cap": 0.0,
+    "pct_sessions_at_floor": 4.867529266789895,
+    "financing_paid_total_pct": 8.376800541016133,
+    "cash_earned_total_pct": 4.30942873267133,
+    "overlay_cost_total_pct": 4.533124196198893,
+    "sigma_targets_chosen": [
+      0.12
+    ]
+  },
+  "fixed_12_futures_monthly": {
+    "financing_model": "futures",
+    "cadence": "monthly",
+    "sigma_target": 0.12,
+    "blind": {
+      "total_return_pct": 223.0050205325293,
+      "cagr_pct": 19.57959322877505,
+      "sharpe": 1.3708738895195027,
+      "sortino": 1.8858241591535791,
+      "max_drawdown_pct": -26.404481629748943,
+      "calmar": 0.7415253782795513,
+      "ann_vol_pct": 14.013346415789835,
+      "n_sessions": 1623
+    },
+    "mean_leverage": 1.0118695786450769
+  },
+  "fixed_15_futures_monthly": {
+    "financing_model": "futures",
+    "cadence": "monthly",
+    "sigma_target": 0.15,
+    "blind": {
+      "total_return_pct": 278.33641617858933,
+      "cagr_pct": 22.49812274076255,
+      "sharpe": 1.2717198183715597,
+      "sortino": 1.7412008243562243,
+      "max_drawdown_pct": -32.05349468729919,
+      "calmar": 0.7018929748610894,
+      "ann_vol_pct": 17.47204951976265,
+      "n_sessions": 1623
+    },
+    "mean_leverage": 1.260704519175242
+  },
+  "fixed_18_futures_monthly": {
+    "financing_model": "futures",
+    "cadence": "monthly",
+    "sigma_target": 0.18,
+    "blind": {
+      "total_return_pct": 353.66821113257254,
+      "cagr_pct": 25.937777818512053,
+      "sharpe": 1.2455271776482837,
+      "sortino": 1.7061072468712146,
+      "max_drawdown_pct": -36.063013735029706,
+      "calmar": 0.7192348928208812,
+      "ann_vol_pct": 20.589518496174634,
+      "n_sessions": 1623
+    },
+    "mean_leverage": 1.481050143184877
+  },
+  "fixed_22_futures_monthly": {
+    "financing_model": "futures",
+    "cadence": "monthly",
+    "sigma_target": 0.22,
+    "blind": {
+      "total_return_pct": 460.9050703617818,
+      "cagr_pct": 30.079703072398512,
+      "sharpe": 1.238542016174661,
+      "sortino": 1.6934907109048705,
+      "max_drawdown_pct": -41.139929516861784,
+      "calmar": 0.7311559214040442,
+      "ann_vol_pct": 23.996415798062184,
+      "n_sessions": 1623
+    },
+    "mean_leverage": 1.7127673983773661
+  },
+  "fixed_12_futures_daily": {
+    "financing_model": "futures",
+    "cadence": "daily",
+    "sigma_target": 0.12,
+    "blind": {
+      "total_return_pct": 236.57163188425048,
+      "cagr_pct": 20.33225932339169,
+      "sharpe": 1.5441021441078042,
+      "sortino": 2.175717644276499,
+      "max_drawdown_pct": -17.806994115147567,
+      "calmar": 1.1418131096082071,
+      "ann_vol_pct": 12.743099393288002,
+      "n_sessions": 1623
+    },
+    "mean_leverage": 1.0054464413683613
+  },
+  "fixed_15_futures_daily": {
+    "financing_model": "futures",
+    "cadence": "daily",
+    "sigma_target": 0.15,
+    "blind": {
+      "total_return_pct": 293.3182704006485,
+      "cagr_pct": 23.225781886267406,
+      "sharpe": 1.4230050849701972,
+      "sortino": 1.9912177064466885,
+      "max_drawdown_pct": -21.91580872606309,
+      "calmar": 1.0597729783362475,
+      "ann_vol_pct": 15.843085106467147,
+      "n_sessions": 1623
+    },
+    "mean_leverage": 1.2521893859086772
+  },
+  "fixed_18_futures_daily": {
+    "financing_model": "futures",
+    "cadence": "daily",
+    "sigma_target": 0.18,
+    "blind": {
+      "total_return_pct": 360.6316310016125,
+      "cagr_pct": 26.23067662573073,
+      "sharpe": 1.3602212443343726,
+      "sortino": 1.896920041826656,
+      "max_drawdown_pct": -25.851313192154556,
+      "calmar": 1.014674822542141,
+      "ann_vol_pct": 18.753077123087134,
+      "n_sessions": 1623
+    },
+    "mean_leverage": 1.4759721880459693
+  },
+  "fixed_22_futures_daily": {
+    "financing_model": "futures",
+    "cadence": "daily",
+    "sigma_target": 0.22,
+    "blind": {
+      "total_return_pct": 452.1200453706364,
+      "cagr_pct": 29.766916123675745,
+      "sharpe": 1.3206402176983463,
+      "sortino": 1.8394257390301665,
+      "max_drawdown_pct": -30.192501338823142,
+      "calmar": 0.9859042743636429,
+      "ann_vol_pct": 21.944565143810653,
+      "n_sessions": 1623
+    },
+    "mean_leverage": 1.7086833567113489
+  },
+  "delever_only_12_monthly": {
+    "financing_model": "futures",
+    "cadence": "monthly",
+    "sigma_target": 0.12,
+    "leverage_cap": 1.0,
+    "blind": {
+      "total_return_pct": 217.35044489665833,
+      "cagr_pct": 19.25794792023938,
+      "sharpe": 1.4887963071539632,
+      "sortino": 2.0530761882070494,
+      "max_drawdown_pct": -23.725957873239768,
+      "calmar": 0.8116826314506863,
+      "ann_vol_pct": 12.591321801277605,
+      "n_sessions": 1623
+    },
+    "mean_leverage": 0.8990079953164934
+  },
+  "delever_only_15_monthly": {
+    "financing_model": "futures",
+    "cadence": "monthly",
+    "sigma_target": 0.15,
+    "leverage_cap": 1.0,
+    "blind": {
+      "total_return_pct": 237.53610973104924,
+      "cagr_pct": 20.38478295865991,
+      "sharpe": 1.4983909271610119,
+      "sortino": 2.0731140783426656,
+      "max_drawdown_pct": -23.725957873239768,
+      "calmar": 0.8591763952195022,
+      "ann_vol_pct": 13.203414090311572,
+      "n_sessions": 1623
+    },
+    "mean_leverage": 0.9517935406070711
+  },
+  "delever_only_18_monthly": {
+    "financing_model": "futures",
+    "cadence": "monthly",
+    "sigma_target": 0.18,
+    "leverage_cap": 1.0,
+    "blind": {
+      "total_return_pct": 246.90962256808388,
+      "cagr_pct": 20.88872922690239,
+      "sharpe": 1.49550235009403,
+      "sortino": 2.073716130141904,
+      "max_drawdown_pct": -23.725957873239768,
+      "calmar": 0.8804166870102449,
+      "ann_vol_pct": 13.54426207710919,
+      "n_sessions": 1623
+    },
+    "mean_leverage": 0.973600015838865
+  },
+  "delever_only_22_monthly": {
+    "financing_model": "futures",
+    "cadence": "monthly",
+    "sigma_target": 0.22,
+    "leverage_cap": 1.0,
+    "blind": {
+      "total_return_pct": 254.3547824653034,
+      "cagr_pct": 21.28084332258613,
+      "sharpe": 1.4863060104001893,
+      "sortino": 2.0639647468145226,
+      "max_drawdown_pct": -23.725957873239768,
+      "calmar": 0.8969434842750246,
+      "ann_vol_pct": 13.881483132902916,
+      "n_sessions": 1623
+    },
+    "mean_leverage": 0.9879280306512637
+  },
+  "delever_only_12_daily": {
+    "financing_model": "futures",
+    "cadence": "daily",
+    "sigma_target": 0.12,
+    "leverage_cap": 1.0,
+    "blind": {
+      "total_return_pct": 220.11525586448207,
+      "cagr_pct": 19.41581830752257,
+      "sharpe": 1.6115927101281422,
+      "sortino": 2.278631513522792,
+      "max_drawdown_pct": -17.021273249167656,
+      "calmar": 1.1406795498375544,
+      "ann_vol_pct": 11.642233407673439,
+      "n_sessions": 1623
+    },
+    "mean_leverage": 0.8970590036842337
+  },
+  "delever_only_15_daily": {
+    "financing_model": "futures",
+    "cadence": "daily",
+    "sigma_target": 0.15,
+    "leverage_cap": 1.0,
+    "blind": {
+      "total_return_pct": 236.64867702916717,
+      "cagr_pct": 20.33645974053957,
+      "sharpe": 1.5586004109530778,
+      "sortino": 2.186669526777906,
+      "max_drawdown_pct": -19.82225427300216,
+      "calmar": 1.025940816844316,
+      "ann_vol_pct": 12.616920499477239,
+      "n_sessions": 1623
+    },
+    "mean_leverage": 0.9517245033547489
+  },
+  "delever_only_18_daily": {
+    "financing_model": "futures",
+    "cadence": "daily",
+    "sigma_target": 0.18,
+    "leverage_cap": 1.0,
+    "blind": {
+      "total_return_pct": 240.24202306540064,
+      "cagr_pct": 20.5314658232004,
+      "sharpe": 1.50991736104209,
+      "sortino": 2.1061781426444557,
+      "max_drawdown_pct": -21.893400089464276,
+      "calmar": 0.93779247349893,
+      "ann_vol_pct": 13.181957136360628,
+      "n_sessions": 1623
+    },
+    "mean_leverage": 0.9737231787295194
+  },
+  "delever_only_22_daily": {
+    "financing_model": "futures",
+    "cadence": "daily",
+    "sigma_target": 0.22,
+    "leverage_cap": 1.0,
+    "blind": {
+      "total_return_pct": 244.3239470541839,
+      "cagr_pct": 20.75088010258117,
+      "sharpe": 1.4689137425310794,
+      "sortino": 2.0338966485992303,
+      "max_drawdown_pct": -23.55143650214474,
+      "calmar": 0.8810876610728805,
+      "ann_vol_pct": 13.727252725197417,
+      "n_sessions": 1623
+    },
+    "mean_leverage": 0.9885424354492166
+  },
+  "wf_futures_monthly_wide_calmar": {
+    "grid": [
+      0.08,
+      0.1,
+      0.12,
+      0.15,
+      0.18,
+      0.22,
+      0.28,
+      0.35
+    ],
+    "select_by": "calmar",
+    "blind": {
+      "total_return_pct": 162.22088053839698,
+      "cagr_pct": 15.8374381124746,
+      "sharpe": 1.606614115706849,
+      "sortino": 2.240622083636584,
+      "max_drawdown_pct": -18.201597073772035,
+      "calmar": 0.8701125537657287,
+      "ann_vol_pct": 9.613630116834674,
+      "n_sessions": 1623
+    },
+    "mean_leverage": 0.692300528776556,
+    "sigma_targets_chosen": [
+      0.08
+    ],
+    "note": "diagnostic only -- the brief pre-specified the 12/15/18/22 grid"
+  },
+  "wf_futures_monthly_wide_cagr_capped": {
+    "grid": [
+      0.08,
+      0.1,
+      0.12,
+      0.15,
+      0.18,
+      0.22,
+      0.28,
+      0.35
+    ],
+    "select_by": "cagr_capped",
+    "blind": {
+      "total_return_pct": 188.54927408644934,
+      "cagr_pct": 17.540071310186022,
+      "sharpe": 1.5139797865259075,
+      "sortino": 2.1153098979304286,
+      "max_drawdown_pct": -18.201597073772035,
+      "calmar": 0.9636556198390277,
+      "ann_vol_pct": 11.301212537555793,
+      "n_sessions": 1623
+    },
+    "mean_leverage": 0.8316958564797992,
+    "sigma_targets_chosen": [
+      0.08,
+      0.1
+    ],
+    "note": "diagnostic only -- the brief pre-specified the 12/15/18/22 grid"
+  },
+  "wf_futures_monthly_nifty_overlay": {
+    "financing_model": "futures",
+    "cadence": "monthly",
+    "note": "levered increment earns NIFTY500, not the blend -- real overlay tracking error",
+    "blind": {
+      "total_return_pct": 182.47282844530295,
+      "cagr_pct": 17.15917294490761,
+      "sharpe": 1.195408857035072,
+      "sortino": 1.6310058126022364,
+      "max_drawdown_pct": -27.65356313803915,
+      "calmar": 0.620504954795649,
+      "ann_vol_pct": 14.369154085792918,
+      "n_sessions": 1623
+    },
+    "mean_leverage": 1.0118695786450769
+  },
+  "baseline_L1": {
+    "financing_model": null,
+    "cadence": null,
+    "blind": {
+      "total_return_pct": 274.3509980689237,
+      "cagr_pct": 22.30044545005272,
+      "sharpe": 1.521839888813927,
+      "sortino": 2.1362532517723656,
+      "max_drawdown_pct": -23.725957873239768,
+      "calmar": 0.9399176028717953,
+      "ann_vol_pct": 14.141852954550254,
+      "n_sessions": 1623
+    },
+    "full_period": {
+      "total_return_pct": 391.8089877350613,
+      "cagr_pct": 18.311923115284312,
+      "sharpe": 1.4029061457239105,
+      "sortino": 1.986063052313724,
+      "max_drawdown_pct": -23.7259578732398,
+      "calmar": 0.7718096446566691,
+      "ann_vol_pct": 12.831743431979337,
+      "n_sessions": 2339
+    },
+    "mean_leverage": 1.0
+  },
+  "crash_anatomy": {
+    "covid_2020": {
+      "leverage_on_first_session": 1.3281955397766698,
+      "max_leverage": 1.608281136680624,
+      "min_leverage": 0.5,
+      "sessions_to_reach_min_leverage": 64,
+      "baseline_drawdown_pct": -23.725957873239768,
+      "levered_drawdown_pct": -26.404481629748943,
+      "baseline_window_return_pct": 10.556300928976814,
+      "levered_window_return_pct": 2.0733894331756986
+    },
+    "stress_2025": {
+      "leverage_on_first_session": 0.9269026972427511,
+      "max_leverage": 1.5687054710380404,
+      "min_leverage": 0.718363212681616,
+      "sessions_to_reach_min_leverage": 81,
+      "baseline_drawdown_pct": -6.99394486210706,
+      "levered_drawdown_pct": -10.979566038988276,
+      "baseline_window_return_pct": 25.808043900300316,
+      "levered_window_return_pct": 22.77906851102682
+    }
+  },
+  "rupees_from_10L_blind": {
+    "baseline_L1": 3739145.0,
+    "wf_futures_monthly": 3224605.0,
+    "wf_futures_monthly_cagrcap": 3224605.0,
+    "wf_futures_daily": 3812456.0,
+    "wf_futures_daily_cagrcap": 3358856.0,
+    "wf_mtf_monthly": 3032584.0,
+    "wf_mtf_monthly_cagrcap": 3032584.0,
+    "wf_mtf_daily": 3096355.0,
+    "wf_mtf_daily_cagrcap": 3096355.0,
+    "fixed_12_futures_monthly": 3224605.0,
+    "fixed_15_futures_monthly": 3774996.0,
+    "fixed_18_futures_monthly": 4524261.0,
+    "fixed_22_futures_monthly": 5593626.0,
+    "fixed_12_futures_daily": 3358856.0,
+    "fixed_15_futures_daily": 3922751.0,
+    "fixed_18_futures_daily": 4593649.0,
+    "fixed_22_futures_daily": 5506017.0,
+    "delever_only_12_monthly": 3169804.0,
+    "delever_only_15_monthly": 3371426.0,
+    "delever_only_18_monthly": 3465052.0,
+    "delever_only_22_monthly": 3539416.0,
+    "delever_only_12_daily": 3197420.0,
+    "delever_only_15_daily": 3362562.0,
+    "delever_only_18_daily": 3398453.0,
+    "delever_only_22_daily": 3439225.0,
+    "wf_futures_monthly_wide_calmar": 2619519.0,
+    "wf_futures_monthly_wide_cagr_capped": 2882533.0,
+    "wf_futures_monthly_nifty_overlay": 2831137.0
+  }
+}

@@ -1,0 +1,27 @@
+# wf_calm_fresh_top500
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest
+# argv: python3 wf_all_market.py --family calm_fresh --universe top500 --out outputs/wf_calm_fresh_top500_rerun3
+# started: 2026-08-01T20:52:00+00:00
+
+loading 3076 ever-members of top500 (top500) from all_market_adjusted.parquet
+  store: 1956 symbols with bars in window
+  eligible names/day: min 485 median 498 max 500
+  sessions 2016-01-01 -> 2026-07-24 (2612)
+  verified against wf_rotate3::rotate3_score on 6 sampled dates
+6 parameter combos x 9 folds (expanding train from 2016-01-01, 12m tests, objective sharpe)
+  fold 1/9 [2018-01-01..2018-12-31]: chose n30_strict (train sharpe 1.47) -> OOS -16.0%
+  fold 2/9 [2019-01-01..2019-12-31]: chose n10_strict (train sharpe 0.52) -> OOS +17.3%
+  fold 3/9 [2020-01-01..2020-12-31]: chose n10_strict (train sharpe 0.70) -> OOS +17.3%
+  fold 4/9 [2021-01-01..2021-12-31]: chose n10_loose (train sharpe 0.72) -> OOS +50.5%
+  fold 5/9 [2022-01-01..2022-12-31]: chose n10_strict (train sharpe 1.04) -> OOS +11.7%
+  fold 6/9 [2023-01-01..2023-12-31]: chose n20_loose (train sharpe 1.02) -> OOS +41.5%
+  fold 7/9 [2024-01-01..2024-12-31]: chose n20_loose (train sharpe 1.14) -> OOS +16.9%
+  fold 8/9 [2025-01-01..2025-12-31]: chose n20_loose (train sharpe 1.14) -> OOS +9.9%
+  fold 9/9 [2026-01-01..2026-07-24]: chose n20_loose (train sharpe 1.00) -> OOS +3.6%
+hindsight reference: best single parameter set over the whole span
+  n20_loose: CAGR 17.5031%  Sharpe 0.9395  MaxDD -38.6618%
+
+Stitched OOS 2018-01-01 -> 2026-07-24: CAGR 16.36%  Sharpe 0.85  MaxDD -39.3%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 28.13%  Sharpe 1.32  MaxDD -21.3%
+wrote outputs/wf_calm_fresh_top500_rerun3  (24867s)
+total 24895s

@@ -1,0 +1,25 @@
+{
+  "artifact_contract_version": 2,
+  "beats_static_after_costs": false,
+  "cagr_pct": 23.010058589631633,
+  "code_sha256": "27212a9962fd49fa07fb5ee1512478766f3731cb12fb4bb8053d5eb020c42815",
+  "data_generation_id": "20260812T115652.406683Z-cc4c723088b1",
+  "data_generation_legacy": false,
+  "data_manifest_sha256": "20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+  "data_sha256": "35842f088d4f91b3840565306b20be5787ab605bb16e2f4b8606dd6972c816e6",
+  "end": "2026-07-24",
+  "max_drawdown_pct": -28.140336388949606,
+  "mode": "portfolio-walkforward",
+  "primary_model": "ridge",
+  "research_label": "fold-causal, research-selected challenger; never untouched",
+  "run_type": "study_aggregate",
+  "sharpe": 1.5603560592125423,
+  "start": "2017-01-02",
+  "static_control": {
+    "cagr_pct": 21.91781351851678,
+    "max_drawdown_pct": -25.47158557630581,
+    "sharpe": 1.5749924052817432
+  },
+  "strategy": "ml_anchored_residual_top1000_g15_clean",
+  "universe": "top1000"
+}

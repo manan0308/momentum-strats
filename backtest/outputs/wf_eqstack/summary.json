@@ -1,0 +1,352 @@
+{
+  "strategy": "eqstack_replication",
+  "mode": "nav-blend",
+  "headline_variant": "eqstack_70_30_blind",
+  "headline_note": "top-level metrics are the STACK curve of eqstack_70_30_blind (book + always-on diversifier). Posture: MOM sleeve blind; VCP sleeve: BLIND - ten 12-month walk-forward folds on our engine. CAVEAT: sig_vcp is transcribed exactly, but sw.py's chandelier 3.0xATR trail and EMA50-break exit have no event-mode equivalent and are replaced by a searched profit target plus a 60-session hold cap (see that run's summary.json, exit_policy.not_represented_by_engine). The 2.0xATR initial stop is faithful. Exits are what let a VCP winner run, so this sleeve's return is understated by an unknown amount relative to the sleeve fable actually specified.. This is a NAV-level blend of sleeves built elsewhere, NOT a single blind walk-forward - see `variants` for each component and its own control.",
+  "start": "2017-01-02",
+  "end": "2026-07-24",
+  "universe": "n/a - blend of pre-built sleeve curves; each sleeve carries its own",
+  "price_source": "sleeve NAVs + data/overlays/{GOLDBEES,LTGILTBEES}.csv",
+  "cost_model": "inherited from each sleeve's own run; the 70/30 mix is not re-costed",
+  "rebalance": "daily-rebalanced mix (per 10_stack.py), sleeves keep their own cadence",
+  "n_folds": null,
+  "select_by": null,
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "cagr_pct": 16.66,
+  "sharpe": 1.018,
+  "max_drawdown_pct": -29.9,
+  "calmar": 0.557,
+  "ann_vol_pct": 16.87,
+  "book_only": {
+    "cagr_pct": 13.65,
+    "sharpe": 0.902,
+    "max_drawdown_pct": -32.08,
+    "calmar": 0.425,
+    "ann_vol_pct": 15.9
+  },
+  "study": "eqstack_exact_construction",
+  "spec_source": "strategies/fable15/engine/10_stack.py (LOCKED)",
+  "blend_mom": 0.7,
+  "diversifier": {
+    "gold": "+0.25x GOLDBEES, excess of 0.065/yr financing",
+    "gilt": "+0.25x LTGILTBEES, excess of 0.065/yr financing",
+    "always_on": true
+  },
+  "short_leg": {
+    "included": false,
+    "reason": "ADJUDICATED, not omitted. wf_regime_stack walk-forwarded a breadth-triggered defensive switch on this panel: it activated in six years and helped in one, finishing 17.03% / 0.93 / -39.8% against the unhedged book's 18.48% / 0.97 / -37.6%. See results/WALKFORWARD_LEADERBOARD.md, Addendum - Regime-Switching Crash Hedge."
+  },
+  "sleeves": {
+    "mom": {
+      "source": "backtest/outputs/wf_ram15/equity_curve.csv",
+      "posture": "BLIND - ten 12-month walk-forward folds, net of costs"
+    },
+    "vcp": [
+      {
+        "tag": "blind",
+        "source": "backtest/outputs/wf_swing_vcp/equity_curve.csv",
+        "posture": "BLIND - ten 12-month walk-forward folds on our engine. CAVEAT: sig_vcp is transcribed exactly, but sw.py's chandelier 3.0xATR trail and EMA50-break exit have no event-mode equivalent and are replaced by a searched profit target plus a 60-session hold cap (see that run's summary.json, exit_policy.not_represented_by_engine). The 2.0xATR initial stop is faithful. Exits are what let a VCP winner run, so this sleeve's return is understated by an unknown amount relative to the sleeve fable actually specified."
+      },
+      {
+        "tag": "fable",
+        "source": "strategies/fable15/results/nav_stack_vcp_full.csv",
+        "posture": "NOT BLIND - fable15 in-sample export; exits and slot count were tuned on the window it covers"
+      }
+    ]
+  },
+  "variants": {
+    "eqstack_70_30_blind": {
+      "posture": "MOM sleeve blind; VCP sleeve: BLIND - ten 12-month walk-forward folds on our engine. CAVEAT: sig_vcp is transcribed exactly, but sw.py's chandelier 3.0xATR trail and EMA50-break exit have no event-mode equivalent and are replaced by a searched profit target plus a 60-session hold cap (see that run's summary.json, exit_policy.not_represented_by_engine). The 2.0xATR initial stop is faithful. Exits are what let a VCP winner run, so this sleeve's return is understated by an unknown amount relative to the sleeve fable actually specified.",
+      "note": "the LOCKED 10_stack.py spec minus the tactical short leg",
+      "start": "2017-01-02",
+      "end": "2026-07-24",
+      "book": {
+        "cagr_pct": 13.65,
+        "sharpe": 0.902,
+        "max_drawdown_pct": -32.08,
+        "calmar": 0.425,
+        "ann_vol_pct": 15.9
+      },
+      "stack": {
+        "cagr_pct": 16.66,
+        "sharpe": 1.018,
+        "max_drawdown_pct": -29.9,
+        "calmar": 0.557,
+        "ann_vol_pct": 16.87
+      },
+      "gilt_live_from": "2019-10-31",
+      "yearly_stack_pct": {
+        "2017": 29.0,
+        "2018": -17.18,
+        "2019": 11.76,
+        "2020": 37.66,
+        "2021": 54.84,
+        "2022": -5.93,
+        "2023": 35.99,
+        "2024": 14.1,
+        "2025": 7.16,
+        "2026": 7.43
+      },
+      "yearly_book_pct": {
+        "2017": 30.03,
+        "2018": -17.18,
+        "2019": 7.97,
+        "2020": 28.84,
+        "2021": 61.95,
+        "2022": -6.19,
+        "2023": 33.57,
+        "2024": 10.18,
+        "2025": -5.09,
+        "2026": 6.88
+      }
+    },
+    "momonly_window_blind": {
+      "posture": "BLIND",
+      "note": "100% MOM sleeve over the blind VCP sleeve's exact window; the control that isolates what the 30% VCP allocation contributed",
+      "start": "2017-01-02",
+      "end": "2026-07-24",
+      "book": {
+        "cagr_pct": 19.05,
+        "sharpe": 0.931,
+        "max_drawdown_pct": -38.39,
+        "calmar": 0.496,
+        "ann_vol_pct": 21.68
+      },
+      "stack": {
+        "cagr_pct": 22.19,
+        "sharpe": 1.024,
+        "max_drawdown_pct": -36.38,
+        "calmar": 0.61,
+        "ann_vol_pct": 22.47
+      },
+      "gilt_live_from": "2019-10-31",
+      "yearly_stack_pct": {
+        "2017": 37.6,
+        "2018": -17.82,
+        "2019": 17.23,
+        "2020": 38.03,
+        "2021": 88.86,
+        "2022": -3.53,
+        "2023": 46.39,
+        "2024": 17.74,
+        "2025": 4.79,
+        "2026": 10.48
+      },
+      "yearly_book_pct": {
+        "2017": 38.66,
+        "2018": -17.82,
+        "2019": 13.25,
+        "2020": 29.18,
+        "2021": 97.53,
+        "2022": -3.8,
+        "2023": 43.78,
+        "2024": 13.74,
+        "2025": -7.16,
+        "2026": 10.08
+      }
+    },
+    "eqstack_70_30_fable": {
+      "posture": "MOM sleeve blind; VCP sleeve: NOT BLIND - fable15 in-sample export; exits and slot count were tuned on the window it covers",
+      "note": "the LOCKED 10_stack.py spec minus the tactical short leg",
+      "start": "2020-07-01",
+      "end": "2026-07-10",
+      "book": {
+        "cagr_pct": 24.93,
+        "sharpe": 1.316,
+        "max_drawdown_pct": -24.96,
+        "calmar": 0.999,
+        "ann_vol_pct": 18.56
+      },
+      "stack": {
+        "cagr_pct": 28.13,
+        "sharpe": 1.388,
+        "max_drawdown_pct": -26.17,
+        "calmar": 1.075,
+        "ann_vol_pct": 19.6
+      },
+      "gilt_live_from": "2019-10-31",
+      "yearly_stack_pct": {
+        "2020": 44.91,
+        "2021": 70.73,
+        "2022": -5.97,
+        "2023": 44.48,
+        "2024": 10.14,
+        "2025": 4.21,
+        "2026": 12.44
+      },
+      "yearly_book_pct": {
+        "2020": 45.4,
+        "2021": 78.55,
+        "2022": -6.24,
+        "2023": 41.89,
+        "2024": 6.37,
+        "2025": -7.72,
+        "2026": 11.58
+      }
+    },
+    "momonly_window_fable": {
+      "posture": "BLIND",
+      "note": "100% MOM sleeve over the fable VCP sleeve's exact window; the control that isolates what the 30% VCP allocation contributed",
+      "start": "2020-07-01",
+      "end": "2026-07-10",
+      "book": {
+        "cagr_pct": 30.17,
+        "sharpe": 1.279,
+        "max_drawdown_pct": -32.44,
+        "calmar": 0.93,
+        "ann_vol_pct": 23.11
+      },
+      "stack": {
+        "cagr_pct": 33.46,
+        "sharpe": 1.343,
+        "max_drawdown_pct": -33.54,
+        "calmar": 0.998,
+        "ann_vol_pct": 24.09
+      },
+      "gilt_live_from": "2019-10-31",
+      "yearly_stack_pct": {
+        "2020": 48.21,
+        "2021": 88.86,
+        "2022": -3.53,
+        "2023": 46.39,
+        "2024": 17.74,
+        "2025": 4.79,
+        "2026": 14.82
+      },
+      "yearly_book_pct": {
+        "2020": 48.71,
+        "2021": 97.53,
+        "2022": -3.8,
+        "2023": 43.78,
+        "2024": 13.74,
+        "2025": -7.16,
+        "2026": 14.08
+      }
+    },
+    "momonly_100_0": {
+      "posture": "BLIND - every component walk-forwarded on this engine",
+      "note": "100% MOM sleeve + the same always-on diversifier; no VCP, no short leg",
+      "start": "2017-01-02",
+      "end": "2026-07-24",
+      "book": {
+        "cagr_pct": 19.05,
+        "sharpe": 0.931,
+        "max_drawdown_pct": -38.39,
+        "calmar": 0.496,
+        "ann_vol_pct": 21.68
+      },
+      "stack": {
+        "cagr_pct": 22.19,
+        "sharpe": 1.024,
+        "max_drawdown_pct": -36.38,
+        "calmar": 0.61,
+        "ann_vol_pct": 22.47
+      },
+      "gilt_live_from": "2019-10-31",
+      "yearly_stack_pct": {
+        "2017": 37.6,
+        "2018": -17.82,
+        "2019": 17.23,
+        "2020": 38.03,
+        "2021": 88.86,
+        "2022": -3.53,
+        "2023": 46.39,
+        "2024": 17.74,
+        "2025": 4.79,
+        "2026": 10.48
+      },
+      "yearly_book_pct": {
+        "2017": 38.66,
+        "2018": -17.82,
+        "2019": 13.25,
+        "2020": 29.18,
+        "2021": 97.53,
+        "2022": -3.8,
+        "2023": 43.78,
+        "2024": 13.74,
+        "2025": -7.16,
+        "2026": 10.08
+      }
+    }
+  },
+  "benchmarks": {
+    "eqstack_70_30_blind": {
+      "NIFTY500": {
+        "cagr_pct": 13.21,
+        "sharpe": 0.858,
+        "max_drawdown_pct": -38.3,
+        "calmar": 0.345
+      },
+      "NIFTY_MIDCAP150": {
+        "cagr_pct": 17.7,
+        "sharpe": 1.026,
+        "max_drawdown_pct": -44.23,
+        "calmar": 0.4
+      }
+    },
+    "momonly_window_blind": {
+      "NIFTY500": {
+        "cagr_pct": 13.21,
+        "sharpe": 0.858,
+        "max_drawdown_pct": -38.3,
+        "calmar": 0.345
+      },
+      "NIFTY_MIDCAP150": {
+        "cagr_pct": 17.7,
+        "sharpe": 1.026,
+        "max_drawdown_pct": -44.23,
+        "calmar": 0.4
+      }
+    },
+    "eqstack_70_30_fable": {
+      "NIFTY500": {
+        "cagr_pct": 18.14,
+        "sharpe": 1.222,
+        "max_drawdown_pct": -18.84,
+        "calmar": 0.963
+      },
+      "NIFTY_MIDCAP150": {
+        "cagr_pct": 26.43,
+        "sharpe": 1.486,
+        "max_drawdown_pct": -21.59,
+        "calmar": 1.224
+      }
+    },
+    "momonly_window_fable": {
+      "NIFTY500": {
+        "cagr_pct": 18.14,
+        "sharpe": 1.222,
+        "max_drawdown_pct": -18.84,
+        "calmar": 0.963
+      },
+      "NIFTY_MIDCAP150": {
+        "cagr_pct": 26.43,
+        "sharpe": 1.486,
+        "max_drawdown_pct": -21.59,
+        "calmar": 1.224
+      }
+    },
+    "momonly_100_0": {
+      "NIFTY500": {
+        "cagr_pct": 13.21,
+        "sharpe": 0.858,
+        "max_drawdown_pct": -38.3,
+        "calmar": 0.345
+      },
+      "NIFTY_MIDCAP150": {
+        "cagr_pct": 17.7,
+        "sharpe": 1.026,
+        "max_drawdown_pct": -44.23,
+        "calmar": 0.4
+      }
+    }
+  },
+  "caveats": [
+    "The sleeves are blended at the NAV level, so the mix is not re-costed: the daily rebalance between MOM and VCP implied by a constant 70/30 is free here. 10_stack.py has the same property.",
+    "Cash earns 0% inside the equity sleeves; the diversifier is charged 6.5%/yr financing on its notional, per the fable spec.",
+    "LTGILTBEES did not trade before 2019-10-31, so the gilt half of the diversifier is absent for the first years of the wider window."
+  ]
+}

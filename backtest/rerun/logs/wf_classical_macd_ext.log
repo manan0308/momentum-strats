@@ -1,0 +1,27 @@
+# wf_classical_macd_ext
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest
+# argv: python3 wf_classical_overlays.py --study classical --family macd --grid w=0;clip=0.0,0.25,0.5,0.65,0.8 --out outputs/wf_classical_macd_ext_rerun3
+# started: 2026-08-02T05:00:58+00:00
+
+loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+  macd: 5 distinct combos after de-duplicating clips that select the same book
+5 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests, objective sharpe)
+    computing macd signal frame (w=0) ...
+  fold 1/10 [2017-01-01..2017-12-31]: chose macd_clip0.65 (train sharpe 1.37) -> OOS +31.3%
+  fold 2/10 [2018-01-01..2018-12-31]: chose macd_clip0.65 (train sharpe 1.64) -> OOS -12.1%
+  fold 3/10 [2019-01-01..2019-12-31]: chose macd_clip0.8 (train sharpe 1.18) -> OOS +9.8%
+  fold 4/10 [2020-01-01..2020-12-31]: chose macd_clip0.8 (train sharpe 1.12) -> OOS +25.1%
+  fold 5/10 [2021-01-01..2021-12-31]: chose macd_clip0.8 (train sharpe 1.10) -> OOS +36.8%
+  fold 6/10 [2022-01-01..2022-12-31]: chose macd_clip0.8 (train sharpe 1.22) -> OOS +8.8%
+  fold 7/10 [2023-01-01..2023-12-31]: chose macd_clip0.8 (train sharpe 1.13) -> OOS +37.0%
+  fold 8/10 [2024-01-01..2024-12-31]: chose macd_clip0.8 (train sharpe 1.21) -> OOS +13.7%
+  fold 9/10 [2025-01-01..2025-12-31]: chose macd_clip0.8 (train sharpe 1.21) -> OOS +3.7%
+  fold 10/10 [2026-01-01..2026-07-24]: chose macd_clip0.8 (train sharpe 1.10) -> OOS +6.1%
+hindsight reference: best single parameter set over the whole span
+  macd_clip0.8: CAGR 19.2034%  Sharpe 1.0567  MaxDD -36.5049%
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR 15.75%  Sharpe 0.94  MaxDD -37.7%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 23.37%  Sharpe 1.33  MaxDD -24.8%
+wrote outputs/wf_classical_macd_ext_rerun3  (43s)

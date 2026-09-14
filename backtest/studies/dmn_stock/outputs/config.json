@@ -1,0 +1,354 @@
+{
+  "argv": [],
+  "paper": "Zohren, Columbia/Bloomberg deck pp.7-9, 18 (DMN + CPD, Sharpe loss)",
+  "panel": {
+    "symbols": 1089,
+    "sessions": 3351,
+    "coverage": {
+      "source": "canonical_all_market_adjusted",
+      "price_path": "/Users/mananagarwal/Desktop/consolidated momentum/data/db/generations/20260810T062449.687895Z-c32ea3375bf1/all_market_adjusted.parquet",
+      "requested_aliases": 1098,
+      "loaded_aliases": 1089,
+      "missing": 9,
+      "missing_aliases": [
+        "DUMMYABFRL",
+        "DUMMYHDLVR",
+        "DUMMYITC",
+        "DUMMYRAYMD",
+        "DUMMYRAYMN",
+        "DUMMYSANOF",
+        "DUMMYSIEMS",
+        "DUMMYSKFIN",
+        "DUMMYTATAM"
+      ],
+      "inactive_in_window": 0,
+      "legacy_pit_prices": false
+    }
+  },
+  "universe": "pit_nifty500;turnover>=1cr/63d;close>EMA200;ret126>0;vol63<=median  -> top-30 by 12-1 momentum",
+  "channels": [
+    "nret_1",
+    "nret_21",
+    "nret_63",
+    "nret_126",
+    "nret_252",
+    "macd_8_24",
+    "macd_16_48",
+    "macd_32_96",
+    "cpd21_severity",
+    "cpd21_location",
+    "cpd63_severity",
+    "cpd63_location"
+  ],
+  "channel_ablation": "full",
+  "model": {
+    "kind": "LSTM",
+    "hidden": 16,
+    "layers": 1,
+    "dropout": 0.1,
+    "seq_len": 63,
+    "head": "softmax over candidates, 15% cap"
+  },
+  "loss": {
+    "objective": "-annualised Sharpe of net portfolio returns",
+    "turnover_penalty_bps": 20.0,
+    "horizon_sessions": 21,
+    "samples": "every session, stride 2"
+  },
+  "walk_forward": {
+    "train_start": "2014-01-01",
+    "first_test_year": 2017,
+    "retrain": "yearly, expanding",
+    "purge": "label end date",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "max_epochs": 40,
+    "patience": 8
+  },
+  "costs": {
+    "groww": {
+      "cost_model": "groww",
+      "cost_bps": 10.0,
+      "slippage_bps": 5.0
+    },
+    "stress": {
+      "cost_model": "flat",
+      "cost_bps": 25.0,
+      "slippage_bps": 0.0
+    }
+  },
+  "folds": [
+    {
+      "fold": 2017,
+      "test_start": "2017-01-01",
+      "test_end": "2017-12-31",
+      "n_train": 293,
+      "n_val": 54,
+      "n_test_dates": 12,
+      "trained_through": "2016-12-30",
+      "best_epoch_by_seed": {
+        "0": 3,
+        "1": 1,
+        "2": 5
+      },
+      "best_val_sharpe_by_seed": {
+        "0": 0.3764,
+        "1": 0.3749,
+        "2": 0.3878
+      },
+      "mean_best_val_sharpe": 0.3797,
+      "epochs_run_by_seed": {
+        "0": 12,
+        "1": 10,
+        "2": 14
+      }
+    },
+    {
+      "fold": 2018,
+      "test_start": "2018-01-01",
+      "test_end": "2018-12-31",
+      "n_train": 399,
+      "n_val": 72,
+      "n_test_dates": 12,
+      "trained_through": "2017-12-29",
+      "best_epoch_by_seed": {
+        "0": 0,
+        "1": 0,
+        "2": 1
+      },
+      "best_val_sharpe_by_seed": {
+        "0": 4.2924,
+        "1": 4.2917,
+        "2": 4.2669
+      },
+      "mean_best_val_sharpe": 4.2837,
+      "epochs_run_by_seed": {
+        "0": 9,
+        "1": 9,
+        "2": 10
+      }
+    },
+    {
+      "fold": 2019,
+      "test_start": "2019-01-01",
+      "test_end": "2019-12-31",
+      "n_train": 503,
+      "n_val": 91,
+      "n_test_dates": 12,
+      "trained_through": "2018-12-31",
+      "best_epoch_by_seed": {
+        "0": 15,
+        "1": 9,
+        "2": 0
+      },
+      "best_val_sharpe_by_seed": {
+        "0": 0.265,
+        "1": 0.1459,
+        "2": 0.0601
+      },
+      "mean_best_val_sharpe": 0.157,
+      "epochs_run_by_seed": {
+        "0": 24,
+        "1": 18,
+        "2": 9
+      }
+    },
+    {
+      "fold": 2020,
+      "test_start": "2020-01-01",
+      "test_end": "2020-12-31",
+      "n_train": 607,
+      "n_val": 109,
+      "n_test_dates": 12,
+      "trained_through": "2019-12-30",
+      "best_epoch_by_seed": {
+        "0": 37,
+        "1": 3,
+        "2": 15
+      },
+      "best_val_sharpe_by_seed": {
+        "0": 1.1229,
+        "1": 0.568,
+        "2": 0.9433
+      },
+      "mean_best_val_sharpe": 0.8781,
+      "epochs_run_by_seed": {
+        "0": 40,
+        "1": 12,
+        "2": 24
+      }
+    },
+    {
+      "fold": 2021,
+      "test_start": "2021-01-01",
+      "test_end": "2021-12-31",
+      "n_train": 713,
+      "n_val": 128,
+      "n_test_dates": 12,
+      "trained_through": "2020-12-31",
+      "best_epoch_by_seed": {
+        "0": 20,
+        "1": 9,
+        "2": 13
+      },
+      "best_val_sharpe_by_seed": {
+        "0": 1.2014,
+        "1": 1.147,
+        "2": 1.0211
+      },
+      "mean_best_val_sharpe": 1.1231,
+      "epochs_run_by_seed": {
+        "0": 29,
+        "1": 18,
+        "2": 22
+      }
+    },
+    {
+      "fold": 2022,
+      "test_start": "2022-01-01",
+      "test_end": "2022-12-31",
+      "n_train": 819,
+      "n_val": 146,
+      "n_test_dates": 12,
+      "trained_through": "2021-12-31",
+      "best_epoch_by_seed": {
+        "0": 2,
+        "1": 1,
+        "2": 0
+      },
+      "best_val_sharpe_by_seed": {
+        "0": 4.4587,
+        "1": 4.4318,
+        "2": 4.3951
+      },
+      "mean_best_val_sharpe": 4.4285,
+      "epochs_run_by_seed": {
+        "0": 11,
+        "1": 10,
+        "2": 9
+      }
+    },
+    {
+      "fold": 2023,
+      "test_start": "2023-01-01",
+      "test_end": "2023-12-31",
+      "n_train": 924,
+      "n_val": 165,
+      "n_test_dates": 12,
+      "trained_through": "2022-12-30",
+      "best_epoch_by_seed": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "best_val_sharpe_by_seed": {
+        "0": 0.9881,
+        "1": 0.9794,
+        "2": 0.9824
+      },
+      "mean_best_val_sharpe": 0.9833,
+      "epochs_run_by_seed": {
+        "0": 9,
+        "1": 9,
+        "2": 9
+      }
+    },
+    {
+      "fold": 2024,
+      "test_start": "2024-01-01",
+      "test_end": "2024-12-31",
+      "n_train": 1029,
+      "n_val": 183,
+      "n_test_dates": 12,
+      "trained_through": "2023-12-29",
+      "best_epoch_by_seed": {
+        "0": 0,
+        "1": 9,
+        "2": 8
+      },
+      "best_val_sharpe_by_seed": {
+        "0": 2.6307,
+        "1": 2.773,
+        "2": 2.7119
+      },
+      "mean_best_val_sharpe": 2.7052,
+      "epochs_run_by_seed": {
+        "0": 9,
+        "1": 18,
+        "2": 17
+      }
+    },
+    {
+      "fold": 2025,
+      "test_start": "2025-01-01",
+      "test_end": "2025-12-31",
+      "n_train": 1134,
+      "n_val": 202,
+      "n_test_dates": 12,
+      "trained_through": "2024-12-31",
+      "best_epoch_by_seed": {
+        "0": 0,
+        "1": 2,
+        "2": 0
+      },
+      "best_val_sharpe_by_seed": {
+        "0": 2.6505,
+        "1": 2.6636,
+        "2": 2.6423
+      },
+      "mean_best_val_sharpe": 2.6521,
+      "epochs_run_by_seed": {
+        "0": 9,
+        "1": 11,
+        "2": 9
+      }
+    },
+    {
+      "fold": 2026,
+      "test_start": "2026-01-01",
+      "test_end": "2026-07-24",
+      "n_train": 1239,
+      "n_val": 221,
+      "n_test_dates": 7,
+      "trained_through": "2025-12-31",
+      "best_epoch_by_seed": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "best_val_sharpe_by_seed": {
+        "0": 0.4775,
+        "1": 0.4895,
+        "2": 0.4779
+      },
+      "mean_best_val_sharpe": 0.4816,
+      "epochs_run_by_seed": {
+        "0": 9,
+        "1": 9,
+        "2": 9
+      }
+    }
+  ],
+  "harness_check": {
+    "published": {
+      "cagr_pct": 28.8876,
+      "sharpe": 1.4376,
+      "max_drawdown_pct": -35.6375
+    },
+    "rebuilt": {
+      "cagr_pct": 29.803804663750412,
+      "sharpe": 1.3853822447395872,
+      "sortino": 1.9637113060101503,
+      "max_drawdown_pct": -33.84268778693811,
+      "calmar": 0.8806571408094087,
+      "ann_vol_pct": 20.752322062024238
+    },
+    "cagr_gap_pp": 0.916,
+    "maxdd_gap_pp": 1.795,
+    "passed": false,
+    "note": "published row walks top_n in {8,15,25} and chose 25 for folds 2017-2018; this rebuild is fixed top-8"
+  }
+}

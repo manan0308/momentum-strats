@@ -1,0 +1,28 @@
+# wf_mtf_trend
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest
+# argv: python3 wf_mtf_trend.py --out outputs/wf_mtf_trend_rerun3
+# started: 2026-08-02T05:01:52+00:00
+
+loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+4 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests, objective sharpe)
+  fold 1/10 [2017-01-01..2017-12-31]: chose n20_dwm (train sharpe 1.46) -> OOS +57.4%
+  fold 2/10 [2018-01-01..2018-12-31]: chose n20_dwm (train sharpe 1.69) -> OOS -28.9%
+  fold 3/10 [2019-01-01..2019-12-31]: chose n20_dwm (train sharpe 1.10) -> OOS +1.8%
+  fold 4/10 [2020-01-01..2020-12-31]: chose n20_dwm (train sharpe 0.98) -> OOS -1.2%
+  fold 5/10 [2021-01-01..2021-12-31]: chose n20_dwm (train sharpe 0.86) -> OOS +64.2%
+  fold 6/10 [2022-01-01..2022-12-31]: chose n20_dwm (train sharpe 1.05) -> OOS +4.5%
+  fold 7/10 [2023-01-01..2023-12-31]: chose n20_dwm (train sharpe 0.94) -> OOS +51.6%
+  fold 8/10 [2024-01-01..2024-12-31]: chose n40_dwm (train sharpe 1.00) -> OOS +16.5%
+  fold 9/10 [2025-01-01..2025-12-31]: chose n40_dwm (train sharpe 1.04) -> OOS -4.8%
+  fold 10/10 [2026-01-01..2026-07-24]: chose n40_dwm (train sharpe 0.90) -> OOS +6.2%
+hindsight reference: best single parameter set over the whole span
+  n40_dwm: CAGR 17.7707%  Sharpe 0.869  MaxDD -47.404%
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR 13.84%  Sharpe 0.70  MaxDD -56.5%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 26.03%  Sharpe 1.15  MaxDD -25.5%
+wrote outputs/wf_mtf_trend_rerun3  (29s)
+names passing daily+weekly: min 9 median 137 max 399
+the monthly leg removes 0 names at the median (3 at most, 8.6% of dates it binds at all)
+cache: 151 cross-sections computed, 4168 reused

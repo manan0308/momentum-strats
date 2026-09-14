@@ -1,0 +1,259 @@
+{
+  "contract": "momentum-data-generation",
+  "contract_version": 1,
+  "generation_id": "20260812T115652.406683Z-cc4c723088b1",
+  "created_at_utc": "2026-08-12T11:56:52.909986+00:00",
+  "producer": "combined-sector-ca-risk-equity-sessions-2026-08-12",
+  "files": [
+    {
+      "path": "_band_valid_from.json",
+      "size_bytes": 83,
+      "sha256": "c31cfb3c7d1b5699497b247c9b48f0e800320d72918e8fad9a466f505ca4413e"
+    },
+    {
+      "path": "all_market_adjusted.parquet",
+      "size_bytes": 331347767,
+      "sha256": "6f58f1957278a0172f8cf5cdba624e2d13a058c6f90a117aec69d3e1b23f0ded",
+      "rows": 11054059,
+      "columns": [
+        "date",
+        "symbol",
+        "series",
+        "isin",
+        "open",
+        "high",
+        "low",
+        "close",
+        "last",
+        "prev_close",
+        "vwap",
+        "volume",
+        "turnover",
+        "trades",
+        "deliv_qty",
+        "deliv_per",
+        "is_etf",
+        "is_rights",
+        "ca_flag",
+        "turnover_rank"
+      ]
+    },
+    {
+      "path": "all_market_ca_risk_events.csv",
+      "size_bytes": 632035,
+      "sha256": "786af668978a07107f99a8b5141fc46cfc9c8624eff904002b28e8c444ba0642",
+      "columns": [
+        "symbol",
+        "entity_id",
+        "date",
+        "quarantine_through",
+        "quarantine_sessions",
+        "risk_class",
+        "enforced_by_default",
+        "evidence",
+        "source_ledger"
+      ]
+    },
+    {
+      "path": "all_market_entities.csv",
+      "size_bytes": 663263,
+      "sha256": "e33bc377580c7f05bd3725e4bffbeb27433dd9bdd6192603d8eb41d9de4b216c",
+      "columns": [
+        "isin",
+        "symbol",
+        "first_date",
+        "last_date",
+        "sessions",
+        "effective_from",
+        "effective_to",
+        "n_symbols_for_isin",
+        "issuer",
+        "n_symbols_for_issuer",
+        "entity_id",
+        "entity_symbols",
+        "lineage_source",
+        "lineage_note"
+      ]
+    },
+    {
+      "path": "all_market_pit.parquet",
+      "size_bytes": 305297592,
+      "sha256": "37158e077072d6a24e11b5ae07ca85d65d31a719110e7fad905b7c5827c475d8",
+      "rows": 11054059,
+      "columns": [
+        "date",
+        "symbol",
+        "series",
+        "isin",
+        "open",
+        "high",
+        "low",
+        "close",
+        "last",
+        "prev_close",
+        "vwap",
+        "volume",
+        "turnover",
+        "trades",
+        "deliv_qty",
+        "deliv_per",
+        "is_etf",
+        "is_rights",
+        "ca_flag",
+        "turnover_rank"
+      ]
+    },
+    {
+      "path": "all_market_universes.parquet",
+      "size_bytes": 3421414,
+      "sha256": "01b9c3d5688f1450bfc24b305f12a03469d6e83d69c77b75c10b49195514a130",
+      "rows": 358075,
+      "columns": [
+        "date",
+        "band",
+        "symbol",
+        "isin",
+        "series",
+        "universe_rank",
+        "turnover",
+        "is_traded",
+        "band_full",
+        "band_usable"
+      ]
+    },
+    {
+      "path": "all_market_universes_mcap.parquet",
+      "size_bytes": 1888367,
+      "sha256": "f85754deec4588f885826be6e1b2b58faf9c9a0eb708cfae14def3b9573cec72",
+      "rows": 219089,
+      "columns": [
+        "date",
+        "symbol",
+        "isin",
+        "period",
+        "amfi_rank",
+        "band",
+        "microcap_band",
+        "mcap_band",
+        "avg_mcap_cr",
+        "amfi_company_name",
+        "match_key",
+        "is_etf",
+        "series"
+      ]
+    },
+    {
+      "path": "equity_sessions.parquet",
+      "size_bytes": 92909,
+      "sha256": "9b44506deada1f63b399cc7951a552ee18a50f6acc217478b2ab4d3bb7cf4ec9",
+      "rows": 7856,
+      "columns": [
+        "date",
+        "n_symbols",
+        "quality_rule",
+        "source_adjusted_sha256"
+      ],
+      "source_adjusted_sha256": "6f58f1957278a0172f8cf5cdba624e2d13a058c6f90a117aec69d3e1b23f0ded",
+      "first_date": "1994-11-03",
+      "last_date": "2026-08-07"
+    },
+    {
+      "path": "indices.parquet",
+      "size_bytes": 3561268,
+      "sha256": "3a58022b2dc442a2f07e19dbf0abbad1ca146fd4ed2914ddd3f4dd7871d23aa4",
+      "rows": 188934,
+      "columns": [
+        "index_name",
+        "date",
+        "open",
+        "high",
+        "low",
+        "close",
+        "volume"
+      ]
+    },
+    {
+      "path": "mcap_classification.parquet",
+      "size_bytes": 1708991,
+      "sha256": "9614d83c85f8686a14e5a3f97050e8f299334ce9268b75c51e1783041570146b",
+      "rows": 91681,
+      "columns": [
+        "period",
+        "observed_from",
+        "observed_to",
+        "effective_from",
+        "effective_to",
+        "symbol_nse",
+        "symbol_bse",
+        "isin",
+        "company_name",
+        "avg_mcap_cr",
+        "rank",
+        "band",
+        "band_stated_by_amfi",
+        "microcap_band"
+      ]
+    },
+    {
+      "path": "nifty500_membership.parquet",
+      "size_bytes": 30707,
+      "sha256": "b0492454ce583b8f8886141cd558a39de56c741e90ca950ab63417f3d0b45c89",
+      "rows": 1837,
+      "columns": [
+        "symbol",
+        "isin",
+        "entry_date",
+        "exit_date",
+        "exit_reason"
+      ]
+    },
+    {
+      "path": "nifty500_sector_intervals.parquet",
+      "size_bytes": 167749,
+      "sha256": "ce8bf67ff8923c5a88f50aa19dc3c99ed073e48255e358f924cf2c9eb480a098",
+      "rows": 54072,
+      "columns": [
+        "symbol",
+        "isin",
+        "entity_id",
+        "security_name",
+        "sector",
+        "effective_from",
+        "effective_to",
+        "observation_date",
+        "publication_date",
+        "source_url",
+        "archive_sha256",
+        "member_name",
+        "member_sha256",
+        "source_kind"
+      ]
+    },
+    {
+      "path": "sector_classification_intervals.parquet",
+      "size_bytes": 231040,
+      "sha256": "d24fe96c0c147f2bf282269da7409e6ec4ee3546840a4ec2ad7a0e1269305bd3",
+      "rows": 76529,
+      "columns": [
+        "symbol",
+        "entity_id",
+        "sector",
+        "effective_from",
+        "effective_to",
+        "observation_date",
+        "publication_date",
+        "source_kind",
+        "quality_status",
+        "precedence",
+        "is_causal",
+        "source_ref",
+        "provenance_sha256"
+      ]
+    },
+    {
+      "path": "sector_classification_manifest.json",
+      "size_bytes": 3938,
+      "sha256": "f84237b526460487a902ad539191d0780f2ecbe1d27646ee199a83ac393e2de4"
+    }
+  ]
+}

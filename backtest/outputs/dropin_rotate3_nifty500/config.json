@@ -1,0 +1,26 @@
+{
+  "pipeline": "backtest/pipeline/run.py",
+  "strategy_file": "/Users/mananagarwal/Desktop/consolidated momentum/strategies/keep_winners_rotation/strategy.py",
+  "strategy_name": "rotate3",
+  "mode": "portfolio",
+  "kind": "weight",
+  "params": {
+    "keep_rank": 25,
+    "max_keep": 5,
+    "book": 10
+  },
+  "universe": "nifty500",
+  "universe_label": "pit_nifty500;turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "coverage": {
+    "primary_only": 914,
+    "spliced": 15,
+    "tail_only": 12,
+    "missing": 134,
+    "glitch_dropped": []
+  },
+  "description": "Keep top-ranked incumbents, refill the rest from the top of the score.",
+  "in_sample": true,
+  "in_sample_note": "full-period run: one parameter set applied over the whole history, so every point is in-sample. The walk-forward run directory (_wf suffix) is the blind number.",
+  "runtime_seconds": 2.8
+}

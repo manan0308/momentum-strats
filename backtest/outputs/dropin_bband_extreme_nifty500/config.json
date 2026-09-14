@@ -1,0 +1,26 @@
+{
+  "pipeline": "backtest/pipeline/run.py",
+  "strategy_file": "/Users/mananagarwal/Desktop/consolidated momentum/strategies_dropin/dropin_bband_extreme.py",
+  "strategy_name": "bband_extreme",
+  "mode": "event",
+  "kind": "weight",
+  "params": {
+    "ma_weeks": 55,
+    "sd_mult": 3.7,
+    "stop_pct": 0.2
+  },
+  "universe": "nifty500",
+  "universe_label": "pit_nifty500;turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "coverage": {
+    "primary_only": 147,
+    "spliced": 876,
+    "tail_only": 0,
+    "missing": 52,
+    "glitch_dropped": []
+  },
+  "description": "Weekly close above the 55-week MA + 3.7 SD, filled at the next open, 25 slots ranked by 55-week RS vs NIFTY500, 20% stop.",
+  "in_sample": true,
+  "in_sample_note": "full-period run: one parameter set applied over the whole history, so every point is in-sample. The walk-forward run directory (_wf suffix) is the blind number.",
+  "runtime_seconds": 64.2
+}

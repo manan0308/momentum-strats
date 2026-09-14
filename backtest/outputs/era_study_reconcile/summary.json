@@ -1,0 +1,286 @@
+{
+  "study": "era_study_2000_2016",
+  "generated": "2026-08-01",
+  "universe": "all_market_top500(top500);turnover>=1cr/63d",
+  "universe_name": "top500",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/db/all_market_adjusted.parquet",
+  "band_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/db/all_market_universes.parquet",
+  "band_coverage": {
+    "first": "2016-01-29",
+    "last": "2026-07-24"
+  },
+  "panel": {
+    "symbols": 1546,
+    "first_session": "2016-01-01",
+    "last_session": "2026-07-24",
+    "n_sessions": 2610
+  },
+  "protocol": {
+    "warmup_start": "2016-01-01",
+    "first_test_start": "2020-01-01",
+    "end": "2026-07-24",
+    "test_months": 12,
+    "n_folds": 7,
+    "rebalance": "monthly",
+    "tuning": "NONE \u2014 every parameter pinned at its published 2017-2026 winner",
+    "fold_restart": "each fold starts flat, matching every leaderboard family"
+  },
+  "cost_caveat": "the primary pass uses the Groww delivery model, which is ANACHRONISTIC for 2000-2016: retail brokerage was 0.3-0.5% per side in the 2000s and STT did not exist before 2004. The flat sensitivity pass is the honest floor, and neither models the era's far wider bid-ask spread.",
+  "ca_exclusion": {
+    "window_days": 0,
+    "applied": false
+  },
+  "gold": {
+    "symbol": "GOLDBEES",
+    "source": "/Users/mananagarwal/Desktop/consolidated momentum/data/db/all_market_adjusted.parquet",
+    "off_calendar_bars_dropped": 0,
+    "available": true,
+    "first_bar": "2016-01-01",
+    "last_bar": "2026-07-24",
+    "n_bars": 2610,
+    "tradable_from": "2016-01-29"
+  },
+  "strategies": {
+    "rotate3": {
+      "label": "Keep-Winners Rotation 40/5/10",
+      "params": {
+        "keep_rank": 40,
+        "max_keep": 5,
+        "book": 10
+      },
+      "validated_2017_2026": {
+        "cagr_pct": 18.4843,
+        "sharpe": 0.971,
+        "max_drawdown_pct": -37.5659,
+        "calmar": 0.492,
+        "run": "backtest/outputs/wf_rotate3"
+      },
+      "passes": {
+        "primary": {
+          "cost_model": "groww",
+          "cost_bps": 10.0,
+          "slippage_bps": 5.0,
+          "start": "2020-01-01",
+          "end": "2026-07-24",
+          "cagr_pct": 23.1998,
+          "sharpe": 1.0162,
+          "sortino": 1.3906,
+          "max_drawdown_pct": -39.5456,
+          "calmar": 0.5867,
+          "yearly_return_pct": {
+            "2020": 36.25,
+            "2021": 59.06,
+            "2022": 19.05,
+            "2023": 36.9,
+            "2024": -4.2,
+            "2025": 6.85,
+            "2026": 8.69
+          },
+          "folds": [
+            {
+              "fold": 1,
+              "test_start": "2020-01-01",
+              "test_end": "2020-12-31",
+              "n_sessions": 251,
+              "oos_return_pct": 36.25,
+              "oos_max_drawdown_pct": -39.55,
+              "flag": ""
+            },
+            {
+              "fold": 2,
+              "test_start": "2021-01-01",
+              "test_end": "2021-12-31",
+              "n_sessions": 248,
+              "oos_return_pct": 59.06,
+              "oos_max_drawdown_pct": -14.31,
+              "flag": ""
+            },
+            {
+              "fold": 3,
+              "test_start": "2022-01-01",
+              "test_end": "2022-12-31",
+              "n_sessions": 248,
+              "oos_return_pct": 19.05,
+              "oos_max_drawdown_pct": -20.09,
+              "flag": ""
+            },
+            {
+              "fold": 4,
+              "test_start": "2023-01-01",
+              "test_end": "2023-12-31",
+              "n_sessions": 245,
+              "oos_return_pct": 36.9,
+              "oos_max_drawdown_pct": -9.34,
+              "flag": ""
+            },
+            {
+              "fold": 5,
+              "test_start": "2024-01-01",
+              "test_end": "2024-12-31",
+              "n_sessions": 248,
+              "oos_return_pct": -4.2,
+              "oos_max_drawdown_pct": -20.1,
+              "flag": ""
+            },
+            {
+              "fold": 6,
+              "test_start": "2025-01-01",
+              "test_end": "2025-12-31",
+              "n_sessions": 248,
+              "oos_return_pct": 6.85,
+              "oos_max_drawdown_pct": -17.54,
+              "flag": ""
+            },
+            {
+              "fold": 7,
+              "test_start": "2026-01-01",
+              "test_end": "2026-07-24",
+              "n_sessions": 137,
+              "oos_return_pct": 8.69,
+              "oos_max_drawdown_pct": -13.46,
+              "flag": ""
+            }
+          ],
+          "fold_hit_rate_pct": 85.7,
+          "survivorship": {
+            "held_symbols": 355,
+            "dead_symbols": 25,
+            "dead_symbol_pct": 7.04,
+            "book_slot_months": 790,
+            "book_slot_months_in_dead_names": 46,
+            "book_slot_months_in_dead_names_pct": 5.82,
+            "cutoff": "2026-04-25",
+            "dead_names": [
+              "ADANITRANS",
+              "AEGISCHEM",
+              "AKZOINDIA",
+              "COSMOFILMS",
+              "DAAWAT",
+              "EQUITAS",
+              "GATI",
+              "GLS",
+              "GMRINFRA",
+              "IDFC",
+              "INFIBEAM",
+              "INOXLEISUR",
+              "ISEC",
+              "JSLHISAR",
+              "JUBILANT",
+              "MANGCHEFER",
+              "RUCHI",
+              "SEQUENT",
+              "SPICEJET",
+              "SWANENERGY",
+              "TATAMETALI",
+              "TATAMTRDVR",
+              "TATASTLLP",
+              "TINPLATE",
+              "WELSPUNIND"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "benchmarks": {
+    "NIFTY500_FULL": {
+      "start": "2020-01-01",
+      "end": "2026-07-24",
+      "n_sessions": 1630,
+      "partial": false,
+      "cagr_pct": 13.667,
+      "sharpe": 0.822,
+      "sortino": 1.0923,
+      "max_drawdown_pct": -38.3024,
+      "calmar": 0.3568,
+      "yearly_return_pct": {
+        "2020": 16.48,
+        "2021": 30.19,
+        "2022": 3.02,
+        "2023": 25.76,
+        "2024": 15.16,
+        "2025": 6.69,
+        "2026": -4.01
+      }
+    },
+    "NIFTY_SMALLCAP250_FULL": {
+      "start": "2020-01-01",
+      "end": "2026-07-24",
+      "n_sessions": 1630,
+      "partial": false,
+      "cagr_pct": 21.5504,
+      "sharpe": 1.0757,
+      "sortino": 1.3941,
+      "max_drawdown_pct": -43.7983,
+      "calmar": 0.492,
+      "yearly_return_pct": {
+        "2020": 24.19,
+        "2021": 61.94,
+        "2022": -3.65,
+        "2023": 48.1,
+        "2024": 26.43,
+        "2025": -6.01,
+        "2026": 5.49
+      }
+    },
+    "NIFTY_MIDCAP150_FULL": {
+      "start": "2020-01-01",
+      "end": "2026-07-24",
+      "n_sessions": 1630,
+      "partial": false,
+      "cagr_pct": 21.4391,
+      "sharpe": 1.1364,
+      "sortino": 1.4893,
+      "max_drawdown_pct": -38.6664,
+      "calmar": 0.5545,
+      "yearly_return_pct": {
+        "2020": 23.94,
+        "2021": 46.81,
+        "2022": 2.96,
+        "2023": 43.68,
+        "2024": 23.8,
+        "2025": 5.37,
+        "2026": 1.83
+      }
+    },
+    "NIFTY_SMALLCAP100_FULL": {
+      "start": "2020-01-01",
+      "end": "2026-07-24",
+      "n_sessions": 1630,
+      "partial": false,
+      "cagr_pct": 19.4691,
+      "sharpe": 0.9365,
+      "sortino": 1.2157,
+      "max_drawdown_pct": -47.3793,
+      "calmar": 0.4109,
+      "yearly_return_pct": {
+        "2020": 20.62,
+        "2021": 59.28,
+        "2022": -13.8,
+        "2023": 55.62,
+        "2024": 23.94,
+        "2025": -5.62,
+        "2026": 6.55
+      }
+    }
+  },
+  "benchmarks_missing": [],
+  "argv": [
+    "--strategy",
+    "rotate3",
+    "--universe",
+    "top500",
+    "--warmup-start",
+    "2016-01-01",
+    "--first-test-start",
+    "2020-01-01",
+    "--end",
+    "2026-07-24",
+    "--allow-short-window",
+    "--sensitivity-bps",
+    "0",
+    "--no-continuous",
+    "--out",
+    "outputs/era_study_reconcile"
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "strategy": "csmom_volscaled_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2018-01-01",
+  "end": "2026-07-24",
+  "universe": "all_market_top750(top500+501_750);turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/db/all_market_adjusted.parquet",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "monthly",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 9,
+  "grid": "top_n=15,25,50",
+  "select_by": "sharpe",
+  "train_start": "2016-01-01",
+  "first_test_start": "2018-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2018-01-01",
+      "top_n": 50
+    },
+    {
+      "fold": 2,
+      "test_start": "2019-01-01",
+      "top_n": 15
+    },
+    {
+      "fold": 3,
+      "test_start": "2020-01-01",
+      "top_n": 50
+    },
+    {
+      "fold": 4,
+      "test_start": "2021-01-01",
+      "top_n": 15
+    },
+    {
+      "fold": 5,
+      "test_start": "2022-01-01",
+      "top_n": 25
+    },
+    {
+      "fold": 6,
+      "test_start": "2023-01-01",
+      "top_n": 25
+    },
+    {
+      "fold": 7,
+      "test_start": "2024-01-01",
+      "top_n": 25
+    },
+    {
+      "fold": 8,
+      "test_start": "2025-01-01",
+      "top_n": 25
+    },
+    {
+      "fold": 9,
+      "test_start": "2026-01-01",
+      "top_n": 25
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 3,
+    "top_n_values": [
+      15,
+      25,
+      50
+    ]
+  },
+  "oos_fold_returns_pct": [
+    -24.12,
+    -5.87,
+    21.28,
+    113.6,
+    -10.04,
+    73.33,
+    18.68,
+    -1.53,
+    19.97
+  ],
+  "oos_fold_hit_rate_pct": 55.6,
+  "cagr_pct": 17.7377,
+  "sharpe": 0.8213,
+  "sortino": 1.1009,
+  "max_drawdown_pct": -58.0593,
+  "calmar": 0.3055,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 36.6414,
+    "sharpe": 1.4782,
+    "sortino": 2.036,
+    "max_drawdown_pct": -31.7478,
+    "calmar": 1.1541
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "top_n": 25
+    },
+    "start": "2016-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": 20.7018,
+    "sharpe": 0.9363,
+    "sortino": 1.2664,
+    "max_drawdown_pct": -60.2839,
+    "calmar": 0.3434
+  },
+  "universe_name": "top750",
+  "strategy_file": "/Users/mananagarwal/Desktop/consolidated momentum/strategies/volatility_scaled_momentum/strategy.py",
+  "strategy_mode": "portfolio",
+  "strategy_kind": "weight",
+  "pipeline": "backtest/pipeline/run.py",
+  "description": "Top-N by 12-1 momentum, inverse-volatility weighted, 15% cap."
+}

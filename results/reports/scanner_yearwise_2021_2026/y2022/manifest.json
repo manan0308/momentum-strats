@@ -1,0 +1,21 @@
+{
+  "label": "frozen-rule no-lookahead replay; not untouched OOS",
+  "signal_window": [
+    "2022-01-01",
+    "2022-12-31"
+  ],
+  "outcome_through": "2023-01-31",
+  "universe": "current market-cap >1500cr snapshot",
+  "universe_names_after_quality_filter": 1237,
+  "excluded_scale_glitches": 2,
+  "signal_rule": "fresh inactive-to-active transition using data through t close",
+  "entry_rule": "t+1 open after close breakout, otherwise trigger within next two sessions",
+  "exit_rule": "8pct capped structural stop, 2R target, 10-session time stop, stop-first on ambiguous daily bar",
+  "friction": "5bps adverse slippage each side plus 10bps explicit cost each side",
+  "known_biases": [
+    "current-universe survivorship and current market-cap membership",
+    "several rule families were inspected or calibrated on May-June 2026",
+    "daily bars cannot resolve intraday order when entry, stop, and target overlap",
+    "sector and fundamental point-in-time data intentionally excluded"
+  ]
+}

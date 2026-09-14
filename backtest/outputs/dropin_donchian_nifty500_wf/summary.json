@@ -1,0 +1,116 @@
+{
+  "strategy": "donchian_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2023-01-02",
+  "end": "2026-07-24",
+  "universe": "pit_nifty500;turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "event",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 4,
+  "grid": "lookback=20,55;trend_ma=100,200;target_r=2.0,3.0",
+  "select_by": "sharpe",
+  "train_start": "2018-01-01",
+  "first_test_start": "2023-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2023-01-01",
+      "lookback": 20,
+      "trend_ma": 100,
+      "target_r": 2.0
+    },
+    {
+      "fold": 2,
+      "test_start": "2024-01-01",
+      "lookback": 20,
+      "trend_ma": 100,
+      "target_r": 2.0
+    },
+    {
+      "fold": 3,
+      "test_start": "2025-01-01",
+      "lookback": 20,
+      "trend_ma": 100,
+      "target_r": 2.0
+    },
+    {
+      "fold": 4,
+      "test_start": "2026-01-01",
+      "lookback": 20,
+      "trend_ma": 100,
+      "target_r": 2.0
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 1,
+    "lookback_values": [
+      20
+    ],
+    "trend_ma_values": [
+      100
+    ],
+    "target_r_values": [
+      2.0
+    ]
+  },
+  "oos_fold_returns_pct": [
+    32.18,
+    -11.33,
+    -27.86,
+    -17.41
+  ],
+  "oos_fold_hit_rate_pct": 25.0,
+  "cagr_pct": -9.6018,
+  "sharpe": -0.3228,
+  "sortino": -0.3971,
+  "max_drawdown_pct": -58.3708,
+  "calmar": -0.1645,
+  "subslice": {
+    "start": "2023-01-02",
+    "end": "2026-07-24",
+    "cagr_pct": -9.6018,
+    "sharpe": -0.3228,
+    "sortino": -0.3971,
+    "max_drawdown_pct": -58.3708,
+    "calmar": -0.1645
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "lookback": 20,
+      "trend_ma": 100,
+      "target_r": 2.0
+    },
+    "start": "2018-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": -5.1716,
+    "sharpe": -0.1313,
+    "sortino": -0.1668,
+    "max_drawdown_pct": -53.2849,
+    "calmar": -0.0971
+  },
+  "universe_name": "nifty500",
+  "strategy_file": "/Users/mananagarwal/Desktop/consolidated momentum/strategies_dropin/dropin_donchian.py",
+  "strategy_mode": "event",
+  "strategy_kind": "weight",
+  "pipeline": "backtest/pipeline/run.py",
+  "description": "Fresh Donchian breakout above the long-run average, stop at the 10-day low, target in units of initial risk.",
+  "signals_built": {
+    "lookback20_trend_ma100": 31391,
+    "lookback20_trend_ma200": 28399,
+    "lookback55_trend_ma100": 21535,
+    "lookback55_trend_ma200": 20116
+  },
+  "mode_note": "event-driven replay, not a rebalanced book: entries at t+1, stop/target/time exits, 10 concurrent slots"
+}

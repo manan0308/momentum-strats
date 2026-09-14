@@ -1,0 +1,20 @@
+symbol,missing_rows_before,missing_rows_after,rows_filled,action_taken,notes
+HEIDELBERG,523,0,523,filled_from_tradingview,replaced corrupted local price cache with TradingView history
+DUMMYSANOF,63,63,0,not_filled,synthetic demerger placeholder; non-tradable
+DUMMYHDLVR,49,49,0,not_filled,synthetic demerger placeholder; non-tradable
+DUMMYSIEMS,49,49,0,not_filled,synthetic demerger placeholder; non-tradable
+DUMMYRAYMD,38,38,0,not_filled,synthetic demerger placeholder; non-tradable
+DUMMYSKFIN,35,35,0,not_filled,synthetic demerger placeholder; non-tradable
+DUMMYRAYMN,34,34,0,not_filled,synthetic demerger placeholder; non-tradable
+DUMMYABFRL,24,24,0,not_filled,synthetic demerger placeholder; non-tradable
+RELINFRA,22,22,0,not_filled,suspension/no-trade pocket; TradingView did not provide missing dates
+JIOFIN,21,21,0,not_filled,prelisting interval before NSE listing date
+DUMMYTATAM,19,19,0,not_filled,synthetic demerger placeholder; non-tradable
+DUMMYITC,17,17,0,not_filled,synthetic demerger placeholder; non-tradable
+PEL,5,5,0,not_filled,suspension/no-trade pocket; TradingView did not provide missing dates
+JKIL,3,3,0,not_filled,isolated hole remains; TradingView did not return the missing session date
+MAHSCOOTER,2,2,0,not_filled,isolated hole remains; TradingView did not return the missing session date
+TDPOWERSYS,2,2,0,not_filled,isolated hole remains; TradingView did not return the missing session date
+DYNAMATECH,1,1,0,not_filled,isolated hole remains; TradingView did not return the missing session date
+ESABINDIA,1,1,0,not_filled,isolated hole remains; TradingView did not return the missing session date
+KKCL,1,1,0,not_filled,isolated hole remains; TradingView did not return the missing session date

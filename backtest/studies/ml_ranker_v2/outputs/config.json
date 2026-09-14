@@ -1,0 +1,221 @@
+{
+  "argv": [
+    "--no-importance"
+  ],
+  "inherits_from": "backtest/studies/ml_ranker (data, features, folds, purge, score book)",
+  "panel": {
+    "symbols": 1089,
+    "coverage": {
+      "source": "canonical_all_market_adjusted",
+      "price_path": "/Users/mananagarwal/Desktop/consolidated momentum/data/db/generations/20260810T062449.687895Z-c32ea3375bf1/all_market_adjusted.parquet",
+      "requested_aliases": 1098,
+      "loaded_aliases": 1089,
+      "missing": 9,
+      "missing_aliases": [
+        "DUMMYABFRL",
+        "DUMMYHDLVR",
+        "DUMMYITC",
+        "DUMMYRAYMD",
+        "DUMMYRAYMN",
+        "DUMMYSANOF",
+        "DUMMYSIEMS",
+        "DUMMYSKFIN",
+        "DUMMYTATAM"
+      ],
+      "inactive_in_window": 0,
+      "legacy_pit_prices": false
+    },
+    "sessions": 3102
+  },
+  "universe": "pit_nifty500;turnover>=1cr/63d",
+  "objectives": {
+    "fitted": [
+      "reg",
+      "clf",
+      "clf_tb",
+      "reg_w",
+      "rank"
+    ],
+    "lightgbm": "4.7.0",
+    "top_decile_q": 0.9,
+    "ndcg_at": 20,
+    "rank_grades": [
+      [
+        0.95,
+        4
+      ],
+      [
+        0.9,
+        3
+      ],
+      [
+        0.8,
+        2
+      ],
+      [
+        0.6,
+        1
+      ],
+      [
+        0.0,
+        0
+      ]
+    ]
+  },
+  "buffer": {
+    "grid": [
+      30,
+      40,
+      60
+    ],
+    "default": 40,
+    "selection": "per-year, on the fixed-rule record before that year"
+  },
+  "screen": {
+    "rule": "vol_63 <= within-date median of the eligible cross-section",
+    "median_pool_size": 236
+  },
+  "training": {
+    "cadence": "weekly",
+    "n_train_dates": 656,
+    "n_rows": 319219,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "purged_on": "label end date"
+  },
+  "costs": {
+    "groww": {
+      "cost_model": "groww",
+      "cost_bps": 10.0,
+      "slippage_bps": 5.0
+    },
+    "stress": {
+      "cost_model": "flat",
+      "cost_bps": 25.0,
+      "slippage_bps": 0.0
+    }
+  },
+  "window": {
+    "start": "2017-01-02",
+    "end": "2026-07-24"
+  },
+  "champion": {
+    "main": "ctl_mom121_buf40",
+    "lowvol": "lowvol_v2_clf_n8"
+  },
+  "folds": [
+    {
+      "fold": 2017,
+      "train_start": "2014-01-03",
+      "train_end": "2016-12-31",
+      "last_train_label_end": "2016-12-26",
+      "n_train_dates": 152,
+      "n_train_rows": 58655,
+      "test_start": "2017-01-31",
+      "test_end": "2017-12-29",
+      "n_test_dates": 12
+    },
+    {
+      "fold": 2018,
+      "train_start": "2014-01-03",
+      "train_end": "2017-12-31",
+      "last_train_label_end": "2017-12-26",
+      "n_train_dates": 204,
+      "n_train_rows": 81536,
+      "test_start": "2018-01-31",
+      "test_end": "2018-12-31",
+      "n_test_dates": 12
+    },
+    {
+      "fold": 2019,
+      "train_start": "2014-01-03",
+      "train_end": "2018-12-31",
+      "last_train_label_end": "2018-12-24",
+      "n_train_dates": 256,
+      "n_train_rows": 105378,
+      "test_start": "2019-01-31",
+      "test_end": "2019-12-31",
+      "n_test_dates": 12
+    },
+    {
+      "fold": 2020,
+      "train_start": "2014-01-03",
+      "train_end": "2019-12-31",
+      "last_train_label_end": "2019-12-31",
+      "n_train_dates": 309,
+      "n_train_rows": 126988,
+      "test_start": "2020-01-31",
+      "test_end": "2020-12-31",
+      "n_test_dates": 12
+    },
+    {
+      "fold": 2021,
+      "train_start": "2014-01-03",
+      "train_end": "2020-12-31",
+      "last_train_label_end": "2020-12-30",
+      "n_train_dates": 361,
+      "n_train_rows": 150077,
+      "test_start": "2021-01-29",
+      "test_end": "2021-12-31",
+      "n_test_dates": 12
+    },
+    {
+      "fold": 2022,
+      "train_start": "2014-01-03",
+      "train_end": "2021-12-31",
+      "last_train_label_end": "2021-12-27",
+      "n_train_dates": 413,
+      "n_train_rows": 175204,
+      "test_start": "2022-01-31",
+      "test_end": "2022-12-30",
+      "n_test_dates": 12
+    },
+    {
+      "fold": 2023,
+      "train_start": "2014-01-03",
+      "train_end": "2022-12-31",
+      "last_train_label_end": "2022-12-26",
+      "n_train_dates": 465,
+      "n_train_rows": 199709,
+      "test_start": "2023-01-31",
+      "test_end": "2023-12-29",
+      "n_test_dates": 12
+    },
+    {
+      "fold": 2024,
+      "train_start": "2014-01-03",
+      "train_end": "2023-12-31",
+      "last_train_label_end": "2023-12-27",
+      "n_train_dates": 517,
+      "n_train_rows": 224647,
+      "test_start": "2024-01-31",
+      "test_end": "2024-12-31",
+      "n_test_dates": 12
+    },
+    {
+      "fold": 2025,
+      "train_start": "2014-01-03",
+      "train_end": "2024-12-31",
+      "last_train_label_end": "2024-12-31",
+      "n_train_dates": 570,
+      "n_train_rows": 250321,
+      "test_start": "2025-01-31",
+      "test_end": "2025-12-31",
+      "n_test_dates": 12
+    },
+    {
+      "fold": 2026,
+      "train_start": "2014-01-03",
+      "train_end": "2025-12-31",
+      "last_train_label_end": "2025-12-30",
+      "n_train_dates": 622,
+      "n_train_rows": 275062,
+      "test_start": "2026-01-30",
+      "test_end": "2026-07-24",
+      "n_test_dates": 7
+    }
+  ]
+}

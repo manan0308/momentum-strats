@@ -1,0 +1,21 @@
+loading 2295 ever-members of top1000 (top500+501_750+751_1000) from all_market_adjusted.parquet
+  store: 2295 symbols with bars in window
+  eligible names/day: min 580 median 984 max 1000
+  sessions 2016-01-01 -> 2026-07-24 (2610)
+12 parameter combos x 9 folds (expanding train from 2016-01-01, 12m tests)
+  fold 1/9 [2018-01-01..2018-12-31]: chose k40_m5_b10 (train sharpe 2.01) -> OOS -14.0%
+  fold 2/9 [2019-01-01..2019-12-31]: chose k40_m5_b10 (train sharpe 0.75) -> OOS +16.5%
+  fold 3/9 [2020-01-01..2020-12-31]: chose k40_m5_b10 (train sharpe 0.96) -> OOS +28.3%
+  fold 4/9 [2021-01-01..2021-12-31]: chose k40_m5_b10 (train sharpe 1.00) -> OOS +89.3%
+  fold 5/9 [2022-01-01..2022-12-31]: chose k40_m5_b10 (train sharpe 1.47) -> OOS -3.8%
+  fold 6/9 [2023-01-01..2023-12-31]: chose k40_m5_b10 (train sharpe 1.23) -> OOS +63.5%
+  fold 7/9 [2024-01-01..2024-12-31]: chose k40_m5_b10 (train sharpe 1.35) -> OOS -7.8%
+  fold 8/9 [2025-01-01..2025-12-31]: chose k40_m5_b10 (train sharpe 1.22) -> OOS +7.6%
+  fold 9/9 [2026-01-01..2026-07-24]: chose k40_m5_b10 (train sharpe 1.09) -> OOS +29.1%
+hindsight reference: best single parameter set over the whole span
+  k40_m5_b10: CAGR 26.2631%  Sharpe 1.1511  MaxDD -40.6134%
+
+Stitched OOS 2018-01-01 -> 2026-07-24: CAGR 20.40%  Sharpe 0.93  MaxDD -38.8%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 32.81%  Sharpe 1.34  MaxDD -33.9%
+wrote outputs/wf_rotate3_top1000  (51s)
+total 57s

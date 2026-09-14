@@ -1,0 +1,13 @@
+{
+  "n_trades": 908,
+  "trades_per_year": 34.2,
+  "win_rate_pct": 44.49,
+  "avg_net_return_pct": 8.48,
+  "median_net_return_pct": -2.648,
+  "profit_factor": 2.34,
+  "avg_hold_sessions": 47.0,
+  "exit_reason_pct": {
+    "signal": 100.0
+  },
+  "exposure_avg": 0.679
+}

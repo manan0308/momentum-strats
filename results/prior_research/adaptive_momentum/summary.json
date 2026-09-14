@@ -1,0 +1,8 @@
+{
+  "selected_model": "low_risk_persistent_momentum",
+  "selection_rule": "highest 2025 net weekly Sharpe; 2026 untouched",
+  "execution": "next effective session open",
+  "transaction_cost_bps_one_way": 15.0,
+  "portfolio_size": 30,
+  "latest_effective_date": "2026-07-10"
+}

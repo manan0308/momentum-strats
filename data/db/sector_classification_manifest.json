@@ -1,0 +1,98 @@
+{
+  "asset": {
+    "bytes": 231040,
+    "desktop_fallback_rows": 3159,
+    "fallback_rows": 22457,
+    "name": "sector_classification_intervals.parquet",
+    "official_observed_fallback_rows": 19298,
+    "official_rows": 54072,
+    "repo_path": "work/sector_history_candidate/sector_classification_intervals.parquet",
+    "role": "runtime_hybrid_intervals",
+    "rows": 76529,
+    "sha256": "d24fe96c0c147f2bf282269da7409e6ec4ee3546840a4ec2ad7a0e1269305bd3"
+  },
+  "compact_source": {
+    "bytes": 156156,
+    "name": "desktop_stock_industry_snapshot.parquet",
+    "repo_path": "work/sector_history_candidate/desktop_stock_industry_snapshot.parquet",
+    "role": "vendored_compact_source",
+    "sha256": "3cbe3c9e96dcf610ec6dfc386ddc1b749b34af63785b76b916223527123cfed5"
+  },
+  "contract": "sector-classification-import",
+  "resolution_policy": {
+    "highest_precedence_wins": true,
+    "official_observed_future_backfill_precedence": 20,
+    "official_observed_stale_forward_precedence": 30,
+    "official_pit_precedence": 100,
+    "static_entity_fallback_precedence": 10,
+    "static_symbol_fallback_precedence": 5,
+    "static_unlinked_fallback_precedence": 1,
+    "warning": "Outside exact official intervals, observed official labels and Desktop industries are explicitly noncausal/stale fallbacks; dates and historical industry changes are unsynchronised."
+  },
+  "source_snapshot": {
+    "industries": 189,
+    "observed_from": "2026-07-17",
+    "observed_to": "2026-07-20",
+    "rows": 2848,
+    "usable_rows": 2738
+  },
+  "sources": [
+    {
+      "bytes": 460842,
+      "external_source": "/Users/mananagarwal/Desktop/sector rotation/Codex/outputs/stock_sector_mapping.parquet",
+      "name": "stock_sector_mapping.parquet",
+      "role": "authoritative_desktop_mapping",
+      "sha256": "d3f7eea8dfbe2684b1e7229b0960ea053c6c8182c094b3c752d46b939874f053"
+    },
+    {
+      "bytes": 1054823,
+      "external_source": "/Users/mananagarwal/Desktop/sector rotation/Codex/outputs/Stock Sector Mapping.csv",
+      "name": "Stock Sector Mapping.csv",
+      "role": "human_readable_companion",
+      "sha256": "1b1dfe2dd7d15d6650ea0ba2fd804bc36747195a700b0690a6a88b59fed95ee2"
+    },
+    {
+      "bytes": 1829,
+      "external_source": "/Users/mananagarwal/Desktop/sector rotation/OG Claude/README.md",
+      "name": "README.md",
+      "role": "inspected_superseded_og_claude",
+      "sha256": "4ecd4606b44cc9a809abc30613cb08b8fadb27f64c149f704b5bfa9a876393d0"
+    },
+    {
+      "bytes": 1504,
+      "external_source": "/Users/mananagarwal/Desktop/sector rotation/OG Claude/02_sectors.py",
+      "name": "02_sectors.py",
+      "role": "inspected_superseded_og_claude",
+      "sha256": "f0e276db2c186e71be8b35c3ed0ec5741795b4396087c050063e74c484ad5daa"
+    },
+    {
+      "bytes": 18392,
+      "external_source": "/Users/mananagarwal/Desktop/sector rotation/OG Claude/sectors.parquet",
+      "name": "sectors.parquet",
+      "role": "inspected_superseded_og_claude",
+      "sha256": "17922b2920c04e4fbbcd8e766031c460dd6b6428d5499ddbcf79023d3715b211"
+    },
+    {
+      "bytes": 40097,
+      "external_source": "/Users/mananagarwal/Desktop/sector rotation/OG Claude/sectors_final.parquet",
+      "name": "sectors_final.parquet",
+      "role": "inspected_superseded_og_claude",
+      "sha256": "6f68cc6d4042a15fbde45874910406b4d0843fe176354c1ac12728dbad1038ed"
+    },
+    {
+      "bytes": 167749,
+      "name": "nifty500_sector_intervals.parquet",
+      "repo_path": "data/db/nifty500_sector_intervals.parquet",
+      "role": "official_pit_precedence_source",
+      "sha256": "ce8bf67ff8923c5a88f50aa19dc3c99ed073e48255e358f924cf2c9eb480a098"
+    },
+    {
+      "bytes": 663263,
+      "name": "all_market_entities.csv",
+      "repo_path": "data/db/all_market_entities.csv",
+      "role": "historical_symbol_interval_linkage",
+      "sha256": "e33bc377580c7f05bd3725e4bffbeb27433dd9bdd6192603d8eb41d9de4b216c"
+    }
+  ],
+  "version": 1
+}

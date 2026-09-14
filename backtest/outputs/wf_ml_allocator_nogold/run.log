@@ -1,0 +1,124 @@
+sleeves      : ['ram15', 'rotate3', 'momentum_pit', 'relative_strength', 'calm_fresh', 'mtf_trend', 'cash']
+features     : 12 -> ['ret_1', 'ret_21', 'ret_63', 'ret_126', 'ret_252', 'macd_8_24', 'macd_16_48', 'macd_32_96', 'cpd_nu_21', 'cpd_nu_63', 'cpd_gamma_21', 'cpd_gamma_63']
+warm from    : 2017-01-02
+folds        : [2020, 2021, 2022, 2023, 2024, 2025, 2026]
+blind window : 2020-01-06 -> 2026-07-24 (1621 sessions, 343 weekly decisions)
+
+hindsight best sleeve on the blind window: calm_fresh (raw Sharpe 1.201)
+
+benchmarks on the blind window:
+  equal_weight_strategies      CAGR  24.63%  Sharpe  1.139  MaxDD  -37.81%
+  best_single_trailing_2y      CAGR  18.29%  Sharpe  0.902  MaxDD  -31.53%
+  rotation_100                 CAGR  23.62%  Sharpe  1.099  MaxDD  -37.57%
+  best_single_hindsight_calm_fresh CAGR  23.70%  Sharpe  1.200  MaxDD  -37.89%
+  sleeve_ram15                 CAGR  24.54%  Sharpe  1.041  MaxDD  -34.48%
+  sleeve_rotate3               CAGR  23.64%  Sharpe  1.100  MaxDD  -37.57%
+  sleeve_momentum_pit          CAGR  29.39%  Sharpe  1.099  MaxDD  -38.60%
+  sleeve_relative_strength     CAGR  25.38%  Sharpe  1.128  MaxDD  -38.41%
+  sleeve_calm_fresh            CAGR  23.72%  Sharpe  1.201  MaxDD  -37.89%
+  sleeve_mtf_trend             CAGR  18.80%  Sharpe  0.838  MaxDD  -42.63%
+  sleeve_cash                  CAGR   0.00%  Sharpe    nan  MaxDD    0.00%
+  NIFTY500                     CAGR  13.86%  Sharpe  0.819  MaxDD  -38.30%
+  NIFTY_MIDCAP150              CAGR  21.76%  Sharpe  1.132  MaxDD  -38.67%
+
+training linear ...
+  linear      fold 2020 seed 0: val=+1.166 ep=0/61 (0.9s)
+  linear      fold 2020 seed 1: val=+1.151 ep=0/61 (0.4s)
+  linear      fold 2020 seed 2: val=+1.148 ep=0/61 (0.4s)
+  linear      fold 2021 seed 0: val=+1.197 ep=0/61 (0.5s)
+  linear      fold 2021 seed 1: val=+1.225 ep=9/70 (0.5s)
+  linear      fold 2021 seed 2: val=+1.216 ep=0/61 (0.4s)
+  linear      fold 2022 seed 0: val=+0.948 ep=0/61 (0.5s)
+  linear      fold 2022 seed 1: val=+0.931 ep=0/61 (0.5s)
+  linear      fold 2022 seed 2: val=+0.904 ep=0/61 (0.5s)
+  linear      fold 2023 seed 0: val=+1.088 ep=0/61 (0.6s)
+  linear      fold 2023 seed 1: val=+1.104 ep=0/61 (0.7s)
+  linear      fold 2023 seed 2: val=+1.077 ep=0/61 (0.6s)
+  linear      fold 2024 seed 0: val=+1.124 ep=228/289 (2.9s)
+  linear      fold 2024 seed 1: val=+1.137 ep=299/360 (3.9s)
+  linear      fold 2024 seed 2: val=+1.114 ep=387/400 (4.5s)
+  linear      fold 2025 seed 0: val=+0.603 ep=0/61 (0.9s)
+  linear      fold 2025 seed 1: val=+0.633 ep=87/148 (1.9s)
+  linear      fold 2025 seed 2: val=+0.640 ep=23/84 (1.0s)
+  linear      fold 2026 seed 0: val=+0.795 ep=398/400 (5.9s)
+  linear      fold 2026 seed 1: val=+0.770 ep=98/159 (2.1s)
+  linear      fold 2026 seed 2: val=+0.812 ep=33/94 (1.2s)
+  linear: seed Sharpes ['1.154', '1.179', '1.237'] (mean 1.190, range 1.154-1.237), ensemble 1.203
+
+training lstm ...
+  lstm        fold 2020 seed 0: val=+1.159 ep=0/61 (2.6s)
+  lstm        fold 2020 seed 1: val=+1.156 ep=0/61 (2.9s)
+  lstm        fold 2020 seed 2: val=+1.151 ep=0/61 (2.8s)
+  lstm        fold 2021 seed 0: val=+1.224 ep=0/61 (4.1s)
+  lstm        fold 2021 seed 1: val=+1.222 ep=2/63 (4.6s)
+  lstm        fold 2021 seed 2: val=+1.223 ep=0/61 (3.9s)
+  lstm        fold 2022 seed 0: val=+0.929 ep=0/61 (4.3s)
+  lstm        fold 2022 seed 1: val=+0.938 ep=0/61 (4.6s)
+  lstm        fold 2022 seed 2: val=+0.921 ep=0/61 (4.4s)
+  lstm        fold 2023 seed 0: val=+1.093 ep=0/61 (4.9s)
+  lstm        fold 2023 seed 1: val=+1.094 ep=0/61 (4.9s)
+  lstm        fold 2023 seed 2: val=+1.073 ep=0/61 (6.5s)
+  lstm        fold 2024 seed 0: val=+1.031 ep=10/71 (13.5s)
+  lstm        fold 2024 seed 1: val=+1.034 ep=0/61 (12.1s)
+  lstm        fold 2024 seed 2: val=+1.037 ep=15/76 (15.5s)
+  lstm        fold 2025 seed 0: val=+0.603 ep=11/72 (11.1s)
+  lstm        fold 2025 seed 1: val=+0.599 ep=2/63 (9.7s)
+  lstm        fold 2025 seed 2: val=+0.684 ep=94/155 (22.4s)
+  lstm        fold 2026 seed 0: val=+0.835 ep=92/153 (26.1s)
+  lstm        fold 2026 seed 1: val=+0.781 ep=87/148 (31.4s)
+  lstm        fold 2026 seed 2: val=+0.760 ep=33/94 (16.7s)
+  lstm: seed Sharpes ['1.161', '1.151', '1.174'] (mean 1.162, range 1.151-1.174), ensemble 1.168
+
+training transformer ...
+  transformer fold 2020 seed 0: val=+1.147 ep=0/61 (9.1s)
+  transformer fold 2020 seed 1: val=+1.146 ep=0/61 (9.4s)
+  transformer fold 2020 seed 2: val=+1.150 ep=3/64 (11.1s)
+  transformer fold 2021 seed 0: val=+1.230 ep=0/61 (13.8s)
+  transformer fold 2021 seed 1: val=+1.224 ep=1/62 (15.8s)
+  transformer fold 2021 seed 2: val=+1.220 ep=0/61 (19.5s)
+  transformer fold 2022 seed 0: val=+0.928 ep=0/61 (17.4s)
+  transformer fold 2022 seed 1: val=+0.931 ep=0/61 (17.3s)
+  transformer fold 2022 seed 2: val=+0.914 ep=9/70 (22.3s)
+  transformer fold 2023 seed 0: val=+1.096 ep=0/61 (20.9s)
+  transformer fold 2023 seed 1: val=+1.071 ep=0/61 (20.4s)
+  transformer fold 2023 seed 2: val=+1.079 ep=0/61 (18.0s)
+  transformer fold 2024 seed 0: val=+1.025 ep=0/61 (18.0s)
+  transformer fold 2024 seed 1: val=+1.039 ep=11/72 (22.0s)
+  transformer fold 2024 seed 2: val=+1.059 ep=0/61 (20.3s)
+  transformer fold 2025 seed 0: val=+0.599 ep=8/69 (29.4s)
+  transformer fold 2025 seed 1: val=+0.602 ep=0/61 (24.9s)
+  transformer fold 2025 seed 2: val=+0.629 ep=1/62 (23.4s)
+  transformer fold 2026 seed 0: val=+0.834 ep=52/113 (54.3s)
+  transformer fold 2026 seed 1: val=+0.766 ep=20/81 (37.2s)
+  transformer fold 2026 seed 2: val=+0.888 ep=76/137 (69.9s)
+  transformer: seed Sharpes ['1.163', '1.138', '1.136'] (mean 1.146, range 1.136-1.163), ensemble 1.157
+
+
+=== conviction: mean L1 distance from the 1/7 neutral book ===
+    (0.00 = exactly equal weight, 2.00 = a completely different book)
+year          2020   2021   2022   2023   2024   2025   2026
+arch                                                        
+linear       0.077  0.117  0.060  0.082  0.524  0.266  0.360
+lstm         0.029  0.043  0.029  0.033  0.031  0.252  0.374
+transformer  0.059  0.050  0.113  0.062  0.050  0.085  0.415
+
+=== mean cash weight by year (%) ===
+year          2020   2021   2022   2023   2024   2025   2026
+arch                                                        
+linear       17.21  18.99  16.35  17.09  39.59  26.71  30.60
+lstm         15.57  16.12  15.29  15.48  15.58  15.79  23.41
+transformer  13.79  14.85  15.30  15.02  15.30  17.01  23.02
+
+wrote artefacts to /Users/mananagarwal/Desktop/consolidated momentum/backtest/ml_allocator_nogold/outputs
+total runtime 735s
+
+                           label  cagr_pct  sharpe  sortino  max_drawdown_pct  calmar  alpha_NIFTY500_pct  beta_NIFTY500
+         equal_weight_strategies     24.63   1.139    1.490            -37.81   0.651               10.50          0.949
+         best_single_trailing_2y     18.29   0.902    1.219            -31.53   0.580                8.70          0.709
+                    rotation_100     23.62   1.099    1.504            -37.57   0.629               10.67          0.881
+best_single_hindsight_calm_fresh     23.70   1.200    1.594            -37.89   0.626               10.65          0.858
+                        NIFTY500     13.86   0.819    1.089            -38.30   0.362                0.00          1.000
+                 NIFTY_MIDCAP150     21.76   1.132    1.485            -38.67   0.563                7.09          0.990
+                 linear_ensemble     20.03   1.203    1.587            -32.00   0.626                9.00          0.727
+                   lstm_ensemble     21.16   1.168    1.531            -32.67   0.648                9.30          0.789
+            transformer_ensemble     21.09   1.157    1.515            -33.45   0.631                9.16          0.796

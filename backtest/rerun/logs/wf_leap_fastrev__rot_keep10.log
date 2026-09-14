@@ -1,0 +1,27 @@
+# wf_leap_fastrev/rot_keep10
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest/leap_fastrev
+# argv: python3 wf_fastrev.py --mode rot --max-keep 10 --out ../outputs/wf_leap_fastrev_rerun3/rot_keep10
+# started: 2026-08-02T04:47:36+00:00
+
+[rot] loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+  1 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests, weekly rebalance, select by calmar)
+  fold 1/10 [2017-01-01..2017-12-31]: chose nrev1_hold5_w0 (train calmar 1.90) -> OOS +66.9%  turnover 37.0x/yr
+  fold 2/10 [2018-01-01..2018-12-31]: chose nrev1_hold5_w0 (train calmar 2.23) -> OOS -34.4%  turnover 29.4x/yr
+  fold 3/10 [2019-01-01..2019-12-31]: chose nrev1_hold5_w0 (train calmar 0.66) -> OOS +21.2%  turnover 31.0x/yr
+  fold 4/10 [2020-01-01..2020-12-31]: chose nrev1_hold5_w0 (train calmar 0.66) -> OOS +29.6%  turnover 32.7x/yr
+  fold 5/10 [2021-01-01..2021-12-31]: chose nrev1_hold5_w0 (train calmar 0.58) -> OOS +40.0%  turnover 37.8x/yr
+  fold 6/10 [2022-01-01..2022-12-31]: chose nrev1_hold5_w0 (train calmar 0.62) -> OOS +0.4%  turnover 30.9x/yr
+  fold 7/10 [2023-01-01..2023-12-31]: chose nrev1_hold5_w0 (train calmar 0.56) -> OOS +21.8%  turnover 34.5x/yr
+  fold 8/10 [2024-01-01..2024-12-31]: chose nrev1_hold5_w0 (train calmar 0.56) -> OOS +23.9%  turnover 41.9x/yr
+  fold 9/10 [2025-01-01..2025-12-31]: chose nrev1_hold5_w0 (train calmar 0.56) -> OOS -7.7%  turnover 30.2x/yr
+  fold 10/10 [2026-01-01..2026-07-24]: chose nrev1_hold5_w0 (train calmar 0.49) -> OOS +0.1%  turnover 38.4x/yr
+hindsight reference: best single parameter set over the whole span
+  nrev1_hold5_w0: CAGR 21.9477%  Sharpe 1.0915  MaxDD -46.9728%
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR 13.57%  Sharpe 0.75  MaxDD -49.2%  Calmar 0.28
+turnover 34.4x/yr  cost drag 8.466%/yr  exposure 0.98
+trades: {'n_trades': 1526, 'win_rate_pct': 55.83, 'avg_net_return_pct': 1.05, 'median_net_return_pct': 1.138, 'avg_win_pct': 7.553, 'avg_loss_pct': -7.171, 'win_loss_ratio': 1.053, 'profit_factor': 1.331, 'avg_hold_sessions': 14.4, 'median_hold_sessions': 10.0}
+cache: {'rev_dates_computed': 0, 'rev_dates_reused': 0, 'rot_dates_computed': 661, 'rot_dates_reused': 4419}
+wrote ../outputs/wf_leap_fastrev_rerun3/rot_keep10  (72s)

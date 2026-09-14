@@ -1,0 +1,22 @@
+[blend-static] loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+  12 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests, weekly rebalance, select by calmar)
+  fold 1/10 [2017-01-01..2017-12-31]: chose nrev5_hold10_w0.2 (train calmar 1.78) -> OOS +53.0%  turnover 51.5x/yr
+  fold 2/10 [2018-01-01..2018-12-31]: chose nrev5_hold10_w0.2 (train calmar 2.13) -> OOS -30.1%  turnover 48.2x/yr
+  fold 3/10 [2019-01-01..2019-12-31]: chose nrev5_hold10_w0.4 (train calmar 0.74) -> OOS +9.0%  turnover 52.2x/yr
+  fold 4/10 [2020-01-01..2020-12-31]: chose nrev5_hold10_w0.4 (train calmar 0.69) -> OOS +18.5%  turnover 52.6x/yr
+  fold 5/10 [2021-01-01..2021-12-31]: chose nrev5_hold21_w0.4 (train calmar 0.58) -> OOS +30.7%  turnover 49.5x/yr
+  fold 6/10 [2022-01-01..2022-12-31]: chose nrev5_hold21_w0.4 (train calmar 0.64) -> OOS -10.7%  turnover 49.1x/yr
+  fold 7/10 [2023-01-01..2023-12-31]: chose nrev5_hold21_w0.4 (train calmar 0.55) -> OOS +25.3%  turnover 48.6x/yr
+  fold 8/10 [2024-01-01..2024-12-31]: chose nrev5_hold21_w0.4 (train calmar 0.58) -> OOS +8.9%  turnover 50.4x/yr
+  fold 9/10 [2025-01-01..2025-12-31]: chose nrev5_hold21_w0.4 (train calmar 0.55) -> OOS -21.0%  turnover 47.7x/yr
+  fold 10/10 [2026-01-01..2026-07-24]: chose nrev5_hold21_w0.4 (train calmar 0.45) -> OOS -4.8%  turnover 49.3x/yr
+hindsight reference: best single parameter set over the whole span
+  nrev5_hold21_w0.4: CAGR 14.9216%  Sharpe 0.832  MaxDD -39.2296%
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR 5.42%  Sharpe 0.38  MaxDD -48.5%  Calmar 0.11
+turnover 49.9x/yr  cost drag 12.609%/yr  exposure 0.98
+trades: {'n_trades': 3349, 'win_rate_pct': 51.99, 'avg_net_return_pct': 0.424, 'median_net_return_pct': 0.309, 'avg_win_pct': 5.814, 'avg_loss_pct': -5.412, 'win_loss_ratio': 1.074, 'profit_factor': 1.163, 'avg_hold_sessions': 9.91, 'median_hold_sessions': 9.0}
+cache: {'rev_dates_computed': 661, 'rev_dates_reused': 54755, 'rot_dates_computed': 661, 'rot_dates_reused': 54755}
+wrote ../outputs/wf_leap_fastrev/blend_static  (300s)

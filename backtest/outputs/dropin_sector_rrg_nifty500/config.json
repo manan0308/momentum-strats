@@ -1,0 +1,25 @@
+{
+  "pipeline": "backtest/pipeline/run.py",
+  "strategy_file": "/Users/mananagarwal/Desktop/consolidated momentum/strategies/sector_rrg_bonus/strategy.py",
+  "strategy_name": "sector_rrg",
+  "mode": "portfolio",
+  "kind": "weight",
+  "params": {
+    "rrg_bonus": 0.1,
+    "n_hold": 15
+  },
+  "universe": "nifty500",
+  "universe_label": "pit_nifty500;turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "coverage": {
+    "primary_only": 914,
+    "spliced": 15,
+    "tail_only": 12,
+    "missing": 134,
+    "glitch_dropped": []
+  },
+  "description": "Risk-adjusted momentum plus a JdK RRG sector-quadrant bonus.",
+  "in_sample": true,
+  "in_sample_note": "full-period run: one parameter set applied over the whole history, so every point is in-sample. The walk-forward run directory (_wf suffix) is the blind number.",
+  "runtime_seconds": 1.5
+}

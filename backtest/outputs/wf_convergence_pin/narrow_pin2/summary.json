@@ -1,0 +1,39 @@
+{
+  "name": "narrow_pin2",
+  "grid": "narrow",
+  "protocol": "pin2",
+  "blind": true,
+  "held_by_fold": [
+    "n25_median",
+    "n25_median",
+    "n25_median",
+    "n25_median",
+    "n25_median",
+    "n25_median",
+    "n25_median",
+    "n25_median",
+    "n25_median",
+    "n25_median"
+  ],
+  "distinct_cells": 1,
+  "oos_fold_returns_pct": [
+    44.39,
+    -8.39,
+    7.98,
+    16.64,
+    82.24,
+    -0.97,
+    46.29,
+    20.36,
+    5.62,
+    6.84
+  ],
+  "folds_up": 8,
+  "cagr_pct": 20.5685,
+  "sharpe": 1.2098,
+  "sortino": 1.634,
+  "max_drawdown_pct": -38.1373,
+  "calmar": 0.5393,
+  "mean_fold_diff_vs_searched_pp": -7.96,
+  "t_vs_searched": -2.88
+}

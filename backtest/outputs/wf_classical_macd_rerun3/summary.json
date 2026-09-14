@@ -1,0 +1,149 @@
+{
+  "strategy": "classical_macd_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2017-01-02",
+  "end": "2026-07-24",
+  "universe": "pit_nifty500;turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "monthly",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 10,
+  "grid": "w=0;clip=0.0,0.25,0.5",
+  "select_by": "sharpe",
+  "train_start": "2014-01-01",
+  "first_test_start": "2017-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2017-01-01",
+      "w": 0.0,
+      "clip": 0.5
+    },
+    {
+      "fold": 2,
+      "test_start": "2018-01-01",
+      "w": 0.0,
+      "clip": 0.5
+    },
+    {
+      "fold": 3,
+      "test_start": "2019-01-01",
+      "w": 0.0,
+      "clip": 0.5
+    },
+    {
+      "fold": 4,
+      "test_start": "2020-01-01",
+      "w": 0.0,
+      "clip": 0.5
+    },
+    {
+      "fold": 5,
+      "test_start": "2021-01-01",
+      "w": 0.0,
+      "clip": 0.5
+    },
+    {
+      "fold": 6,
+      "test_start": "2022-01-01",
+      "w": 0.0,
+      "clip": 0.5
+    },
+    {
+      "fold": 7,
+      "test_start": "2023-01-01",
+      "w": 0.0,
+      "clip": 0.5
+    },
+    {
+      "fold": 8,
+      "test_start": "2024-01-01",
+      "w": 0.0,
+      "clip": 0.5
+    },
+    {
+      "fold": 9,
+      "test_start": "2025-01-01",
+      "w": 0.0,
+      "clip": 0.5
+    },
+    {
+      "fold": 10,
+      "test_start": "2026-01-01",
+      "w": 0.0,
+      "clip": 0.5
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 1,
+    "w_values": [
+      0.0
+    ],
+    "clip_values": [
+      0.5
+    ]
+  },
+  "oos_fold_returns_pct": [
+    32.09,
+    -14.79,
+    5.13,
+    9.71,
+    35.45,
+    3.5,
+    40.9,
+    12.5,
+    0.92,
+    7.26
+  ],
+  "oos_fold_hit_rate_pct": 90.0,
+  "cagr_pct": 12.6565,
+  "sharpe": 0.8111,
+  "sortino": 1.0566,
+  "max_drawdown_pct": -41.692,
+  "calmar": 0.3036,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 21.1854,
+    "sharpe": 1.2806,
+    "sortino": 1.6929,
+    "max_drawdown_pct": -23.6603,
+    "calmar": 0.8954
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "family": "macd",
+      "w": 0.0,
+      "clip": 0.5
+    },
+    "start": "2014-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": 16.1124,
+    "sharpe": 0.95,
+    "sortino": 1.2439,
+    "max_drawdown_pct": -42.7997,
+    "calmar": 0.3765
+  },
+  "study": "classical_long_only_clipped",
+  "family": "macd",
+  "book": "equal weight over eligible names with signal > clip; cash at 0% otherwise",
+  "breadth_note": "BREADTH-DILUTED BY DESIGN: a signal-positive filter over the PIT Nifty 500 admits hundreds of names, so this is a tilted index fund. It is reported as such, not as a stock-selection strategy.",
+  "voltarget_note": "These signals were specified for a vol-targeting engine (sigma_target / sigma_ex-ante). This engine is long-only and fully invested and cannot express it. That gap is not re-derived here: results/LEAP_VOLTARGET_REPORT.md unpins exposure on the champion mix and finds vol-targeted leverage takes 22.30%/-23.73% to 19.58%/-26.40% - worse on return AND drawdown.",
+  "attribution": "formulas copied from strategies/columbia/code/strategies.py",
+  "median_names_held": {
+    "macd_clip0": 216,
+    "macd_clip0.25": 178,
+    "macd_clip0.5": 124
+  }
+}

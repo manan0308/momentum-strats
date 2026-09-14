@@ -1,0 +1,9 @@
+label,sharpe_10bps,sharpe_50bps
+mix_timer_logistic_primary,1.478,1.458
+mix_timer_histgb_primary,1.469,1.423
+mix_timer_ridge_primary,1.469,1.448
+mix_timer_logistic_sixty_forty,1.463,1.444
+mix_timer_histgb_sixty_forty,1.455,1.412
+mix_timer_ridge_sixty_forty,1.465,1.448
+anchor_static_primary,1.497,1.483
+anchor_static_sixty_forty,1.483,1.47

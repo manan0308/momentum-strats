@@ -1,0 +1,51 @@
+symbol,date,factor,evidence
+ABFRL,2020-06-30,1.014505,pit/equities_csv(ABFRL) ratio 2.78409 over 20 sessions before -> 2.74429 over 20 after; step 1.0145 snapped to 1.0145; found by ratio sweep only
+ABFRL,2025-05-22,2.744304,pit/equities_csv(ABFRL) ratio 2.7443 over 20 sessions before -> 1 over 20 after; step 2.7443 snapped to 2.7443; flagged by check12
+AFFLE,2021-10-07,5.0,pit/equities_csv(AFFLE) ratio 5 over 20 sessions before -> 1 over 20 after; step 5; found by ratio sweep only
+AJANTPHARM,2012-08-09,2.0,pit/equities_csv(AJANTPHARM) ratio 11.2498 over 20 sessions before -> 5.62492 over 20 after; step 1.99999 snapped to 2; found by ratio sweep only
+AJANTPHARM,2013-09-17,1.5,pit/equities_csv(AJANTPHARM) ratio 5.62498 over 20 sessions before -> 3.75003 over 20 after; step 1.49998 snapped to 1.5; found by ratio sweep only
+AJANTPHARM,2015-03-20,2.5,pit/equities_csv(AJANTPHARM) ratio 3.74998 over 20 sessions before -> 1.49999 over 20 after; step 2.5; flagged by check12
+AJANTPHARM,2022-06-22,1.5,pit/equities_csv(AJANTPHARM) ratio 1.49999 over 20 sessions before -> 1 over 20 after; step 1.49999 snapped to 1.5; found by ratio sweep only
+ALKYLAMINE,2014-09-08,2.0,pit/equities_csv(ALKYLAMINE) ratio 5 over 20 sessions before -> 2.5 over 20 after; step 2; flagged by check12
+ALKYLAMINE,2021-05-11,2.5,pit/equities_csv(ALKYLAMINE) ratio 2.5 over 20 sessions before -> 1 over 20 after; step 2.5; found by ratio sweep only
+ANANDRATHI,2025-03-05,2.0,pit/equities_csv(ANANDRATHI) ratio 4 over 20 sessions before -> 1.99999 over 20 after; step 2.00001 snapped to 2; found by ratio sweep only
+ANANTRAJ,2020-10-20,1.950035,pit/equities_csv(ANANTRAJ) ratio 1.95003 over 20 sessions before -> 1 over 20 after; step 1.95003 snapped to 1.95003; found by ratio sweep only
+APLAPOLLO,2020-12-15,5.0,pit/equities_csv(APLAPOLLO) ratio 10.0001 over 20 sessions before -> 2 over 20 after; step 5.00004 snapped to 5; found by ratio sweep only
+APLAPOLLO,2021-09-16,2.0,pit/equities_csv(APLAPOLLO) ratio 2 over 20 sessions before -> 1 over 20 after; step 2; flagged by check12
+ASHOKLEY,2011-08-02,2.0,pit/equities_csv(ASHOKLEY) ratio 4 over 20 sessions before -> 1.99921 over 20 after; step 2.00079 snapped to 2; flagged by check12
+ASHOKLEY,2025-07-16,2.0,pit/equities_csv(ASHOKLEY) ratio 1.99996 over 20 sessions before -> 1 over 20 after; step 1.99996 snapped to 2; flagged by check12
+ASTRAL,2010-09-15,2.0,pit/equities_csv(ASTRAL) ratio 22.2251 over 20 sessions before -> 11.1104 over 20 after; step 2.00039 snapped to 2; found by ratio sweep only
+ASTRAL,2013-09-05,2.5,pit/equities_csv(ASTRAL) ratio 11.1114 over 20 sessions before -> 4.44444 over 20 after; step 2.50007 snapped to 2.5; found by ratio sweep only
+ASTRAL,2014-09-25,2.0,pit/equities_csv(ASTRAL) ratio 4.44443 over 20 sessions before -> 2.22222 over 20 after; step 1.99999 snapped to 2; found by ratio sweep only
+ASTRAL,2019-09-16,1.25,pit/equities_csv(ASTRAL) ratio 2.22221 over 20 sessions before -> 1.77778 over 20 after; step 1.25; found by ratio sweep only
+ASTRAL,2021-03-18,1.333333,pit/equities_csv(ASTRAL) ratio 1.77778 over 20 sessions before -> 1.33333 over 20 after; step 1.33334 snapped to 1.33333; found by ratio sweep only
+ASTRAL,2023-03-14,1.333333,pit/equities_csv(ASTRAL) ratio 1.33333 over 20 sessions before -> 1 over 20 after; step 1.33333 snapped to 1.33333; found by ratio sweep only
+AUROPHARMA,2011-02-10,5.0,pit/equities_csv(AUROPHARMA) ratio 10 over 20 sessions before -> 2 over 20 after; step 5; flagged by check12
+AUROPHARMA,2015-07-20,2.0,pit/equities_csv(AUROPHARMA) ratio 2 over 20 sessions before -> 1 over 20 after; step 2; flagged by check12
+AXISBANK,2014-07-28,5.0,pit/equities_csv(AXISBANK) ratio 5 over 20 sessions before -> 1 over 20 after; step 5; flagged by check12
+BAJAJFINSV,2022-09-13,10.0,pit/equities_csv(BAJAJFINSV) ratio 10 over 20 sessions before -> 1 over 20 after; step 10; flagged by check12
+BRITANNIA,2010-03-08,2.0,pit/equities_csv(BRITANNIA) ratio 20 over 20 sessions before -> 10 over 20 after; step 2; found by ratio sweep only
+BRITANNIA,2010-09-08,5.0,pit/equities_csv(BRITANNIA) ratio 10 over 20 sessions before -> 2 over 20 after; step 5; found by ratio sweep only
+BRITANNIA,2018-11-29,2.0,pit/equities_csv(BRITANNIA) ratio 2 over 20 sessions before -> 1 over 20 after; step 2; flagged by check12
+CANBK,2017-02-17,1.028088,pit/equities_csv(CANBK) ratio 5.14044 over 20 sessions before -> 5 over 20 after; step 1.02809 snapped to 1.02809; found by ratio sweep only
+CANBK,2024-05-15,5.0,pit/equities_csv(CANBK) ratio 5 over 20 sessions before -> 1 over 20 after; step 5; flagged by check12
+CENTURYTEX,2019-10-11,2.294561,pit/equities_csv(CENTURYTEX) ratio 2.29456 over 20 sessions before -> 1 over 20 after; step 2.29456 snapped to 2.29456; found by ratio sweep only
+HATSUN,2016-07-13,1.4,pit/equities_csv(HATSUN) ratio 1.86667 over 20 sessions before -> 1.33333 over 20 after; step 1.4; found by ratio sweep only
+HATSUN,2020-12-09,1.333333,pit/equities_csv(HATSUN) ratio 1.33333 over 20 sessions before -> 1 over 20 after; step 1.33333 snapped to 1.33333; found by ratio sweep only
+JKIL,2015-12-10,2.0,pit/equities_csv(JKIL) ratio 1.99999 over 20 sessions before -> 1 over 20 after; step 1.99999 snapped to 2; found by ratio sweep only
+KKCL,2021-12-16,5.0,pit/equities_csv(KKCL) ratio 5 over 20 sessions before -> 1 over 20 after; step 5; found by ratio sweep only
+M&MFIN,2013-02-15,5.0,pit/equities_csv(M&MFIN) ratio 8.42849 over 20 sessions before -> 1.68567 over 20 after; step 5.00008 snapped to 5; flagged by check12
+M&MFIN,2020-07-22,1.640138,pit/equities_csv(M&MFIN) ratio 1.68567 over 20 sessions before -> 1.02776 over 20 after; step 1.64014 snapped to 1.64014; found by ratio sweep only
+M&MFIN,2025-05-14,1.027761,pit/equities_csv(M&MFIN) ratio 1.02776 over 20 sessions before -> 1 over 20 after; step 1.02776 snapped to 1.02776; found by ratio sweep only
+MINDAIND,2018-07-11,3.0,pit/equities_csv(UNOMINDA) ratio 6.00002 over 20 sessions before -> 1.99998 over 20 after; step 3.00005 snapped to 3; flagged by check12
+MINDAIND,2022-07-07,2.0,pit/equities_csv(UNOMINDA) ratio 2 over 20 sessions before -> 1 over 20 after; step 2; found by ratio sweep only
+PATANJALI,2025-09-11,3.0,pit/equities_csv(PATANJALI) ratio 3.00003 over 20 sessions before -> 1 over 20 after; step 3.00003 snapped to 3; flagged by check12
+SEQUENT,2018-04-06,1.082144,pit/equities_csv(SEQUENT) ratio 1.08214 over 20 sessions before -> 1 over 20 after; step 1.08214 snapped to 1.08214; found by ratio sweep only
+SRTRANSFIN,2020-07-29,1.022483,pit/equities_csv(SHRIRAMFIN) ratio 5.11241 over 20 sessions before -> 5 over 20 after; step 1.02248 snapped to 1.02248; found by ratio sweep only
+SRTRANSFIN,2025-01-10,5.0,pit/equities_csv(SHRIRAMFIN) ratio 5 over 20 sessions before -> 1 over 20 after; step 5; found by ratio sweep only
+SUNDARMFIN,2012-12-13,4.0,pit/equities_csv(SUNDARMFIN) ratio 3.99994 over 20 sessions before -> 1 over 20 after; step 3.99994 snapped to 4; flagged by check12
+TATAMOTORS,2015-04-06,1.010721,pit/equities_csv(TMPV) ratio 1.66959 over 20 sessions before -> 1.65188 over 20 after; step 1.01072 snapped to 1.01072; found by ratio sweep only
+TATAMOTORS,2025-10-14,1.651879,pit/equities_csv(TMPV) ratio 1.65188 over 20 sessions before -> 1 over 20 after; step 1.65188 snapped to 1.65188; flagged by check12
+TATASTEEL,2018-01-31,1.04962,pit/equities_csv(TATASTEEL) ratio 1.04962 over 20 sessions before -> 1 over 20 after; step 1.04962; found by ratio sweep only
+TCI,2016-09-12,1.839984,pit/equities_csv(TCI) ratio 1.83998 over 20 sessions before -> 1 over 20 after; step 1.83998 snapped to 1.83998; found by ratio sweep only
+TDPOWERSYS,2022-10-31,5.0,pit/equities_csv(TDPOWERSYS) ratio 5 over 20 sessions before -> 1 over 20 after; step 5; found by ratio sweep only

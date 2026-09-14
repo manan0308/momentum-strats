@@ -1,0 +1,194 @@
+{
+  "strategy": "swing_method_mtf_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2017-01-02",
+  "end": "2026-07-24",
+  "universe": "pit_nifty500;turnover>=1cr/63d",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "event-swing",
+  "n_trades": 433,
+  "win_rate_pct": 29.33,
+  "profit_factor": 0.821,
+  "exposure_avg": 0.9735,
+  "n_folds": 10,
+  "grid": "entry_mode=breakout20,fresh_align;exit_mode=sma50,sma100",
+  "select_by": "sharpe",
+  "train_start": "2014-01-01",
+  "first_test_start": "2017-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2017-01-01",
+      "entry_mode": "breakout20",
+      "exit_mode": "sma50"
+    },
+    {
+      "fold": 2,
+      "test_start": "2018-01-01",
+      "entry_mode": "breakout20",
+      "exit_mode": "sma50"
+    },
+    {
+      "fold": 3,
+      "test_start": "2019-01-01",
+      "entry_mode": "breakout20",
+      "exit_mode": "sma100"
+    },
+    {
+      "fold": 4,
+      "test_start": "2020-01-01",
+      "entry_mode": "breakout20",
+      "exit_mode": "sma100"
+    },
+    {
+      "fold": 5,
+      "test_start": "2021-01-01",
+      "entry_mode": "breakout20",
+      "exit_mode": "sma100"
+    },
+    {
+      "fold": 6,
+      "test_start": "2022-01-01",
+      "entry_mode": "breakout20",
+      "exit_mode": "sma50"
+    },
+    {
+      "fold": 7,
+      "test_start": "2023-01-01",
+      "entry_mode": "breakout20",
+      "exit_mode": "sma100"
+    },
+    {
+      "fold": 8,
+      "test_start": "2024-01-01",
+      "entry_mode": "breakout20",
+      "exit_mode": "sma50"
+    },
+    {
+      "fold": 9,
+      "test_start": "2025-01-01",
+      "entry_mode": "breakout20",
+      "exit_mode": "sma100"
+    },
+    {
+      "fold": 10,
+      "test_start": "2026-01-01",
+      "entry_mode": "breakout20",
+      "exit_mode": "sma100"
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 2,
+    "entry_mode_values": [
+      "breakout20"
+    ],
+    "exit_mode_values": [
+      "sma100",
+      "sma50"
+    ]
+  },
+  "oos_fold_returns_pct": [
+    77.88,
+    -23.57,
+    6.14,
+    12.97,
+    126.4,
+    -25.19,
+    53.38,
+    4.9,
+    -23.14,
+    -14.94
+  ],
+  "oos_fold_hit_rate_pct": 60.0,
+  "cagr_pct": 11.8038,
+  "sharpe": 0.6278,
+  "sortino": 0.8412,
+  "max_drawdown_pct": -45.6765,
+  "calmar": 0.2584,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 18.0283,
+    "sharpe": 0.8445,
+    "sortino": 1.1288,
+    "max_drawdown_pct": -44.9314,
+    "calmar": 0.4012
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "entry_mode": "breakout20",
+      "exit_mode": "sma100"
+    },
+    "start": "2014-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": 20.1355,
+    "sharpe": 0.9326,
+    "sortino": 1.2841,
+    "max_drawdown_pct": -38.242,
+    "calmar": 0.5265
+  },
+  "family": "swing_methods",
+  "method": "mtf",
+  "method_number": 6,
+  "source": "strategies/swing_methods/strat_mtf.py",
+  "signal_source": "imported, not transcribed \u2014 build() is the original function",
+  "mode_note": "event replay on entry/exit signal panels: signal at t close, fill at t+1 open, 10 equal-weight 10% slots, candidates ranked by score, member gates new entries only",
+  "slots": 10,
+  "slot_weight": 0.1,
+  "simulator": "port of strategies/swing_methods/sim.py::portfolio_sim",
+  "simulator_equivalence_check": {
+    "window": "2014-01-01..2026-07-24",
+    "params": {
+      "entry_mode": "breakout20",
+      "exit_mode": "sma50"
+    },
+    "reference_total_return_pct": 707.4333,
+    "port_total_return_pct": 707.4333,
+    "max_abs_nav_gap": 0.0,
+    "reference_trades": 799,
+    "port_trades": 799,
+    "passed": true
+  },
+  "costs": {
+    "profile": "native",
+    "cost_model": "flat",
+    "slippage_bps": 0.0,
+    "note": "flat 0.2% per side, no slippage \u2014 strategies/swing_methods/sim.py's own COST literal, so this column is comparable with out/REPORT.md",
+    "round_trip_bps_at_1lakh": 40.0
+  },
+  "sector_map": null,
+  "entry_signals_built": {
+    "entry_modebreakout20_exit_modesma50": 108919,
+    "entry_modebreakout20_exit_modesma100": 108919,
+    "entry_modefresh_align_exit_modesma50": 13519,
+    "entry_modefresh_align_exit_modesma100": 13519
+  },
+  "cache": {
+    "signal_panels_built": 4,
+    "reused": 50
+  },
+  "published_full_period_pit_cagr_pct": 16.5,
+  "published_note": "strategies/swing_methods/out/REPORT.md, full-period PIT 2014-2026 at default parameters and 0.2%/side \u2014 in-sample, no selection protocol",
+  "blind_trade_stats": {
+    "n_trades": 433,
+    "trades_per_year": 45.3,
+    "win_rate_pct": 29.33,
+    "avg_net_return_pct": -1.302,
+    "median_net_return_pct": -5.517,
+    "profit_factor": 0.821,
+    "avg_hold_sessions": 40.3,
+    "exit_reason_pct": {
+      "signal": 99.3,
+      "delist": 0.7
+    },
+    "exposure_avg": 0.9735
+  }
+}

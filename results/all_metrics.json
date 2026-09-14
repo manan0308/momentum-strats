@@ -1,0 +1,5014 @@
+{
+ "artifact_contract": {
+  "name": "consolidated-momentum.run-artifacts",
+  "current_version": 2,
+  "legacy_policy": "implicit v1 artifacts are readable with compatibility warnings; v2 is strict"
+ },
+ "generated_from": "backtest/collect_all_metrics.py",
+ "blind_window": {
+  "start": "2017-01-02",
+  "end": "2026-07-24"
+ },
+ "note": "run metrics are read from summary.json on disk; aggregate study summaries are inventoried separately; only manifest-verified v2 runs enter runs; legacy metrics, when requested, stay isolated under legacy_runs; benchmarks are scored here with engine.performance_metrics over the historical comparison window",
+ "n_source_summary_files": 513,
+ "n_run_records": 25,
+ "n_legacy_run_records": 0,
+ "n_aggregate_sources": 30,
+ "n_benchmark_records": 10,
+ "n_excluded_sources": 458,
+ "artifact_validation": {
+  "v2_strict_sources": 54,
+  "legacy_v1_sources": 429,
+  "errors": 0,
+  "warnings": 223,
+  "warning_note": "legacy warnings describe known historical contract gaps; they do not mutate artifacts"
+ },
+ "runs": [
+  {
+   "name": "canonical_g13b_champion_blend_lowvol_gold40_top500_2000_2026",
+   "path": "backtest/outputs/canonical_g13b_champion_blend_lowvol_gold40_top500_2000_2026/summary.json",
+   "artifact_contract_version": 2,
+   "run_type": "combine",
+   "start": "2007-03-19",
+   "end": "2026-07-24",
+   "universe": "blend",
+   "strategy": "combine:MOMLOWVOL@0.6+GOLD@0.4",
+   "select_by": null,
+   "n_folds": null,
+   "cost_model": "flat",
+   "slippage_bps": 0.0,
+   "canonical_evidence_id": "65d2d7de2d73ba767fe4580c5df565f29a74fcb0bba68fe8f4931cddaaa6db50",
+   "research_posture": "fixed research-selected comparator; not blind, nested, or walk-forward",
+   "publication_status": "finalized_v2",
+   "research_posture_explicit": true,
+   "quote_eligible": false,
+   "stale_research_claim_suppressed": false,
+   "cagr_pct": 17.482398,
+   "sharpe": 1.197871,
+   "max_drawdown_pct": -41.552179,
+   "calmar": 0.420734,
+   "sortino": 1.659214,
+   "ann_vol_pct": 14.57592,
+   "n_trades": 0,
+   "exposure_avg": 1.0,
+   "max_drawdown_convention": "non-positive (as published)",
+   "cagr_convention": "365.25-day years (as published)"
+  },
+  {
+   "name": "canonical_g14_champion_blend_lowvol_gold40_top1000_2012_2026",
+   "path": "backtest/outputs/canonical_g14_champion_blend_lowvol_gold40_top1000_2012_2026/summary.json",
+   "artifact_contract_version": 2,
+   "run_type": "combine",
+   "start": "2012-01-02",
+   "end": "2026-07-24",
+   "universe": "blend",
+   "strategy": "combine:MOMLOWVOL@0.6+GOLD@0.4",
+   "select_by": null,
+   "n_folds": null,
+   "cost_model": "flat",
+   "slippage_bps": 0.0,
+   "canonical_evidence_id": "a7021a6fec20542091e26de0fa7d98305d842a597f474141d7b4bc941db69db5",
+   "research_posture": "fixed research-selected comparator; not blind, nested, or walk-forward",
+   "publication_status": "finalized_v2",
+   "research_posture_explicit": true,
+   "quote_eligible": false,
+   "stale_research_claim_suppressed": false,
+   "cagr_pct": 18.368496,
+   "sharpe": 1.45261,
+   "max_drawdown_pct": -25.424605,
+   "calmar": 0.722469,
+   "sortino": 1.993737,
+   "ann_vol_pct": 12.334362,
+   "n_trades": 0,
+   "exposure_avg": 1.0,
+   "max_drawdown_convention": "non-positive (as published)",
+   "cagr_convention": "365.25-day years (as published)"
+  },
+  {
+   "name": "canonical_g14_champion_blend_lowvol_gold40_top500_2012_2026",
+   "path": "backtest/outputs/canonical_g14_champion_blend_lowvol_gold40_top500_2012_2026/summary.json",
+   "artifact_contract_version": 2,
+   "run_type": "combine",
+   "start": "2012-01-02",
+   "end": "2026-07-24",
+   "universe": "blend",
+   "strategy": "combine:MOMLOWVOL@0.6+GOLD@0.4",
+   "select_by": null,
+   "n_folds": null,
+   "cost_model": "flat",
+   "slippage_bps": 0.0,
+   "canonical_evidence_id": "485908754960c9f43c57b7d5dceebb36aeeccbae4640df69245dddd9ac61d236",
+   "research_posture": "fixed research-selected comparator; not blind, nested, or walk-forward",
+   "publication_status": "finalized_v2",
+   "research_posture_explicit": true,
+   "quote_eligible": false,
+   "stale_research_claim_suppressed": false,
+   "cagr_pct": 17.740198,
+   "sharpe": 1.380438,
+   "max_drawdown_pct": -26.754681,
+   "calmar": 0.663069,
+   "sortino": 1.891375,
+   "ann_vol_pct": 12.612366,
+   "n_trades": 0,
+   "exposure_avg": 1.0,
+   "max_drawdown_convention": "non-positive (as published)",
+   "cagr_convention": "365.25-day years (as published)"
+  },
+  {
+   "name": "canonical_g14_champion_blend_lowvol_gold40_top750_2012_2026",
+   "path": "backtest/outputs/canonical_g14_champion_blend_lowvol_gold40_top750_2012_2026/summary.json",
+   "artifact_contract_version": 2,
+   "run_type": "combine",
+   "start": "2012-01-02",
+   "end": "2026-07-24",
+   "universe": "blend",
+   "strategy": "combine:MOMLOWVOL@0.6+GOLD@0.4",
+   "select_by": null,
+   "n_folds": null,
+   "cost_model": "flat",
+   "slippage_bps": 0.0,
+   "canonical_evidence_id": "f764388f5af169d3ec8df5cefdf5f8fa21ade247059bc4c0450c94baf8303f4e",
+   "research_posture": "fixed research-selected comparator; not blind, nested, or walk-forward",
+   "publication_status": "finalized_v2",
+   "research_posture_explicit": true,
+   "quote_eligible": false,
+   "stale_research_claim_suppressed": false,
+   "cagr_pct": 17.925429,
+   "sharpe": 1.42972,
+   "max_drawdown_pct": -25.424839,
+   "calmar": 0.705036,
+   "sortino": 1.961009,
+   "ann_vol_pct": 12.25839,
+   "n_trades": 0,
+   "exposure_avg": 1.0,
+   "max_drawdown_convention": "non-positive (as published)",
+   "cagr_convention": "365.25-day years (as published)"
+  },
+  {
+   "name": "canonical_g15_clean_kaufman_adaptive_swing_top1000_wf_2012_2026",
+   "path": "backtest/outputs/canonical_g15_clean_kaufman_adaptive_swing_top1000_wf_2012_2026/summary.json",
+   "artifact_contract_version": 2,
+   "run_type": "walkforward",
+   "start": "2012-01-02",
+   "end": "2026-07-24",
+   "universe": "all_market_top1000(top500+501_750+751_1000);turnover_median>=1cr/63d;history>=127bars;identity=entity_id;ca_risk=known_only",
+   "strategy": "swing_method_kaufman_walkforward",
+   "select_by": "sharpe",
+   "n_folds": 15,
+   "cost_model": "groww",
+   "slippage_bps": 5.0,
+   "canonical_evidence_id": "c77593392f0ab7bf360bf143ff53b0b01b69b3477066c937663f9e05714a56ef",
+   "research_label": "fold-causal, research-selected walk-forward estimate",
+   "data_posture": "canonical",
+   "publication_status": "finalized_v2",
+   "research_posture_explicit": true,
+   "quote_eligible": true,
+   "stale_research_claim_suppressed": false,
+   "cagr_pct": 4.6115,
+   "sharpe": 0.3145,
+   "max_drawdown_pct": -76.9401,
+   "calmar": 0.0599,
+   "sortino": 0.4232,
+   "n_trades": 2345,
+   "win_rate_pct": 34.88,
+   "profit_factor": 1.121,
+   "exposure_avg": 0.9829,
+   "max_drawdown_convention": "non-positive (as published)",
+   "cagr_convention": "365.25-day years (as published)"
+  },
+  {
+   "name": "canonical_g15_clean_kaufman_adaptive_swing_top500_wf_2012_2026",
+   "path": "backtest/outputs/canonical_g15_clean_kaufman_adaptive_swing_top500_wf_2012_2026/summary.json",
+   "artifact_contract_version": 2,
+   "run_type": "walkforward",
+   "start": "2012-01-02",
+   "end": "2026-07-24",
+   "universe": "all_market_top500(top500);turnover_median>=1cr/63d;history>=127bars;identity=entity_id;ca_risk=known_only",
+   "strategy": "swing_method_kaufman_walkforward",
+   "select_by": "sharpe",
+   "n_folds": 15,
+   "cost_model": "groww",
+   "slippage_bps": 5.0,
+   "canonical_evidence_id": "defe902a9a6bdd63dfac195bb258d04dfd12edefe96ce9cd5d2ecd5fe5a5fd91",
+   "research_label": "fold-causal, research-selected walk-forward estimate",
+   "data_posture": "canonical",
+   "publication_status": "finalized_v2",
+   "research_posture_explicit": true,
+   "quote_eligible": true,
+   "stale_research_claim_suppressed": false,
+   "cagr_pct": 7.9096,
+   "sharpe": 0.4638,
+   "max_drawdown_pct": -64.4113,
+   "calmar": 0.1228,
+   "sortino": 0.6265,
+   "n_trades": 1767,
+   "win_rate_pct": 37.18,
+   "profit_factor": 1.202,
+   "exposure_avg": 0.9773,
+   "max_drawdown_convention": "non-positive (as published)",
+   "cagr_convention": "365.25-day years (as published)"
+  },
+  {
+   "name": "canonical_g15_clean_kaufman_adaptive_swing_top750_wf_2012_2026",
+   "path": "backtest/outputs/canonical_g15_clean_kaufman_adaptive_swing_top750_wf_2012_2026/summary.json",
+   "artifact_contract_version": 2,
+   "run_type": "walkforward",
+   "start": "2012-01-02",
+   "end": "2026-07-24",
+   "universe": "all_market_top750(top500+501_750);turnover_median>=1cr/63d;history>=127bars;identity=entity_id;ca_risk=known_only",
+   "strategy": "swing_method_kaufman_walkforward",
+   "select_by": "sharpe",
+   "n_folds": 15,
+   "cost_model": "groww",
+   "slippage_bps": 5.0,
+   "canonical_evidence_id": "8c739a4e9411fa8f1594c14faf3e175ff5a49adef720d21fd0667f75c46e88ab",
+   "research_label": "fold-causal, research-selected walk-forward estimate",
+   "data_posture": "canonical",
+   "publication_status": "finalized_v2",
+   "research_posture_explicit": true,
+   "quote_eligible": true,
+   "stale_research_claim_suppressed": false,
+   "cagr_pct": 6.2899,
+   "sharpe": 0.3851,
+   "max_drawdown_pct": -62.8193,
+   "calmar": 0.1001,
+   "sortino": 0.5158,
+   "n_trades": 2287,
+   "win_rate_pct": 36.16,
+   "profit_factor": 1.156,
+   "exposure_avg": 0.9827,
+   "max_drawdown_convention": "non-positive (as published)",
+   "cagr_convention": "365.25-day years (as published)"
+  },
+  {
+   "name": "canonical_g15_clean_multi_timeframe_rs_swing_top1000_wf_2012_2026",
+   "path": "backtest/outputs/canonical_g15_clean_multi_timeframe_rs_swing_top1000_wf_2012_2026/summary.json",
+   "artifact_contract_version": 2,
+   "run_type": "walkforward",
+   "start": "2012-01-02",
+   "end": "2026-07-24",
+   "universe": "all_market_top1000(top500+501_750+751_1000);turnover_median>=1cr/63d;history>=210bars;identity=entity_id;ca_risk=known_only",
+   "strategy": "swing_method_mtfrs_walkforward",
+   "select_by": "sharpe",
+   "n_folds": 15,
+   "cost_model": "groww",
+   "slippage_bps": 5.0,
+   "canonical_evidence_id": "36eb6621d4c8d7650fce3e3262f64b5f55a3e95625dcc919b3f3c6210a649049",
+   "research_label": "fold-causal, research-selected walk-forward estimate",
+   "research_posture": "noncausal-sector-fallback-authorized",
+   "data_posture": "noncausal-research",
+   "publication_status": "finalized_v2",
+   "research_posture_explicit": true,
+   "quote_eligible": false,
+   "stale_research_claim_suppressed": false,
+   "cagr_pct": 22.4354,
+   "sharpe": 1.0392,
+   "max_drawdown_pct": -50.6444,
+   "calmar": 0.443,
+   "sortino": 1.4992,
+   "n_trades": 608,
+   "win_rate_pct": 36.35,
+   "profit_factor": 1.846,
+   "exposure_avg": 0.7034,
+   "max_drawdown_convention": "non-positive (as published)",
+   "cagr_convention": "365.25-day years (as published)"
+  },
+  {
+   "name": "canonical_g15_clean_multi_timeframe_rs_swing_top500_wf_2012_2026",
+   "path": "backtest/outputs/canonical_g15_clean_multi_timeframe_rs_swing_top500_wf_2012_2026/summary.json",
+   "artifact_contract_version": 2,
+   "run_type": "walkforward",
+   "start": "2012-01-02",
+   "end": "2026-07-24",
+   "universe": "all_market_top500(top500);turnover_median>=1cr/63d;history>=210bars;identity=entity_id;ca_risk=known_only",
+   "strategy": "swing_method_mtfrs_walkforward",
+   "select_by": "sharpe",
+   "n_folds": 15,
+   "cost_model": "groww",
+   "slippage_bps": 5.0,
+   "canonical_evidence_id": "7ffedaea8a140452c140e67f3757f92c1694eab60a4ef16e895f7238d26e2241",
+   "research_label": "fold-causal, research-selected walk-forward estimate",
+   "research_posture": "noncausal-sector-fallback-authorized",
+   "data_posture": "noncausal-research",
+   "publication_status": "finalized_v2",
+   "research_posture_explicit": true,
+   "quote_eligible": false,
+   "stale_research_claim_suppressed": false,
+   "cagr_pct": 19.4226,
+   "sharpe": 0.9253,
+   "max_drawdown_pct": -45.0883,
+   "calmar": 0.4308,
+   "sortino": 1.3147,
+   "n_trades": 644,
+   "win_rate_pct": 40.22,
+   "profit_factor": 1.878,
+   "exposure_avg": 0.7268,
+   "max_drawdown_convention": "non-positive (as published)",
+   "cagr_convention": "365.25-day years (as published)"
+  },
+  {
+   "name": "canonical_g15_clean_multi_timeframe_rs_swing_top750_wf_2012_2026",
+   "path": "backtest/outputs/canonical_g15_clean_multi_timeframe_rs_swing_top750_wf_2012_2026/summary.json",
+   "artifact_contract_version": 2,
+   "run_type": "walkforward",
+   "start": "2012-01-02",
+   "end": "2026-07-24",
+   "universe": "all_market_top750(top500+501_750);turnover_median>=1cr/63d;history>=210bars;identity=entity_id;ca_risk=known_only",
+   "strategy": "swing_method_mtfrs_walkforward",
+   "select_by": "sharpe",
+   "n_folds": 15,
+   "cost_model": "groww",
+   "slippage_bps": 5.0,
+   "canonical_evidence_id": "4897775369b70d957d304ecd81c9db90ce2cfa1154b3f7164585086c940d3d31",
+   "research_label": "fold-causal, research-selected walk-forward estimate",
+   "research_posture": "noncausal-sector-fallback-authorized",
+   "data_posture": "noncausal-research",
+   "publication_status": "finalized_v2",
+   "research_posture_explicit": true,
+   "quote_eligible": false,
+   "stale_research_claim_suppressed": false,
+   "cagr_pct": 26.9915,
+   "sharpe": 1.2069,
+   "max_drawdown_pct": -51.0512,
+   "calmar": 0.5287,
+   "sortino": 1.7344,
+   "n_trades": 614,
+   "win_rate_pct": 38.76,
+   "profit_factor": 2.148,
+   "exposure_avg": 0.7177,
+   "max_drawdown_convention": "non-positive (as published)",
+   "cagr_convention": "365.25-day years (as published)"
+  },
+  {
+   "name": "canonical_g15_weinstein_literal_sma_top1000_wf_2012_2026",
+   "path": "backtest/outputs/canonical_g15_weinstein_literal_sma_top1000_wf_2012_2026/summary.json",
+   "artifact_contract_version": 2,
+   "run_type": "walkforward",
+   "start": "2012-01-02",
+   "end": "2026-07-24",
+   "universe": "all_market_top1000(top500+501_750+751_1000);turnover_median>=1cr/63d;history>=200bars;identity=entity_id;ca_risk=known_only",
+   "strategy": "fable_swing_stage2_walkforward",
+   "select_by": "sharpe",
+   "n_folds": 15,
+   "cost_model": "groww",
+   "slippage_bps": 5.0,
+   "canonical_evidence_id": "134e2af565f69367ef2412c7dc63c986fa295e4a70a1526df8087f9e492f9272",
+   "research_label": "fold-causal, research-selected walk-forward estimate",
+   "data_posture": "canonical",
+   "publication_status": "finalized_v2",
+   "research_posture_explicit": true,
+   "quote_eligible": true,
+   "stale_research_claim_suppressed": false,
+   "cagr_pct": 4.6958,
+   "sharpe": 0.3772,
+   "max_drawdown_pct": -48.8651,
+   "calmar": 0.0961,
+   "sortino": 0.4972,
+   "max_drawdown_convention": "non-positive (as published)",
+   "cagr_convention": "365.25-day years (as published)"
+  },
+  {
+   "name": "canonical_g15_weinstein_literal_sma_top500_wf_2012_2026",
+   "path": "backtest/outputs/canonical_g15_weinstein_literal_sma_top500_wf_2012_2026/summary.json",
+   "artifact_contract_version": 2,
+   "run_type": "walkforward",
+   "start": "2012-01-02",
+   "end": "2026-07-24",
+   "universe": "all_market_top500(top500);turnover_median>=1cr/63d;history>=200bars;identity=entity_id;ca_risk=known_only",
+   "strategy": "fable_swing_stage2_walkforward",
+   "select_by": "sharpe",
+   "n_folds": 15,
+   "cost_model": "groww",
+   "slippage_bps": 5.0,
+   "canonical_evidence_id": "11116578df0333d78fc66f71926f410fb7ea9eb1b9bb146abccb71794214c6ae",
+   "research_label": "fold-causal, research-selected walk-forward estimate",
+   "data_posture": "canonical",
+   "publication_status": "finalized_v2",
+   "research_posture_explicit": true,
+   "quote_eligible": true,
+   "stale_research_claim_suppressed": false,
+   "cagr_pct": 3.7411,
+   "sharpe": 0.3341,
+   "max_drawdown_pct": -41.2737,
+   "calmar": 0.0906,
+   "sortino": 0.4416,
+   "max_drawdown_convention": "non-positive (as published)",
+   "cagr_convention": "365.25-day years (as published)"
+  },
+  {
+   "name": "canonical_g15_weinstein_literal_sma_top750_wf_2012_2026",
+   "path": "backtest/outputs/canonical_g15_weinstein_literal_sma_top750_wf_2012_2026/summary.json",
+   "artifact_contract_version": 2,
+   "run_type": "walkforward",
+   "start": "2012-01-02",
+   "end": "2026-07-24",
+   "universe": "all_market_top750(top500+501_750);turnover_median>=1cr/63d;history>=200bars;identity=entity_id;ca_risk=known_only",
+   "strategy": "fable_swing_stage2_walkforward",
+   "select_by": "sharpe",
+   "n_folds": 15,
+   "cost_model": "groww",
+   "slippage_bps": 5.0,
+   "canonical_evidence_id": "5a2a9826e6f94b6c169c65bd2ed76786d3c60cd5dc108eba515c189658561b1d",
+   "research_label": "fold-causal, research-selected walk-forward estimate",
+   "data_posture": "canonical",
+   "publication_status": "finalized_v2",
+   "research_posture_explicit": true,
+   "quote_eligible": true,
+   "stale_research_claim_suppressed": false,
+   "cagr_pct": 2.7481,
+   "sharpe": 0.2572,
+   "max_drawdown_pct": -50.6464,
+   "calmar": 0.0543,
+   "sortino": 0.3374,
+   "max_drawdown_convention": "non-positive (as published)",
+   "cagr_convention": "365.25-day years (as published)"
+  },
+  {
+   "name": "dropin_calm_fresh_top1000_wf_g15_clean_2012_2026",
+   "path": "backtest/outputs/dropin_calm_fresh_top1000_wf_g15_clean_2012_2026/summary.json",
+   "artifact_contract_version": 2,
+   "run_type": "walkforward",
+   "start": "2012-01-02",
+   "end": "2026-07-24",
+   "universe": "all_market_top1000(top500+501_750+751_1000);turnover_median>=1cr/63d;history>=260bars;identity=entity_id;ca_risk=known_only",
+   "strategy": "calm_fresh_walkforward",
+   "select_by": "sharpe",
+   "n_folds": 15,
+   "cost_model": "groww",
+   "slippage_bps": 5.0,
+   "canonical_evidence_id": "9bc1c927590967c454b21fcba6220961e91a4fbed113f547ffe87af01b163c21",
+   "research_label": "fold-causal, research-selected walk-forward estimate",
+   "data_posture": "canonical",
+   "publication_status": "finalized_v2",
+   "research_posture_explicit": true,
+   "quote_eligible": true,
+   "stale_research_claim_suppressed": false,
+   "cagr_pct": 26.5055,
+   "sharpe": 1.1196,
+   "max_drawdown_pct": -42.6612,
+   "calmar": 0.6213,
+   "sortino": 1.5321,
+   "max_drawdown_convention": "non-positive (as published)",
+   "cagr_convention": "365.25-day years (as published)"
+  },
+  {
+   "name": "dropin_calm_fresh_top500_wf_g15_clean_2012_2026",
+   "path": "backtest/outputs/dropin_calm_fresh_top500_wf_g15_clean_2012_2026/summary.json",
+   "artifact_contract_version": 2,
+   "run_type": "walkforward",
+   "start": "2012-01-02",
+   "end": "2026-07-24",
+   "universe": "all_market_top500(top500);turnover_median>=1cr/63d;history>=260bars;identity=entity_id;ca_risk=known_only",
+   "strategy": "calm_fresh_walkforward",
+   "select_by": "sharpe",
+   "n_folds": 15,
+   "cost_model": "groww",
+   "slippage_bps": 5.0,
+   "canonical_evidence_id": "cd1250af82b587454ca0d208fdd6fd3bbfff6fd4e4721ac2e7e59dadc4222538",
+   "research_label": "fold-causal, research-selected walk-forward estimate",
+   "data_posture": "canonical",
+   "publication_status": "finalized_v2",
+   "research_posture_explicit": true,
+   "quote_eligible": true,
+   "stale_research_claim_suppressed": false,
+   "cagr_pct": 24.8989,
+   "sharpe": 1.0981,
+   "max_drawdown_pct": -40.0292,
+   "calmar": 0.622,
+   "sortino": 1.516,
+   "max_drawdown_convention": "non-positive (as published)",
+   "cagr_convention": "365.25-day years (as published)"
+  },
+  {
+   "name": "dropin_calm_fresh_top750_wf_g15_clean_2012_2026",
+   "path": "backtest/outputs/dropin_calm_fresh_top750_wf_g15_clean_2012_2026/summary.json",
+   "artifact_contract_version": 2,
+   "run_type": "walkforward",
+   "start": "2012-01-02",
+   "end": "2026-07-24",
+   "universe": "all_market_top750(top500+501_750);turnover_median>=1cr/63d;history>=260bars;identity=entity_id;ca_risk=known_only",
+   "strategy": "calm_fresh_walkforward",
+   "select_by": "sharpe",
+   "n_folds": 15,
+   "cost_model": "groww",
+   "slippage_bps": 5.0,
+   "canonical_evidence_id": "890e09b6566b0c974d6cca9c1c92c3de6a52e11b721cc98d516ca102ed9a4c72",
+   "research_label": "fold-causal, research-selected walk-forward estimate",
+   "data_posture": "canonical",
+   "publication_status": "finalized_v2",
+   "research_posture_explicit": true,
+   "quote_eligible": true,
+   "stale_research_claim_suppressed": false,
+   "cagr_pct": 23.8714,
+   "sharpe": 1.0395,
+   "max_drawdown_pct": -44.0993,
+   "calmar": 0.5413,
+   "sortino": 1.4169,
+   "max_drawdown_convention": "non-positive (as published)",
+   "cagr_convention": "365.25-day years (as published)"
+  },
+  {
+   "name": "dropin_cpd_lite_top1000_wf_g15_clean_2012_2026",
+   "path": "backtest/outputs/dropin_cpd_lite_top1000_wf_g15_clean_2012_2026/summary.json",
+   "artifact_contract_version": 2,
+   "run_type": "walkforward",
+   "start": "2012-01-02",
+   "end": "2026-07-24",
+   "universe": "all_market_top1000(top500+501_750+751_1000);turnover_median>=1cr/63d;history>=280bars;identity=entity_id;ca_risk=known_only",
+   "strategy": "cpd_lite_walkforward",
+   "select_by": "sharpe",
+   "n_folds": 15,
+   "cost_model": "groww",
+   "slippage_bps": 5.0,
+   "canonical_evidence_id": "265e621458e2bb02282925ad7494044d6f0cff396fcbca98e2414fb794c04507",
+   "research_label": "fold-causal, research-selected walk-forward estimate",
+   "data_posture": "canonical",
+   "publication_status": "finalized_v2",
+   "research_posture_explicit": true,
+   "quote_eligible": true,
+   "stale_research_claim_suppressed": false,
+   "cagr_pct": 21.1282,
+   "sharpe": 0.9048,
+   "max_drawdown_pct": -58.3545,
+   "calmar": 0.3621,
+   "sortino": 1.2108,
+   "max_drawdown_convention": "non-positive (as published)",
+   "cagr_convention": "365.25-day years (as published)"
+  },
+  {
+   "name": "dropin_cpd_lite_top500_wf_g15_clean_2012_2026",
+   "path": "backtest/outputs/dropin_cpd_lite_top500_wf_g15_clean_2012_2026/summary.json",
+   "artifact_contract_version": 2,
+   "run_type": "walkforward",
+   "start": "2012-01-02",
+   "end": "2026-07-24",
+   "universe": "all_market_top500(top500);turnover_median>=1cr/63d;history>=280bars;identity=entity_id;ca_risk=known_only",
+   "strategy": "cpd_lite_walkforward",
+   "select_by": "sharpe",
+   "n_folds": 15,
+   "cost_model": "groww",
+   "slippage_bps": 5.0,
+   "canonical_evidence_id": "1721d67a01b09750efe8a86856fcd023078281e5c13625edd0c62d6dee3ef787",
+   "research_label": "fold-causal, research-selected walk-forward estimate",
+   "data_posture": "canonical",
+   "publication_status": "finalized_v2",
+   "research_posture_explicit": true,
+   "quote_eligible": true,
+   "stale_research_claim_suppressed": false,
+   "cagr_pct": 21.6287,
+   "sharpe": 0.9186,
+   "max_drawdown_pct": -56.6133,
+   "calmar": 0.382,
+   "sortino": 1.2319,
+   "max_drawdown_convention": "non-positive (as published)",
+   "cagr_convention": "365.25-day years (as published)"
+  },
+  {
+   "name": "dropin_cpd_lite_top750_wf_g15_clean_2012_2026",
+   "path": "backtest/outputs/dropin_cpd_lite_top750_wf_g15_clean_2012_2026/summary.json",
+   "artifact_contract_version": 2,
+   "run_type": "walkforward",
+   "start": "2012-01-02",
+   "end": "2026-07-24",
+   "universe": "all_market_top750(top500+501_750);turnover_median>=1cr/63d;history>=280bars;identity=entity_id;ca_risk=known_only",
+   "strategy": "cpd_lite_walkforward",
+   "select_by": "sharpe",
+   "n_folds": 15,
+   "cost_model": "groww",
+   "slippage_bps": 5.0,
+   "canonical_evidence_id": "ca5ed19ea3085596fd6c3631279eefc3874fde48d62bb4959c56752a4bd06fed",
+   "research_label": "fold-causal, research-selected walk-forward estimate",
+   "data_posture": "canonical",
+   "publication_status": "finalized_v2",
+   "research_posture_explicit": true,
+   "quote_eligible": true,
+   "stale_research_claim_suppressed": false,
+   "cagr_pct": 20.6871,
+   "sharpe": 0.88,
+   "max_drawdown_pct": -58.0905,
+   "calmar": 0.3561,
+   "sortino": 1.1776,
+   "max_drawdown_convention": "non-positive (as published)",
+   "cagr_convention": "365.25-day years (as published)"
+  },
+  {
+   "name": "dropin_csmom_volscaled_top1000_wf_g15_clean_2012_2026",
+   "path": "backtest/outputs/dropin_csmom_volscaled_top1000_wf_g15_clean_2012_2026/summary.json",
+   "artifact_contract_version": 2,
+   "run_type": "walkforward",
+   "start": "2012-01-02",
+   "end": "2026-07-24",
+   "universe": "all_market_top1000(top500+501_750+751_1000);turnover_median>=1cr/63d;history>=280bars;identity=entity_id;ca_risk=known_only",
+   "strategy": "csmom_volscaled_walkforward",
+   "select_by": "sharpe",
+   "n_folds": 15,
+   "cost_model": "groww",
+   "slippage_bps": 5.0,
+   "canonical_evidence_id": "43c15084b66507af7591bf53bff162dfb603434bfd65fdc21bb885d693c30969",
+   "research_label": "fold-causal, research-selected walk-forward estimate",
+   "data_posture": "canonical",
+   "publication_status": "finalized_v2",
+   "research_posture_explicit": true,
+   "quote_eligible": true,
+   "stale_research_claim_suppressed": false,
+   "cagr_pct": 19.847,
+   "sharpe": 0.8778,
+   "max_drawdown_pct": -64.1761,
+   "calmar": 0.3093,
+   "sortino": 1.1573,
+   "max_drawdown_convention": "non-positive (as published)",
+   "cagr_convention": "365.25-day years (as published)"
+  },
+  {
+   "name": "dropin_csmom_volscaled_top500_wf_g15_clean_2012_2026",
+   "path": "backtest/outputs/dropin_csmom_volscaled_top500_wf_g15_clean_2012_2026/summary.json",
+   "artifact_contract_version": 2,
+   "run_type": "walkforward",
+   "start": "2012-01-02",
+   "end": "2026-07-24",
+   "universe": "all_market_top500(top500);turnover_median>=1cr/63d;history>=280bars;identity=entity_id;ca_risk=known_only",
+   "strategy": "csmom_volscaled_walkforward",
+   "select_by": "sharpe",
+   "n_folds": 15,
+   "cost_model": "groww",
+   "slippage_bps": 5.0,
+   "canonical_evidence_id": "8d0c53e0155466424e182958c68806a9376be0af6188f720f9fdcc4d54291bee",
+   "research_label": "fold-causal, research-selected walk-forward estimate",
+   "data_posture": "canonical",
+   "publication_status": "finalized_v2",
+   "research_posture_explicit": true,
+   "quote_eligible": true,
+   "stale_research_claim_suppressed": false,
+   "cagr_pct": 20.1807,
+   "sharpe": 0.883,
+   "max_drawdown_pct": -58.3072,
+   "calmar": 0.3461,
+   "sortino": 1.1816,
+   "max_drawdown_convention": "non-positive (as published)",
+   "cagr_convention": "365.25-day years (as published)"
+  },
+  {
+   "name": "dropin_csmom_volscaled_top750_wf_g15_clean_2012_2026",
+   "path": "backtest/outputs/dropin_csmom_volscaled_top750_wf_g15_clean_2012_2026/summary.json",
+   "artifact_contract_version": 2,
+   "run_type": "walkforward",
+   "start": "2012-01-02",
+   "end": "2026-07-24",
+   "universe": "all_market_top750(top500+501_750);turnover_median>=1cr/63d;history>=280bars;identity=entity_id;ca_risk=known_only",
+   "strategy": "csmom_volscaled_walkforward",
+   "select_by": "sharpe",
+   "n_folds": 15,
+   "cost_model": "groww",
+   "slippage_bps": 5.0,
+   "canonical_evidence_id": "cced984c9909b0b950590ba42784b724bec9813639b44d12ef938da6b5ecf029",
+   "research_label": "fold-causal, research-selected walk-forward estimate",
+   "data_posture": "canonical",
+   "publication_status": "finalized_v2",
+   "research_posture_explicit": true,
+   "quote_eligible": true,
+   "stale_research_claim_suppressed": false,
+   "cagr_pct": 20.1159,
+   "sharpe": 0.8806,
+   "max_drawdown_pct": -64.0522,
+   "calmar": 0.3141,
+   "sortino": 1.163,
+   "max_drawdown_convention": "non-positive (as published)",
+   "cagr_convention": "365.25-day years (as published)"
+  },
+  {
+   "name": "dropin_mom_lowvol_top1000_wf_g15_clean_2012_2026",
+   "path": "backtest/outputs/dropin_mom_lowvol_top1000_wf_g15_clean_2012_2026/summary.json",
+   "artifact_contract_version": 2,
+   "run_type": "walkforward",
+   "start": "2012-01-02",
+   "end": "2026-07-24",
+   "universe": "all_market_top1000(top500+501_750+751_1000);turnover_median>=1cr/63d;history>=280bars;identity=entity_id;ca_risk=known_only",
+   "strategy": "mom_lowvol_walkforward",
+   "select_by": "sharpe",
+   "n_folds": 15,
+   "cost_model": "groww",
+   "slippage_bps": 5.0,
+   "canonical_evidence_id": "dae97114a013285b8e0c9faf7f1779e5f05e56a22b328e7caac4c21e7364918e",
+   "research_label": "fold-causal, research-selected walk-forward estimate",
+   "data_posture": "canonical",
+   "publication_status": "finalized_v2",
+   "research_posture_explicit": true,
+   "quote_eligible": true,
+   "stale_research_claim_suppressed": false,
+   "cagr_pct": 22.2557,
+   "sharpe": 1.2566,
+   "max_drawdown_pct": -39.5377,
+   "calmar": 0.5629,
+   "sortino": 1.6928,
+   "max_drawdown_convention": "non-positive (as published)",
+   "cagr_convention": "365.25-day years (as published)"
+  },
+  {
+   "name": "dropin_mom_lowvol_top500_wf_g15_clean_2012_2026",
+   "path": "backtest/outputs/dropin_mom_lowvol_top500_wf_g15_clean_2012_2026/summary.json",
+   "artifact_contract_version": 2,
+   "run_type": "walkforward",
+   "start": "2012-01-02",
+   "end": "2026-07-24",
+   "universe": "all_market_top500(top500);turnover_median>=1cr/63d;history>=280bars;identity=entity_id;ca_risk=known_only",
+   "strategy": "mom_lowvol_walkforward",
+   "select_by": "sharpe",
+   "n_folds": 15,
+   "cost_model": "groww",
+   "slippage_bps": 5.0,
+   "canonical_evidence_id": "2cb204c69859e6bd9e91d46c54d2e4b4a1c67846450f9860c33cdb731052eefc",
+   "research_label": "fold-causal, research-selected walk-forward estimate",
+   "data_posture": "canonical",
+   "publication_status": "finalized_v2",
+   "research_posture_explicit": true,
+   "quote_eligible": true,
+   "stale_research_claim_suppressed": false,
+   "cagr_pct": 20.9588,
+   "sharpe": 1.1747,
+   "max_drawdown_pct": -40.2107,
+   "calmar": 0.5212,
+   "sortino": 1.5812,
+   "max_drawdown_convention": "non-positive (as published)",
+   "cagr_convention": "365.25-day years (as published)"
+  },
+  {
+   "name": "dropin_mom_lowvol_top750_wf_g15_clean_2012_2026",
+   "path": "backtest/outputs/dropin_mom_lowvol_top750_wf_g15_clean_2012_2026/summary.json",
+   "artifact_contract_version": 2,
+   "run_type": "walkforward",
+   "start": "2012-01-02",
+   "end": "2026-07-24",
+   "universe": "all_market_top750(top500+501_750);turnover_median>=1cr/63d;history>=280bars;identity=entity_id;ca_risk=known_only",
+   "strategy": "mom_lowvol_walkforward",
+   "select_by": "sharpe",
+   "n_folds": 15,
+   "cost_model": "groww",
+   "slippage_bps": 5.0,
+   "canonical_evidence_id": "877219d40adb2f1892b0ee437945577c5cac7a0652b373fbef87eee8647c97ac",
+   "research_label": "fold-causal, research-selected walk-forward estimate",
+   "data_posture": "canonical",
+   "publication_status": "finalized_v2",
+   "research_posture_explicit": true,
+   "quote_eligible": true,
+   "stale_research_claim_suppressed": false,
+   "cagr_pct": 21.595,
+   "sharpe": 1.2335,
+   "max_drawdown_pct": -39.5469,
+   "calmar": 0.5461,
+   "sortino": 1.6608,
+   "max_drawdown_convention": "non-positive (as published)",
+   "cagr_convention": "365.25-day years (as published)"
+  }
+ ],
+ "legacy_runs": [],
+ "aggregate_sources": [
+  {
+   "name": "canonical_g16_champion_nested_parallel_top500_wf_2012_2026",
+   "path": "backtest/outputs/canonical_g16_champion_nested_parallel_top500_wf_2012_2026/summary.json",
+   "artifact_contract_version": 2,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "artifact_contract_version",
+    "band_median_turnover_cr_by_year",
+    "benchmark",
+    "cagr_pct",
+    "calmar",
+    "capital",
+    "chosen_params_by_fold",
+    "cost_bps",
+    "cost_model",
+    "data_generation_id",
+    "data_generation_legacy",
+    "data_manifest_sha256",
+    "data_posture",
+    "eligible_names_median_by_year",
+    "end",
+    "execution_claim",
+    "exposure_avg",
+    "extra_frame_alignment",
+    "feature_dates_computed",
+    "first_test_start",
+    "full_period_reference",
+    "glitch_filter",
+    "glitch_filter_mode",
+    "gold_symbol",
+    "gold_tradable_from",
+    "grid",
+    "max_drawdown_pct",
+    "mode",
+    "n_complete_folds",
+    "n_folds",
+    "n_glitch_dropped",
+    "n_glitch_quarantined",
+    "n_joint_combos",
+    "n_partial_folds",
+    "n_trades",
+    "oos_complete_fold_hit_rate_pct",
+    "oos_execution",
+    "oos_fold_hit_rate_pct",
+    "oos_fold_returns_pct",
+    "oos_normalization",
+    "param_stability",
+    "price_source",
+    "profit_factor",
+    "provenance",
+    "rebalance",
+    "research_label",
+    "research_protocol",
+    "run_type",
+    "select_by",
+    "selection_design",
+    "sharpe",
+    "slippage_bps",
+    "sortino",
+    "start",
+    "strategy",
+    "subslice",
+    "test_months",
+    "train_start",
+    "training_simulation_cache",
+    "uncertainty",
+    "universe",
+    "universe_bands",
+    "universe_name",
+    "win_rate_pct"
+   ],
+   "metric_variants": [
+    "subslice"
+   ]
+  },
+  {
+   "name": "era_study_2000_2016",
+   "path": "backtest/outputs/era_study_2000_2016/summary.json",
+   "artifact_contract_version": 1,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "argv",
+    "band_coverage",
+    "band_source",
+    "benchmarks",
+    "benchmarks_missing",
+    "ca_exclusion",
+    "ca_repair_density",
+    "cost_caveat",
+    "generated",
+    "gold",
+    "panel",
+    "price_source",
+    "protocol",
+    "strategies",
+    "study",
+    "universe",
+    "universe_breadth",
+    "universe_name"
+   ],
+   "metric_variants": []
+  },
+  {
+   "name": "era_study_2000_2016_ca21",
+   "path": "backtest/outputs/era_study_2000_2016_ca21/summary.json",
+   "artifact_contract_version": 1,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "argv",
+    "band_coverage",
+    "band_source",
+    "benchmarks",
+    "benchmarks_missing",
+    "ca_exclusion",
+    "cost_caveat",
+    "generated",
+    "gold",
+    "panel",
+    "price_source",
+    "protocol",
+    "strategies",
+    "study",
+    "universe",
+    "universe_breadth",
+    "universe_name"
+   ],
+   "metric_variants": []
+  },
+  {
+   "name": "era_study_2000_2016_resid40",
+   "path": "backtest/outputs/era_study_2000_2016_resid40/summary.json",
+   "artifact_contract_version": 1,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "argv",
+    "band_coverage",
+    "band_source",
+    "benchmarks",
+    "benchmarks_missing",
+    "ca_exclusion",
+    "ca_repair_density",
+    "cost_caveat",
+    "generated",
+    "gold",
+    "panel",
+    "price_source",
+    "protocol",
+    "residual_move_exclusion",
+    "strategies",
+    "study",
+    "universe",
+    "universe_breadth",
+    "universe_name"
+   ],
+   "metric_variants": []
+  },
+  {
+   "name": "era_study_2000_2016_turn025",
+   "path": "backtest/outputs/era_study_2000_2016_turn025/summary.json",
+   "artifact_contract_version": 1,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "argv",
+    "band_coverage",
+    "band_source",
+    "benchmarks",
+    "benchmarks_missing",
+    "ca_exclusion",
+    "cost_caveat",
+    "generated",
+    "gold",
+    "panel",
+    "price_source",
+    "protocol",
+    "strategies",
+    "study",
+    "universe",
+    "universe_breadth",
+    "universe_name"
+   ],
+   "metric_variants": []
+  },
+  {
+   "name": "era_study_dryrun",
+   "path": "backtest/outputs/era_study_dryrun/summary.json",
+   "artifact_contract_version": 1,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "argv",
+    "band_coverage",
+    "band_source",
+    "benchmarks",
+    "benchmarks_missing",
+    "ca_exclusion",
+    "cost_caveat",
+    "generated",
+    "gold",
+    "panel",
+    "price_source",
+    "protocol",
+    "strategies",
+    "study",
+    "universe",
+    "universe_breadth",
+    "universe_name"
+   ],
+   "metric_variants": []
+  },
+  {
+   "name": "era_study_reconcile",
+   "path": "backtest/outputs/era_study_reconcile/summary.json",
+   "artifact_contract_version": 1,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "argv",
+    "band_coverage",
+    "band_source",
+    "benchmarks",
+    "benchmarks_missing",
+    "ca_exclusion",
+    "cost_caveat",
+    "generated",
+    "gold",
+    "panel",
+    "price_source",
+    "protocol",
+    "strategies",
+    "study",
+    "universe",
+    "universe_name"
+   ],
+   "metric_variants": []
+  },
+  {
+   "name": "wf_champ_blend_fixed",
+   "path": "backtest/outputs/wf_champ_blend_fixed/summary.json",
+   "artifact_contract_version": 1,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "end",
+    "equity_sleeve",
+    "etf_tradable_from",
+    "mode",
+    "rows",
+    "start",
+    "strategy"
+   ],
+   "metric_variants": []
+  },
+  {
+   "name": "wf_champ_blend_fixed_rerun3",
+   "path": "backtest/outputs/wf_champ_blend_fixed_rerun3/summary.json",
+   "artifact_contract_version": 1,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "end",
+    "equity_sleeve",
+    "etf_tradable_from",
+    "mode",
+    "rows",
+    "start",
+    "strategy"
+   ],
+   "metric_variants": []
+  },
+  {
+   "name": "wf_champ_buffer_fixed",
+   "path": "backtest/outputs/wf_champ_buffer_fixed/summary.json",
+   "artifact_contract_version": 1,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "end",
+    "equity_sleeve",
+    "invvol_cap_mult",
+    "mode",
+    "rows",
+    "start",
+    "strategy"
+   ],
+   "metric_variants": []
+  },
+  {
+   "name": "wf_champ_buffer_fixed_rerun3",
+   "path": "backtest/outputs/wf_champ_buffer_fixed_rerun3/summary.json",
+   "artifact_contract_version": 1,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "end",
+    "equity_sleeve",
+    "invvol_cap_mult",
+    "mode",
+    "rows",
+    "start",
+    "strategy"
+   ],
+   "metric_variants": []
+  },
+  {
+   "name": "mom_lowvol",
+   "path": "backtest/outputs/wf_cpd_throttle/mom_lowvol/summary.json",
+   "artifact_contract_version": 1,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "baseline_unthrottled",
+    "blind_sessions",
+    "book",
+    "book_params",
+    "capital",
+    "cash_annual",
+    "chosen_params_by_fold",
+    "constant_exposure_control",
+    "cost_bps",
+    "cost_model",
+    "cpd_lookback",
+    "cpd_threshold_window",
+    "distinct_cells_chosen",
+    "end",
+    "episodes",
+    "exposure_avg_blind",
+    "exposure_switches_blind",
+    "first_test_start",
+    "folds_choosing_no_throttle",
+    "forward_spread_on_chosen_state",
+    "grid",
+    "mode",
+    "n_folds",
+    "oos_fold_diff_pp",
+    "oos_fold_hit_rate_pct",
+    "oos_fold_returns_pct",
+    "oos_folds_beating_book",
+    "paired_fold_test_vs_book_pp",
+    "paired_fold_test_vs_constant_pp",
+    "price_source",
+    "raw_gate_for_contrast",
+    "rebalance",
+    "select_by",
+    "slippage_bps",
+    "start",
+    "strategy",
+    "subslice",
+    "switch_cost_bps",
+    "test_months",
+    "throttled",
+    "throttled_sessions_blind",
+    "train_start",
+    "universe",
+    "yearly"
+   ],
+   "metric_variants": [
+    "baseline_unthrottled",
+    "constant_exposure_control",
+    "throttled"
+   ]
+  },
+  {
+   "name": "mom_lowvol_calmar",
+   "path": "backtest/outputs/wf_cpd_throttle/mom_lowvol_calmar/summary.json",
+   "artifact_contract_version": 1,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "baseline_unthrottled",
+    "blind_sessions",
+    "book",
+    "book_params",
+    "capital",
+    "cash_annual",
+    "chosen_params_by_fold",
+    "constant_exposure_control",
+    "cost_bps",
+    "cost_model",
+    "cpd_lookback",
+    "cpd_threshold_window",
+    "distinct_cells_chosen",
+    "end",
+    "episodes",
+    "exposure_avg_blind",
+    "exposure_switches_blind",
+    "first_test_start",
+    "folds_choosing_no_throttle",
+    "forward_spread_on_chosen_state",
+    "grid",
+    "mode",
+    "n_folds",
+    "oos_fold_diff_pp",
+    "oos_fold_hit_rate_pct",
+    "oos_fold_returns_pct",
+    "oos_folds_beating_book",
+    "paired_fold_test_vs_book_pp",
+    "paired_fold_test_vs_constant_pp",
+    "price_source",
+    "raw_gate_for_contrast",
+    "rebalance",
+    "select_by",
+    "slippage_bps",
+    "start",
+    "strategy",
+    "subslice",
+    "switch_cost_bps",
+    "test_months",
+    "throttled",
+    "throttled_sessions_blind",
+    "train_start",
+    "universe",
+    "yearly"
+   ],
+   "metric_variants": [
+    "baseline_unthrottled",
+    "constant_exposure_control",
+    "throttled"
+   ]
+  },
+  {
+   "name": "mom_lowvol_signed",
+   "path": "backtest/outputs/wf_cpd_throttle/mom_lowvol_signed/summary.json",
+   "artifact_contract_version": 1,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "baseline_unthrottled",
+    "blind_sessions",
+    "book",
+    "book_params",
+    "capital",
+    "cash_annual",
+    "chosen_params_by_fold",
+    "constant_exposure_control",
+    "cost_bps",
+    "cost_model",
+    "cpd_lookback",
+    "cpd_threshold_window",
+    "distinct_cells_chosen",
+    "end",
+    "episodes",
+    "exposure_avg_blind",
+    "exposure_switches_blind",
+    "first_test_start",
+    "folds_choosing_no_throttle",
+    "forward_spread_on_chosen_state",
+    "grid",
+    "mode",
+    "n_folds",
+    "oos_fold_diff_pp",
+    "oos_fold_hit_rate_pct",
+    "oos_fold_returns_pct",
+    "oos_folds_beating_book",
+    "paired_fold_test_vs_book_pp",
+    "paired_fold_test_vs_constant_pp",
+    "price_source",
+    "raw_gate_for_contrast",
+    "rebalance",
+    "select_by",
+    "signed_severity",
+    "slippage_bps",
+    "start",
+    "strategy",
+    "subslice",
+    "switch_cost_bps",
+    "test_months",
+    "throttled",
+    "throttled_sessions_blind",
+    "train_start",
+    "universe",
+    "yearly"
+   ],
+   "metric_variants": [
+    "baseline_unthrottled",
+    "constant_exposure_control",
+    "throttled"
+   ]
+  },
+  {
+   "name": "mom_lowvol_signed_calmar",
+   "path": "backtest/outputs/wf_cpd_throttle/mom_lowvol_signed_calmar/summary.json",
+   "artifact_contract_version": 1,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "baseline_unthrottled",
+    "blind_sessions",
+    "book",
+    "book_params",
+    "capital",
+    "cash_annual",
+    "chosen_params_by_fold",
+    "constant_exposure_control",
+    "cost_bps",
+    "cost_model",
+    "cpd_lookback",
+    "cpd_threshold_window",
+    "distinct_cells_chosen",
+    "end",
+    "episodes",
+    "exposure_avg_blind",
+    "exposure_switches_blind",
+    "first_test_start",
+    "folds_choosing_no_throttle",
+    "forward_spread_on_chosen_state",
+    "grid",
+    "mode",
+    "n_folds",
+    "oos_fold_diff_pp",
+    "oos_fold_hit_rate_pct",
+    "oos_fold_returns_pct",
+    "oos_folds_beating_book",
+    "paired_fold_test_vs_book_pp",
+    "paired_fold_test_vs_constant_pp",
+    "price_source",
+    "raw_gate_for_contrast",
+    "rebalance",
+    "select_by",
+    "signed_severity",
+    "slippage_bps",
+    "start",
+    "strategy",
+    "subslice",
+    "switch_cost_bps",
+    "test_months",
+    "throttled",
+    "throttled_sessions_blind",
+    "train_start",
+    "universe",
+    "yearly"
+   ],
+   "metric_variants": [
+    "baseline_unthrottled",
+    "constant_exposure_control",
+    "throttled"
+   ]
+  },
+  {
+   "name": "rotation",
+   "path": "backtest/outputs/wf_cpd_throttle/rotation/summary.json",
+   "artifact_contract_version": 1,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "baseline_unthrottled",
+    "blind_sessions",
+    "book",
+    "book_params",
+    "capital",
+    "cash_annual",
+    "chosen_params_by_fold",
+    "constant_exposure_control",
+    "cost_bps",
+    "cost_model",
+    "cpd_lookback",
+    "cpd_threshold_window",
+    "distinct_cells_chosen",
+    "end",
+    "episodes",
+    "exposure_avg_blind",
+    "exposure_switches_blind",
+    "first_test_start",
+    "folds_choosing_no_throttle",
+    "forward_spread_on_chosen_state",
+    "grid",
+    "mode",
+    "n_folds",
+    "oos_fold_diff_pp",
+    "oos_fold_hit_rate_pct",
+    "oos_fold_returns_pct",
+    "oos_folds_beating_book",
+    "paired_fold_test_vs_book_pp",
+    "paired_fold_test_vs_constant_pp",
+    "price_source",
+    "raw_gate_for_contrast",
+    "rebalance",
+    "select_by",
+    "slippage_bps",
+    "start",
+    "strategy",
+    "subslice",
+    "switch_cost_bps",
+    "test_months",
+    "throttled",
+    "throttled_sessions_blind",
+    "train_start",
+    "universe",
+    "yearly"
+   ],
+   "metric_variants": [
+    "baseline_unthrottled",
+    "constant_exposure_control",
+    "throttled"
+   ]
+  },
+  {
+   "name": "rotation_calmar",
+   "path": "backtest/outputs/wf_cpd_throttle/rotation_calmar/summary.json",
+   "artifact_contract_version": 1,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "baseline_unthrottled",
+    "blind_sessions",
+    "book",
+    "book_params",
+    "capital",
+    "cash_annual",
+    "chosen_params_by_fold",
+    "constant_exposure_control",
+    "cost_bps",
+    "cost_model",
+    "cpd_lookback",
+    "cpd_threshold_window",
+    "distinct_cells_chosen",
+    "end",
+    "episodes",
+    "exposure_avg_blind",
+    "exposure_switches_blind",
+    "first_test_start",
+    "folds_choosing_no_throttle",
+    "forward_spread_on_chosen_state",
+    "grid",
+    "mode",
+    "n_folds",
+    "oos_fold_diff_pp",
+    "oos_fold_hit_rate_pct",
+    "oos_fold_returns_pct",
+    "oos_folds_beating_book",
+    "paired_fold_test_vs_book_pp",
+    "paired_fold_test_vs_constant_pp",
+    "price_source",
+    "raw_gate_for_contrast",
+    "rebalance",
+    "select_by",
+    "slippage_bps",
+    "start",
+    "strategy",
+    "subslice",
+    "switch_cost_bps",
+    "test_months",
+    "throttled",
+    "throttled_sessions_blind",
+    "train_start",
+    "universe",
+    "yearly"
+   ],
+   "metric_variants": [
+    "baseline_unthrottled",
+    "constant_exposure_control",
+    "throttled"
+   ]
+  },
+  {
+   "name": "rotation_signed",
+   "path": "backtest/outputs/wf_cpd_throttle/rotation_signed/summary.json",
+   "artifact_contract_version": 1,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "baseline_unthrottled",
+    "blind_sessions",
+    "book",
+    "book_params",
+    "capital",
+    "cash_annual",
+    "chosen_params_by_fold",
+    "constant_exposure_control",
+    "cost_bps",
+    "cost_model",
+    "cpd_lookback",
+    "cpd_threshold_window",
+    "distinct_cells_chosen",
+    "end",
+    "episodes",
+    "exposure_avg_blind",
+    "exposure_switches_blind",
+    "first_test_start",
+    "folds_choosing_no_throttle",
+    "forward_spread_on_chosen_state",
+    "grid",
+    "mode",
+    "n_folds",
+    "oos_fold_diff_pp",
+    "oos_fold_hit_rate_pct",
+    "oos_fold_returns_pct",
+    "oos_folds_beating_book",
+    "paired_fold_test_vs_book_pp",
+    "paired_fold_test_vs_constant_pp",
+    "price_source",
+    "raw_gate_for_contrast",
+    "rebalance",
+    "select_by",
+    "signed_severity",
+    "slippage_bps",
+    "start",
+    "strategy",
+    "subslice",
+    "switch_cost_bps",
+    "test_months",
+    "throttled",
+    "throttled_sessions_blind",
+    "train_start",
+    "universe",
+    "yearly"
+   ],
+   "metric_variants": [
+    "baseline_unthrottled",
+    "constant_exposure_control",
+    "throttled"
+   ]
+  },
+  {
+   "name": "rotation_signed_calmar",
+   "path": "backtest/outputs/wf_cpd_throttle/rotation_signed_calmar/summary.json",
+   "artifact_contract_version": 1,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "baseline_unthrottled",
+    "blind_sessions",
+    "book",
+    "book_params",
+    "capital",
+    "cash_annual",
+    "chosen_params_by_fold",
+    "constant_exposure_control",
+    "cost_bps",
+    "cost_model",
+    "cpd_lookback",
+    "cpd_threshold_window",
+    "distinct_cells_chosen",
+    "end",
+    "episodes",
+    "exposure_avg_blind",
+    "exposure_switches_blind",
+    "first_test_start",
+    "folds_choosing_no_throttle",
+    "forward_spread_on_chosen_state",
+    "grid",
+    "mode",
+    "n_folds",
+    "oos_fold_diff_pp",
+    "oos_fold_hit_rate_pct",
+    "oos_fold_returns_pct",
+    "oos_folds_beating_book",
+    "paired_fold_test_vs_book_pp",
+    "paired_fold_test_vs_constant_pp",
+    "price_source",
+    "raw_gate_for_contrast",
+    "rebalance",
+    "select_by",
+    "signed_severity",
+    "slippage_bps",
+    "start",
+    "strategy",
+    "subslice",
+    "switch_cost_bps",
+    "test_months",
+    "throttled",
+    "throttled_sessions_blind",
+    "train_start",
+    "universe",
+    "yearly"
+   ],
+   "metric_variants": [
+    "baseline_unthrottled",
+    "constant_exposure_control",
+    "throttled"
+   ]
+  },
+  {
+   "name": "mom_lowvol",
+   "path": "backtest/outputs/wf_cpd_throttle_rerun3/mom_lowvol/summary.json",
+   "artifact_contract_version": 1,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "baseline_unthrottled",
+    "blind_sessions",
+    "book",
+    "book_params",
+    "capital",
+    "cash_annual",
+    "chosen_params_by_fold",
+    "constant_exposure_control",
+    "cost_bps",
+    "cost_model",
+    "cpd_lookback",
+    "cpd_threshold_window",
+    "distinct_cells_chosen",
+    "end",
+    "episodes",
+    "exposure_avg_blind",
+    "exposure_switches_blind",
+    "first_test_start",
+    "folds_choosing_no_throttle",
+    "forward_spread_on_chosen_state",
+    "grid",
+    "mode",
+    "n_folds",
+    "oos_fold_diff_pp",
+    "oos_fold_hit_rate_pct",
+    "oos_fold_returns_pct",
+    "oos_folds_beating_book",
+    "paired_fold_test_vs_book_pp",
+    "paired_fold_test_vs_constant_pp",
+    "price_source",
+    "raw_gate_for_contrast",
+    "rebalance",
+    "select_by",
+    "signed_severity",
+    "slippage_bps",
+    "start",
+    "strategy",
+    "subslice",
+    "switch_cost_bps",
+    "test_months",
+    "throttled",
+    "throttled_sessions_blind",
+    "train_start",
+    "universe",
+    "yearly"
+   ],
+   "metric_variants": [
+    "baseline_unthrottled",
+    "constant_exposure_control",
+    "throttled"
+   ]
+  },
+  {
+   "name": "mom_lowvol_calmar",
+   "path": "backtest/outputs/wf_cpd_throttle_rerun3/mom_lowvol_calmar/summary.json",
+   "artifact_contract_version": 1,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "baseline_unthrottled",
+    "blind_sessions",
+    "book",
+    "book_params",
+    "capital",
+    "cash_annual",
+    "chosen_params_by_fold",
+    "constant_exposure_control",
+    "cost_bps",
+    "cost_model",
+    "cpd_lookback",
+    "cpd_threshold_window",
+    "distinct_cells_chosen",
+    "end",
+    "episodes",
+    "exposure_avg_blind",
+    "exposure_switches_blind",
+    "first_test_start",
+    "folds_choosing_no_throttle",
+    "forward_spread_on_chosen_state",
+    "grid",
+    "mode",
+    "n_folds",
+    "oos_fold_diff_pp",
+    "oos_fold_hit_rate_pct",
+    "oos_fold_returns_pct",
+    "oos_folds_beating_book",
+    "paired_fold_test_vs_book_pp",
+    "paired_fold_test_vs_constant_pp",
+    "price_source",
+    "raw_gate_for_contrast",
+    "rebalance",
+    "select_by",
+    "signed_severity",
+    "slippage_bps",
+    "start",
+    "strategy",
+    "subslice",
+    "switch_cost_bps",
+    "test_months",
+    "throttled",
+    "throttled_sessions_blind",
+    "train_start",
+    "universe",
+    "yearly"
+   ],
+   "metric_variants": [
+    "baseline_unthrottled",
+    "constant_exposure_control",
+    "throttled"
+   ]
+  },
+  {
+   "name": "mom_lowvol_signed",
+   "path": "backtest/outputs/wf_cpd_throttle_rerun3/mom_lowvol_signed/summary.json",
+   "artifact_contract_version": 1,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "baseline_unthrottled",
+    "blind_sessions",
+    "book",
+    "book_params",
+    "capital",
+    "cash_annual",
+    "chosen_params_by_fold",
+    "constant_exposure_control",
+    "cost_bps",
+    "cost_model",
+    "cpd_lookback",
+    "cpd_threshold_window",
+    "distinct_cells_chosen",
+    "end",
+    "episodes",
+    "exposure_avg_blind",
+    "exposure_switches_blind",
+    "first_test_start",
+    "folds_choosing_no_throttle",
+    "forward_spread_on_chosen_state",
+    "grid",
+    "mode",
+    "n_folds",
+    "oos_fold_diff_pp",
+    "oos_fold_hit_rate_pct",
+    "oos_fold_returns_pct",
+    "oos_folds_beating_book",
+    "paired_fold_test_vs_book_pp",
+    "paired_fold_test_vs_constant_pp",
+    "price_source",
+    "raw_gate_for_contrast",
+    "rebalance",
+    "select_by",
+    "signed_severity",
+    "slippage_bps",
+    "start",
+    "strategy",
+    "subslice",
+    "switch_cost_bps",
+    "test_months",
+    "throttled",
+    "throttled_sessions_blind",
+    "train_start",
+    "universe",
+    "yearly"
+   ],
+   "metric_variants": [
+    "baseline_unthrottled",
+    "constant_exposure_control",
+    "throttled"
+   ]
+  },
+  {
+   "name": "mom_lowvol_signed_calmar",
+   "path": "backtest/outputs/wf_cpd_throttle_rerun3/mom_lowvol_signed_calmar/summary.json",
+   "artifact_contract_version": 1,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "baseline_unthrottled",
+    "blind_sessions",
+    "book",
+    "book_params",
+    "capital",
+    "cash_annual",
+    "chosen_params_by_fold",
+    "constant_exposure_control",
+    "cost_bps",
+    "cost_model",
+    "cpd_lookback",
+    "cpd_threshold_window",
+    "distinct_cells_chosen",
+    "end",
+    "episodes",
+    "exposure_avg_blind",
+    "exposure_switches_blind",
+    "first_test_start",
+    "folds_choosing_no_throttle",
+    "forward_spread_on_chosen_state",
+    "grid",
+    "mode",
+    "n_folds",
+    "oos_fold_diff_pp",
+    "oos_fold_hit_rate_pct",
+    "oos_fold_returns_pct",
+    "oos_folds_beating_book",
+    "paired_fold_test_vs_book_pp",
+    "paired_fold_test_vs_constant_pp",
+    "price_source",
+    "raw_gate_for_contrast",
+    "rebalance",
+    "select_by",
+    "signed_severity",
+    "slippage_bps",
+    "start",
+    "strategy",
+    "subslice",
+    "switch_cost_bps",
+    "test_months",
+    "throttled",
+    "throttled_sessions_blind",
+    "train_start",
+    "universe",
+    "yearly"
+   ],
+   "metric_variants": [
+    "baseline_unthrottled",
+    "constant_exposure_control",
+    "throttled"
+   ]
+  },
+  {
+   "name": "rotation",
+   "path": "backtest/outputs/wf_cpd_throttle_rerun3/rotation/summary.json",
+   "artifact_contract_version": 1,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "baseline_unthrottled",
+    "blind_sessions",
+    "book",
+    "book_params",
+    "capital",
+    "cash_annual",
+    "chosen_params_by_fold",
+    "constant_exposure_control",
+    "cost_bps",
+    "cost_model",
+    "cpd_lookback",
+    "cpd_threshold_window",
+    "distinct_cells_chosen",
+    "end",
+    "episodes",
+    "exposure_avg_blind",
+    "exposure_switches_blind",
+    "first_test_start",
+    "folds_choosing_no_throttle",
+    "forward_spread_on_chosen_state",
+    "grid",
+    "mode",
+    "n_folds",
+    "oos_fold_diff_pp",
+    "oos_fold_hit_rate_pct",
+    "oos_fold_returns_pct",
+    "oos_folds_beating_book",
+    "paired_fold_test_vs_book_pp",
+    "paired_fold_test_vs_constant_pp",
+    "price_source",
+    "raw_gate_for_contrast",
+    "rebalance",
+    "select_by",
+    "signed_severity",
+    "slippage_bps",
+    "start",
+    "strategy",
+    "subslice",
+    "switch_cost_bps",
+    "test_months",
+    "throttled",
+    "throttled_sessions_blind",
+    "train_start",
+    "universe",
+    "yearly"
+   ],
+   "metric_variants": [
+    "baseline_unthrottled",
+    "constant_exposure_control",
+    "throttled"
+   ]
+  },
+  {
+   "name": "rotation_calmar",
+   "path": "backtest/outputs/wf_cpd_throttle_rerun3/rotation_calmar/summary.json",
+   "artifact_contract_version": 1,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "baseline_unthrottled",
+    "blind_sessions",
+    "book",
+    "book_params",
+    "capital",
+    "cash_annual",
+    "chosen_params_by_fold",
+    "constant_exposure_control",
+    "cost_bps",
+    "cost_model",
+    "cpd_lookback",
+    "cpd_threshold_window",
+    "distinct_cells_chosen",
+    "end",
+    "episodes",
+    "exposure_avg_blind",
+    "exposure_switches_blind",
+    "first_test_start",
+    "folds_choosing_no_throttle",
+    "forward_spread_on_chosen_state",
+    "grid",
+    "mode",
+    "n_folds",
+    "oos_fold_diff_pp",
+    "oos_fold_hit_rate_pct",
+    "oos_fold_returns_pct",
+    "oos_folds_beating_book",
+    "paired_fold_test_vs_book_pp",
+    "paired_fold_test_vs_constant_pp",
+    "price_source",
+    "raw_gate_for_contrast",
+    "rebalance",
+    "select_by",
+    "signed_severity",
+    "slippage_bps",
+    "start",
+    "strategy",
+    "subslice",
+    "switch_cost_bps",
+    "test_months",
+    "throttled",
+    "throttled_sessions_blind",
+    "train_start",
+    "universe",
+    "yearly"
+   ],
+   "metric_variants": [
+    "baseline_unthrottled",
+    "constant_exposure_control",
+    "throttled"
+   ]
+  },
+  {
+   "name": "rotation_signed",
+   "path": "backtest/outputs/wf_cpd_throttle_rerun3/rotation_signed/summary.json",
+   "artifact_contract_version": 1,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "baseline_unthrottled",
+    "blind_sessions",
+    "book",
+    "book_params",
+    "capital",
+    "cash_annual",
+    "chosen_params_by_fold",
+    "constant_exposure_control",
+    "cost_bps",
+    "cost_model",
+    "cpd_lookback",
+    "cpd_threshold_window",
+    "distinct_cells_chosen",
+    "end",
+    "episodes",
+    "exposure_avg_blind",
+    "exposure_switches_blind",
+    "first_test_start",
+    "folds_choosing_no_throttle",
+    "forward_spread_on_chosen_state",
+    "grid",
+    "mode",
+    "n_folds",
+    "oos_fold_diff_pp",
+    "oos_fold_hit_rate_pct",
+    "oos_fold_returns_pct",
+    "oos_folds_beating_book",
+    "paired_fold_test_vs_book_pp",
+    "paired_fold_test_vs_constant_pp",
+    "price_source",
+    "raw_gate_for_contrast",
+    "rebalance",
+    "select_by",
+    "signed_severity",
+    "slippage_bps",
+    "start",
+    "strategy",
+    "subslice",
+    "switch_cost_bps",
+    "test_months",
+    "throttled",
+    "throttled_sessions_blind",
+    "train_start",
+    "universe",
+    "yearly"
+   ],
+   "metric_variants": [
+    "baseline_unthrottled",
+    "constant_exposure_control",
+    "throttled"
+   ]
+  },
+  {
+   "name": "rotation_signed_calmar",
+   "path": "backtest/outputs/wf_cpd_throttle_rerun3/rotation_signed_calmar/summary.json",
+   "artifact_contract_version": 1,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "baseline_unthrottled",
+    "blind_sessions",
+    "book",
+    "book_params",
+    "capital",
+    "cash_annual",
+    "chosen_params_by_fold",
+    "constant_exposure_control",
+    "cost_bps",
+    "cost_model",
+    "cpd_lookback",
+    "cpd_threshold_window",
+    "distinct_cells_chosen",
+    "end",
+    "episodes",
+    "exposure_avg_blind",
+    "exposure_switches_blind",
+    "first_test_start",
+    "folds_choosing_no_throttle",
+    "forward_spread_on_chosen_state",
+    "grid",
+    "mode",
+    "n_folds",
+    "oos_fold_diff_pp",
+    "oos_fold_hit_rate_pct",
+    "oos_fold_returns_pct",
+    "oos_folds_beating_book",
+    "paired_fold_test_vs_book_pp",
+    "paired_fold_test_vs_constant_pp",
+    "price_source",
+    "raw_gate_for_contrast",
+    "rebalance",
+    "select_by",
+    "signed_severity",
+    "slippage_bps",
+    "start",
+    "strategy",
+    "subslice",
+    "switch_cost_bps",
+    "test_months",
+    "throttled",
+    "throttled_sessions_blind",
+    "train_start",
+    "universe",
+    "yearly"
+   ],
+   "metric_variants": [
+    "baseline_unthrottled",
+    "constant_exposure_control",
+    "throttled"
+   ]
+  },
+  {
+   "name": "wf_leap_voltarget",
+   "path": "backtest/outputs/wf_leap_voltarget/summary.json",
+   "artifact_contract_version": 1,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "baseline_L1",
+    "crash_anatomy",
+    "delever_only_12_daily",
+    "delever_only_12_monthly",
+    "delever_only_15_daily",
+    "delever_only_15_monthly",
+    "delever_only_18_daily",
+    "delever_only_18_monthly",
+    "delever_only_22_daily",
+    "delever_only_22_monthly",
+    "fixed_12_futures_daily",
+    "fixed_12_futures_monthly",
+    "fixed_15_futures_daily",
+    "fixed_15_futures_monthly",
+    "fixed_18_futures_daily",
+    "fixed_18_futures_monthly",
+    "fixed_22_futures_daily",
+    "fixed_22_futures_monthly",
+    "rupees_from_10L_blind",
+    "wf_futures_daily",
+    "wf_futures_daily_cagrcap",
+    "wf_futures_monthly",
+    "wf_futures_monthly_cagrcap",
+    "wf_futures_monthly_nifty_overlay",
+    "wf_futures_monthly_wide_cagr_capped",
+    "wf_futures_monthly_wide_calmar",
+    "wf_mtf_daily",
+    "wf_mtf_daily_cagrcap",
+    "wf_mtf_monthly",
+    "wf_mtf_monthly_cagrcap"
+   ],
+   "metric_variants": [
+    "baseline_L1",
+    "delever_only_12_daily",
+    "delever_only_12_monthly",
+    "delever_only_15_daily",
+    "delever_only_15_monthly",
+    "delever_only_18_daily",
+    "delever_only_18_monthly",
+    "delever_only_22_daily",
+    "delever_only_22_monthly",
+    "fixed_12_futures_daily",
+    "fixed_12_futures_monthly",
+    "fixed_15_futures_daily",
+    "fixed_15_futures_monthly",
+    "fixed_18_futures_daily",
+    "fixed_18_futures_monthly",
+    "fixed_22_futures_daily",
+    "fixed_22_futures_monthly",
+    "wf_futures_daily",
+    "wf_futures_daily_cagrcap",
+    "wf_futures_monthly",
+    "wf_futures_monthly_cagrcap",
+    "wf_futures_monthly_nifty_overlay",
+    "wf_futures_monthly_wide_cagr_capped",
+    "wf_futures_monthly_wide_calmar",
+    "wf_mtf_daily",
+    "wf_mtf_daily_cagrcap",
+    "wf_mtf_monthly",
+    "wf_mtf_monthly_cagrcap"
+   ]
+  },
+  {
+   "name": "wf_ml_anchored_residual_top1000_g14",
+   "path": "backtest/outputs/wf_ml_anchored_residual_top1000_g14/summary.json",
+   "artifact_contract_version": 2,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "artifact_contract_version",
+    "beats_static_after_costs",
+    "cagr_pct",
+    "code_sha256",
+    "data_sha256",
+    "end",
+    "max_drawdown_pct",
+    "mode",
+    "primary_model",
+    "research_label",
+    "run_type",
+    "sharpe",
+    "start",
+    "static_control",
+    "strategy",
+    "universe"
+   ],
+   "metric_variants": [
+    "static_control"
+   ]
+  },
+  {
+   "name": "wf_ml_anchored_residual_top1000_g15_clean",
+   "path": "backtest/outputs/wf_ml_anchored_residual_top1000_g15_clean/summary.json",
+   "artifact_contract_version": 2,
+   "run_type": "study_aggregate",
+   "top_level_keys": [
+    "artifact_contract_version",
+    "beats_static_after_costs",
+    "cagr_pct",
+    "code_sha256",
+    "data_generation_id",
+    "data_generation_legacy",
+    "data_manifest_sha256",
+    "data_sha256",
+    "end",
+    "max_drawdown_pct",
+    "mode",
+    "primary_model",
+    "research_label",
+    "run_type",
+    "sharpe",
+    "start",
+    "static_control",
+    "strategy",
+    "universe"
+   ],
+   "metric_variants": [
+    "static_control"
+   ]
+  }
+ ],
+ "benchmarks": [
+  {
+   "name": "NIFTY50",
+   "path": "data/indices/NIFTY50.csv",
+   "kind": "benchmark",
+   "start": "2017-01-02",
+   "end": "2026-07-24",
+   "first_available": "1990-07-03",
+   "starts_after_window_opens": false,
+   "duplicate_sessions_dropped": 0,
+   "n_sessions": 2369,
+   "cagr_pct": 11.8105,
+   "sharpe": 0.7779,
+   "max_drawdown_pct": -38.4399,
+   "calmar": 0.3072
+  },
+  {
+   "name": "NIFTY500",
+   "path": "data/indices/NIFTY500.csv",
+   "kind": "benchmark",
+   "start": "2017-01-02",
+   "end": "2026-07-24",
+   "first_available": "1995-01-01",
+   "starts_after_window_opens": false,
+   "duplicate_sessions_dropped": 0,
+   "n_sessions": 2369,
+   "cagr_pct": 13.2089,
+   "sharpe": 0.8578,
+   "max_drawdown_pct": -38.3024,
+   "calmar": 0.3449
+  },
+  {
+   "name": "NIFTY_MIDCAP150",
+   "path": "data/indices/NIFTY_MIDCAP150.csv",
+   "kind": "benchmark",
+   "start": "2017-01-02",
+   "end": "2026-07-24",
+   "first_available": "2005-04-01",
+   "starts_after_window_opens": false,
+   "duplicate_sessions_dropped": 0,
+   "n_sessions": 2368,
+   "cagr_pct": 17.6988,
+   "sharpe": 1.0256,
+   "max_drawdown_pct": -44.2252,
+   "calmar": 0.4002
+  },
+  {
+   "name": "NIFTY_SMALLCAP250",
+   "path": "data/indices/NIFTY_SMALLCAP250.csv",
+   "kind": "benchmark",
+   "start": "2017-01-02",
+   "end": "2026-07-24",
+   "first_available": "2005-04-01",
+   "starts_after_window_opens": false,
+   "duplicate_sessions_dropped": 0,
+   "n_sessions": 2368,
+   "cagr_pct": 14.8966,
+   "sharpe": 0.8318,
+   "max_drawdown_pct": -60.7911,
+   "calmar": 0.245
+  },
+  {
+   "name": "NIFTY500_TRI",
+   "path": "data/pit/pit_nifty500_package/benchmarks/NIFTY500_TRI.csv",
+   "kind": "benchmark",
+   "start": "2017-01-02",
+   "end": "2026-04-24",
+   "first_available": "2010-01-04",
+   "starts_after_window_opens": false,
+   "duplicate_sessions_dropped": 0,
+   "n_sessions": 2307,
+   "cagr_pct": 14.6345,
+   "sharpe": 0.9324,
+   "max_drawdown_pct": -38.1059,
+   "calmar": 0.384
+  },
+  {
+   "name": "NIFTY500_MOM50_TRI",
+   "path": "data/pit/pit_nifty500_package/benchmarks/NIFTY500_MOM50_TRI.csv",
+   "kind": "benchmark",
+   "start": "2017-01-02",
+   "end": "2026-04-24",
+   "first_available": "2010-01-04",
+   "starts_after_window_opens": false,
+   "duplicate_sessions_dropped": 0,
+   "n_sessions": 2307,
+   "cagr_pct": 20.1634,
+   "sharpe": 1.0116,
+   "max_drawdown_pct": -38.0691,
+   "calmar": 0.5297
+  },
+  {
+   "name": "GOLDBEES",
+   "path": "data/overlays/GOLDBEES.csv",
+   "kind": "benchmark",
+   "start": "2017-01-02",
+   "end": "2026-07-24",
+   "first_available": "2007-03-19",
+   "starts_after_window_opens": false,
+   "duplicate_sessions_dropped": 0,
+   "n_sessions": 2369,
+   "cagr_pct": 17.3424,
+   "sharpe": 1.0996,
+   "max_drawdown_pct": -24.4387,
+   "calmar": 0.7096
+  },
+  {
+   "name": "SILVERBEES",
+   "path": "data/overlays/SILVERBEES.csv",
+   "kind": "benchmark",
+   "start": "2022-02-07",
+   "end": "2026-07-24",
+   "first_available": "2022-02-07",
+   "starts_after_window_opens": true,
+   "duplicate_sessions_dropped": 0,
+   "n_sessions": 1106,
+   "cagr_pct": 31.7274,
+   "sharpe": 1.0048,
+   "max_drawdown_pct": -45.0087,
+   "calmar": 0.7049
+  },
+  {
+   "name": "LTGILTBEES",
+   "path": "data/overlays/LTGILTBEES.csv",
+   "kind": "benchmark",
+   "start": "2019-10-31",
+   "end": "2026-07-24",
+   "first_available": "2019-10-31",
+   "starts_after_window_opens": true,
+   "duplicate_sessions_dropped": 0,
+   "n_sessions": 1672,
+   "cagr_pct": 6.0657,
+   "sharpe": 0.5275,
+   "max_drawdown_pct": -22.8021,
+   "calmar": 0.266
+  },
+  {
+   "name": "GILT5YBEES",
+   "path": "data/overlays/GILT5YBEES.csv",
+   "kind": "benchmark",
+   "start": "2021-04-08",
+   "end": "2026-07-24",
+   "first_available": "2021-04-08",
+   "starts_after_window_opens": true,
+   "duplicate_sessions_dropped": 0,
+   "n_sessions": 1309,
+   "cagr_pct": 6.2914,
+   "sharpe": 1.4243,
+   "max_drawdown_pct": -7.7055,
+   "calmar": 0.8165
+  }
+ ],
+ "excluded_sources": [
+  {
+   "name": "A_1y_base",
+   "path": "backtest/outputs/bband_extreme/A_1y_base/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "A_2y_base",
+   "path": "backtest/outputs/bband_extreme/A_2y_base/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "A_5y_base",
+   "path": "backtest/outputs/bband_extreme/A_5y_base/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "A_6m_base",
+   "path": "backtest/outputs/bband_extreme/A_6m_base/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "A_full_base",
+   "path": "backtest/outputs/bband_extreme/A_full_base/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "B_5y_atr_chandelier_1.8",
+   "path": "backtest/outputs/bband_extreme/B_5y_atr_chandelier_1.8/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "B_5y_atr_chandelier_2.5",
+   "path": "backtest/outputs/bband_extreme/B_5y_atr_chandelier_2.5/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "B_5y_base",
+   "path": "backtest/outputs/bband_extreme/B_5y_base/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "B_5y_sd2",
+   "path": "backtest/outputs/bband_extreme/B_5y_sd2/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "B_5y_sd3",
+   "path": "backtest/outputs/bband_extreme/B_5y_sd3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "B_5y_sd4.5",
+   "path": "backtest/outputs/bband_extreme/B_5y_sd4.5/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "B_5y_size_nav",
+   "path": "backtest/outputs/bband_extreme/B_5y_size_nav/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "B_5y_slots15",
+   "path": "backtest/outputs/bband_extreme/B_5y_slots15/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "B_5y_slots40",
+   "path": "backtest/outputs/bband_extreme/B_5y_slots40/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "B_5y_stop15",
+   "path": "backtest/outputs/bband_extreme/B_5y_stop15/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "B_5y_stop30",
+   "path": "backtest/outputs/bband_extreme/B_5y_stop30/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "B_5y_trend21w",
+   "path": "backtest/outputs/bband_extreme/B_5y_trend21w/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "B_5y_trend45w",
+   "path": "backtest/outputs/bband_extreme/B_5y_trend45w/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "B_5y_trend70w",
+   "path": "backtest/outputs/bband_extreme/B_5y_trend70w/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "B_5y_trend_off",
+   "path": "backtest/outputs/bband_extreme/B_5y_trend_off/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "B_5y_trim_quarterly",
+   "path": "backtest/outputs/bband_extreme/B_5y_trim_quarterly/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "C_full_atr_chandelier_2.5",
+   "path": "backtest/outputs/bband_extreme/C_full_atr_chandelier_2.5/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "C_full_base",
+   "path": "backtest/outputs/bband_extreme/C_full_base/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "C_full_sd2",
+   "path": "backtest/outputs/bband_extreme/C_full_sd2/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "C_full_sd3",
+   "path": "backtest/outputs/bband_extreme/C_full_sd3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "C_full_size_nav",
+   "path": "backtest/outputs/bband_extreme/C_full_size_nav/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "C_full_trend45w",
+   "path": "backtest/outputs/bband_extreme/C_full_trend45w/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "C_full_trend70w",
+   "path": "backtest/outputs/bband_extreme/C_full_trend70w/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "C_full_trend_off",
+   "path": "backtest/outputs/bband_extreme/C_full_trend_off/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "C_full_trim_quarterly",
+   "path": "backtest/outputs/bband_extreme/C_full_trim_quarterly/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "blend_momlowvol_gold40",
+   "path": "backtest/outputs/blend_momlowvol_gold40/summary.json",
+   "reason": "missing_summary_keys: missing summary keys: cagr_gross_pct, cost_breakdown, cost_model, slippage_bps, capital, rebalance_mode",
+   "publication_status": "invalid"
+  },
+  {
+   "name": "blend_momlowvol_gold40_rerun3",
+   "path": "backtest/outputs/blend_momlowvol_gold40_rerun3/summary.json",
+   "reason": "missing_summary_keys: missing summary keys: cagr_gross_pct, cost_breakdown, cost_model, slippage_bps, capital, rebalance_mode",
+   "publication_status": "invalid"
+  },
+  {
+   "name": "canonical_g13b_kaufman_adaptive_swing_top500_wf_2000_2026",
+   "path": "backtest/outputs/canonical_g13b_kaufman_adaptive_swing_top500_wf_2000_2026/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "canonical_g13b_multi_timeframe_rs_swing_top500_wf_2000_2026",
+   "path": "backtest/outputs/canonical_g13b_multi_timeframe_rs_swing_top500_wf_2000_2026/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "canonical_g13b_weinstein_stage2_swing_top500_wf_2000_2026",
+   "path": "backtest/outputs/canonical_g13b_weinstein_stage2_swing_top500_wf_2000_2026/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "canonical_g14_kaufman_adaptive_swing_top1000_wf_2012_2026",
+   "path": "backtest/outputs/canonical_g14_kaufman_adaptive_swing_top1000_wf_2012_2026/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "canonical_g14_kaufman_adaptive_swing_top500_wf_2012_2026",
+   "path": "backtest/outputs/canonical_g14_kaufman_adaptive_swing_top500_wf_2012_2026/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "canonical_g14_kaufman_adaptive_swing_top750_wf_2012_2026",
+   "path": "backtest/outputs/canonical_g14_kaufman_adaptive_swing_top750_wf_2012_2026/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "canonical_g14_multi_timeframe_rs_swing_top1000_wf_2012_2026",
+   "path": "backtest/outputs/canonical_g14_multi_timeframe_rs_swing_top1000_wf_2012_2026/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "canonical_g14_multi_timeframe_rs_swing_top500_wf_2012_2026",
+   "path": "backtest/outputs/canonical_g14_multi_timeframe_rs_swing_top500_wf_2012_2026/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "canonical_g14_multi_timeframe_rs_swing_top750_wf_2012_2026",
+   "path": "backtest/outputs/canonical_g14_multi_timeframe_rs_swing_top750_wf_2012_2026/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "canonical_g14_weinstein_stage2_swing_top1000_wf_2012_2026",
+   "path": "backtest/outputs/canonical_g14_weinstein_stage2_swing_top1000_wf_2012_2026/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "canonical_g14_weinstein_stage2_swing_top500_wf_2012_2026",
+   "path": "backtest/outputs/canonical_g14_weinstein_stage2_swing_top500_wf_2012_2026/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "canonical_g14_weinstein_stage2_swing_top750_wf_2012_2026",
+   "path": "backtest/outputs/canonical_g14_weinstein_stage2_swing_top750_wf_2012_2026/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "canonical_g15_weinstein_literal_sma_top500_wf_2012_2026_prefinal_diagnostic",
+   "path": "backtest/outputs/canonical_g15_weinstein_literal_sma_top500_wf_2012_2026_prefinal_diagnostic/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "demo_donchian20_pit",
+   "path": "backtest/outputs/demo_donchian20_pit/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "demo_mom126_top15_pit",
+   "path": "backtest/outputs/demo_mom126_top15_pit/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "dropin_bband_extreme_nifty500",
+   "path": "backtest/outputs/dropin_bband_extreme_nifty500/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "dropin_calm_fresh_top1000_wf_g14_common_2012_2026",
+   "path": "backtest/outputs/dropin_calm_fresh_top1000_wf_g14_common_2012_2026/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "dropin_calm_fresh_top500_wf_g13b_fhfix_top500_2000_2026",
+   "path": "backtest/outputs/dropin_calm_fresh_top500_wf_g13b_fhfix_top500_2000_2026/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "dropin_calm_fresh_top500_wf_g14_common_2012_2026",
+   "path": "backtest/outputs/dropin_calm_fresh_top500_wf_g14_common_2012_2026/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "dropin_calm_fresh_top750_wf_g14_common_2012_2026",
+   "path": "backtest/outputs/dropin_calm_fresh_top750_wf_g14_common_2012_2026/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "dropin_cpd_lite_nifty500_wf",
+   "path": "backtest/outputs/dropin_cpd_lite_nifty500_wf/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "dropin_cpd_lite_top1000_wf",
+   "path": "backtest/outputs/dropin_cpd_lite_top1000_wf/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "dropin_cpd_lite_top1000_wf_g14_common_2012_2026",
+   "path": "backtest/outputs/dropin_cpd_lite_top1000_wf_g14_common_2012_2026/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "dropin_cpd_lite_top500_wf",
+   "path": "backtest/outputs/dropin_cpd_lite_top500_wf/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "dropin_cpd_lite_top500_wf_g13b_fhfix_top500_2000_2026",
+   "path": "backtest/outputs/dropin_cpd_lite_top500_wf_g13b_fhfix_top500_2000_2026/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "dropin_cpd_lite_top500_wf_g14_common_2012_2026",
+   "path": "backtest/outputs/dropin_cpd_lite_top500_wf_g14_common_2012_2026/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "dropin_cpd_lite_top750_wf",
+   "path": "backtest/outputs/dropin_cpd_lite_top750_wf/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "dropin_cpd_lite_top750_wf_g14_common_2012_2026",
+   "path": "backtest/outputs/dropin_cpd_lite_top750_wf_g14_common_2012_2026/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "dropin_csmom_volscaled_nifty500_wf",
+   "path": "backtest/outputs/dropin_csmom_volscaled_nifty500_wf/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "dropin_csmom_volscaled_top1000_wf",
+   "path": "backtest/outputs/dropin_csmom_volscaled_top1000_wf/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "dropin_csmom_volscaled_top1000_wf_g14_common_2012_2026",
+   "path": "backtest/outputs/dropin_csmom_volscaled_top1000_wf_g14_common_2012_2026/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "dropin_csmom_volscaled_top500_wf",
+   "path": "backtest/outputs/dropin_csmom_volscaled_top500_wf/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "dropin_csmom_volscaled_top500_wf_g13b_fhfix_top500_2000_2026",
+   "path": "backtest/outputs/dropin_csmom_volscaled_top500_wf_g13b_fhfix_top500_2000_2026/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "dropin_csmom_volscaled_top500_wf_g14_common_2012_2026",
+   "path": "backtest/outputs/dropin_csmom_volscaled_top500_wf_g14_common_2012_2026/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "dropin_csmom_volscaled_top750_wf",
+   "path": "backtest/outputs/dropin_csmom_volscaled_top750_wf/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "dropin_csmom_volscaled_top750_wf_g14_common_2012_2026",
+   "path": "backtest/outputs/dropin_csmom_volscaled_top750_wf_g14_common_2012_2026/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "dropin_donchian_nifty500",
+   "path": "backtest/outputs/dropin_donchian_nifty500/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "dropin_donchian_nifty500_wf",
+   "path": "backtest/outputs/dropin_donchian_nifty500_wf/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "dropin_mom_lowvol_nifty500",
+   "path": "backtest/outputs/dropin_mom_lowvol_nifty500/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "dropin_mom_lowvol_nifty500_wf",
+   "path": "backtest/outputs/dropin_mom_lowvol_nifty500_wf/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "dropin_mom_lowvol_top1000",
+   "path": "backtest/outputs/dropin_mom_lowvol_top1000/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "dropin_mom_lowvol_top1000_wf",
+   "path": "backtest/outputs/dropin_mom_lowvol_top1000_wf/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "dropin_mom_lowvol_top1000_wf_g14_common_2012_2026",
+   "path": "backtest/outputs/dropin_mom_lowvol_top1000_wf_g14_common_2012_2026/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "dropin_mom_lowvol_top500",
+   "path": "backtest/outputs/dropin_mom_lowvol_top500/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "dropin_mom_lowvol_top500_wf",
+   "path": "backtest/outputs/dropin_mom_lowvol_top500_wf/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "dropin_mom_lowvol_top500_wf_g13b_fhfix_top500_2000_2026",
+   "path": "backtest/outputs/dropin_mom_lowvol_top500_wf_g13b_fhfix_top500_2000_2026/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "dropin_mom_lowvol_top500_wf_g14_common_2012_2026",
+   "path": "backtest/outputs/dropin_mom_lowvol_top500_wf_g14_common_2012_2026/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "dropin_mom_lowvol_top750",
+   "path": "backtest/outputs/dropin_mom_lowvol_top750/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "dropin_mom_lowvol_top750_wf",
+   "path": "backtest/outputs/dropin_mom_lowvol_top750_wf/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "dropin_mom_lowvol_top750_wf_g14_common_2012_2026",
+   "path": "backtest/outputs/dropin_mom_lowvol_top750_wf_g14_common_2012_2026/summary.json",
+   "reason": "summary data generation is stale or mixed: 20260810T062449.687895Z-c32ea3375bf1/6cbcd33f0577616d62cf928804b6f08ace987f463b0d6267e77e85ced1848b70 != 20260812T115652.406683Z-cc4c723088b1/20fad9f7322a63a7fa3dda212eb2486ba2e22282546b22d632f4bd8aecb236cf",
+   "publication_status": "stale_or_unattested_v2"
+  },
+  {
+   "name": "dropin_momentum_pit_nifty500",
+   "path": "backtest/outputs/dropin_momentum_pit_nifty500/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "dropin_rotate3_nifty500",
+   "path": "backtest/outputs/dropin_rotate3_nifty500/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "dropin_rotate3_nifty500_wf",
+   "path": "backtest/outputs/dropin_rotate3_nifty500_wf/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "dropin_sector_rrg_nifty500",
+   "path": "backtest/outputs/dropin_sector_rrg_nifty500/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "hitpicks_v6_full",
+   "path": "backtest/outputs/hitpicks_v6_full/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "gold_regression",
+   "path": "backtest/outputs/leap_verify/gold_regression/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "momentum",
+   "path": "backtest/outputs/leap_verify/momentum/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "momentum_skipmom",
+   "path": "backtest/outputs/leap_verify/momentum_skipmom/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "rotation",
+   "path": "backtest/outputs/leap_verify/rotation/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "momentum",
+   "path": "backtest/outputs/leap_verify_rerun3/momentum/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "rotation",
+   "path": "backtest/outputs/leap_verify_rerun3/rotation/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "rotate3_conviction_full",
+   "path": "backtest/outputs/rotate3_conviction_full/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "smoke_hitpicks",
+   "path": "backtest/outputs/smoke_hitpicks/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "smoke_rotate3",
+   "path": "backtest/outputs/smoke_rotate3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_pure_echo_n8",
+   "path": "backtest/outputs/wf_alpha_echo/fixed_pure_echo_n8/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_alpha_echo",
+   "path": "backtest/outputs/wf_alpha_echo/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "diagnostic_discrete",
+   "path": "backtest/outputs/wf_alpha_fip/diagnostic_discrete/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_alpha_fip",
+   "path": "backtest/outputs/wf_alpha_fip/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_alpha_lowvol_am500",
+   "path": "backtest/outputs/wf_alpha_lowvol_am500/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_alpha_lowvol_am750",
+   "path": "backtest/outputs/wf_alpha_lowvol_am750/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_n8_median",
+   "path": "backtest/outputs/wf_alpha_lowvol_control/fixed_n8_median/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_alpha_lowvol_control",
+   "path": "backtest/outputs/wf_alpha_lowvol_control/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_uncapped_n8",
+   "path": "backtest/outputs/wf_alpha_lowvol_volscaled/fixed_uncapped_n8/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_alpha_lowvol_volscaled",
+   "path": "backtest/outputs/wf_alpha_lowvol_volscaled/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_alpha_residual_mom",
+   "path": "backtest/outputs/wf_alpha_residual_mom/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_alpha_tom",
+   "path": "backtest/outputs/wf_alpha_tom/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "ablation_n10_strict",
+   "path": "backtest/outputs/wf_calm_fresh/ablation_n10_strict/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_calm_fresh",
+   "path": "backtest/outputs/wf_calm_fresh/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "ablation_n10_strict",
+   "path": "backtest/outputs/wf_calm_fresh_rerun3/ablation_n10_strict/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_calm_fresh_rerun3",
+   "path": "backtest/outputs/wf_calm_fresh_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_calm_fresh_top1000",
+   "path": "backtest/outputs/wf_calm_fresh_top1000/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_calm_fresh_top500",
+   "path": "backtest/outputs/wf_calm_fresh_top500/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_calm_fresh_top500_rerun3",
+   "path": "backtest/outputs/wf_calm_fresh_top500_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_calm_fresh_top750",
+   "path": "backtest/outputs/wf_calm_fresh_top750/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_calm_fresh_top750_rerun3",
+   "path": "backtest/outputs/wf_calm_fresh_top750_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_champ_blend",
+   "path": "backtest/outputs/wf_champ_blend/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_champ_blend_goldonly",
+   "path": "backtest/outputs/wf_champ_blend_goldonly/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_champ_blend_goldonly_rerun3",
+   "path": "backtest/outputs/wf_champ_blend_goldonly_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_champ_blend_rerun3",
+   "path": "backtest/outputs/wf_champ_blend_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_champ_buffer",
+   "path": "backtest/outputs/wf_champ_buffer/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_champ_buffer_control",
+   "path": "backtest/outputs/wf_champ_buffer_control/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_champ_buffer_control_rerun3",
+   "path": "backtest/outputs/wf_champ_buffer_control_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_champ_buffer_rerun3",
+   "path": "backtest/outputs/wf_champ_buffer_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_classical_intermediate",
+   "path": "backtest/outputs/wf_classical_intermediate/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_classical_intermediate_rerun3",
+   "path": "backtest/outputs/wf_classical_intermediate_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_classical_macd",
+   "path": "backtest/outputs/wf_classical_macd/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_classical_macd_ext",
+   "path": "backtest/outputs/wf_classical_macd_ext/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_classical_macd_ext_rerun3",
+   "path": "backtest/outputs/wf_classical_macd_ext_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_classical_macd_rerun3",
+   "path": "backtest/outputs/wf_classical_macd_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_classical_tsmom",
+   "path": "backtest/outputs/wf_classical_tsmom/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_classical_tsmom_rerun3",
+   "path": "backtest/outputs/wf_classical_tsmom_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "narrow_pin2",
+   "path": "backtest/outputs/wf_convergence_pin/narrow_pin2/summary.json",
+   "reason": "missing_artifact: engine v2 requires config.json; missing_artifact: engine v2 requires trades.csv; missing_summary_keys: missing summary keys: strategy, mode, start, end, universe, cost_bps, n_trades, win_rate_pct, profit_factor, exposure_avg, cagr_gross_pct, total_cost_pct, cost_breakdown, cost_model, slippage_bps, capital, rebalance_mode",
+   "publication_status": "invalid"
+  },
+  {
+   "name": "narrow_pin3",
+   "path": "backtest/outputs/wf_convergence_pin/narrow_pin3/summary.json",
+   "reason": "missing_artifact: engine v2 requires config.json; missing_artifact: engine v2 requires trades.csv; missing_summary_keys: missing summary keys: strategy, mode, start, end, universe, cost_bps, n_trades, win_rate_pct, profit_factor, exposure_avg, cagr_gross_pct, total_cost_pct, cost_breakdown, cost_model, slippage_bps, capital, rebalance_mode",
+   "publication_status": "invalid"
+  },
+  {
+   "name": "narrow_pin4",
+   "path": "backtest/outputs/wf_convergence_pin/narrow_pin4/summary.json",
+   "reason": "missing_artifact: engine v2 requires config.json; missing_artifact: engine v2 requires trades.csv; missing_summary_keys: missing summary keys: strategy, mode, start, end, universe, cost_bps, n_trades, win_rate_pct, profit_factor, exposure_avg, cagr_gross_pct, total_cost_pct, cost_breakdown, cost_model, slippage_bps, capital, rebalance_mode",
+   "publication_status": "invalid"
+  },
+  {
+   "name": "narrow_searched",
+   "path": "backtest/outputs/wf_convergence_pin/narrow_searched/summary.json",
+   "reason": "missing_artifact: engine v2 requires config.json; missing_artifact: engine v2 requires trades.csv; missing_summary_keys: missing summary keys: strategy, mode, start, end, universe, cost_bps, n_trades, win_rate_pct, profit_factor, exposure_avg, cagr_gross_pct, total_cost_pct, cost_breakdown, cost_model, slippage_bps, capital, rebalance_mode",
+   "publication_status": "invalid"
+  },
+  {
+   "name": "pinned_n5_median",
+   "path": "backtest/outputs/wf_convergence_pin/pinned_n5_median/summary.json",
+   "reason": "missing_artifact: engine v2 requires config.json; missing_artifact: engine v2 requires trades.csv; missing_summary_keys: missing summary keys: strategy, mode, start, end, universe, cost_bps, n_trades, win_rate_pct, profit_factor, exposure_avg, cagr_gross_pct, total_cost_pct, cost_breakdown, cost_model, slippage_bps, capital, rebalance_mode",
+   "publication_status": "invalid"
+  },
+  {
+   "name": "pinned_n8_median",
+   "path": "backtest/outputs/wf_convergence_pin/pinned_n8_median/summary.json",
+   "reason": "missing_artifact: engine v2 requires config.json; missing_artifact: engine v2 requires trades.csv; missing_summary_keys: missing summary keys: strategy, mode, start, end, universe, cost_bps, n_trades, win_rate_pct, profit_factor, exposure_avg, cagr_gross_pct, total_cost_pct, cost_breakdown, cost_model, slippage_bps, capital, rebalance_mode",
+   "publication_status": "invalid"
+  },
+  {
+   "name": "wide_pin2",
+   "path": "backtest/outputs/wf_convergence_pin/wide_pin2/summary.json",
+   "reason": "missing_artifact: engine v2 requires config.json; missing_artifact: engine v2 requires trades.csv; missing_summary_keys: missing summary keys: strategy, mode, start, end, universe, cost_bps, n_trades, win_rate_pct, profit_factor, exposure_avg, cagr_gross_pct, total_cost_pct, cost_breakdown, cost_model, slippage_bps, capital, rebalance_mode",
+   "publication_status": "invalid"
+  },
+  {
+   "name": "wide_pin3",
+   "path": "backtest/outputs/wf_convergence_pin/wide_pin3/summary.json",
+   "reason": "missing_artifact: engine v2 requires config.json; missing_artifact: engine v2 requires trades.csv; missing_summary_keys: missing summary keys: strategy, mode, start, end, universe, cost_bps, n_trades, win_rate_pct, profit_factor, exposure_avg, cagr_gross_pct, total_cost_pct, cost_breakdown, cost_model, slippage_bps, capital, rebalance_mode",
+   "publication_status": "invalid"
+  },
+  {
+   "name": "wide_pin4",
+   "path": "backtest/outputs/wf_convergence_pin/wide_pin4/summary.json",
+   "reason": "missing_artifact: engine v2 requires config.json; missing_artifact: engine v2 requires trades.csv; missing_summary_keys: missing summary keys: strategy, mode, start, end, universe, cost_bps, n_trades, win_rate_pct, profit_factor, exposure_avg, cagr_gross_pct, total_cost_pct, cost_breakdown, cost_model, slippage_bps, capital, rebalance_mode",
+   "publication_status": "invalid"
+  },
+  {
+   "name": "wide_searched",
+   "path": "backtest/outputs/wf_convergence_pin/wide_searched/summary.json",
+   "reason": "missing_artifact: engine v2 requires config.json; missing_artifact: engine v2 requires trades.csv; missing_summary_keys: missing summary keys: strategy, mode, start, end, universe, cost_bps, n_trades, win_rate_pct, profit_factor, exposure_avg, cagr_gross_pct, total_cost_pct, cost_breakdown, cost_model, slippage_bps, capital, rebalance_mode",
+   "publication_status": "invalid"
+  },
+  {
+   "name": "wf_cpd_lite",
+   "path": "backtest/outputs/wf_cpd_lite/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_cpd_lite_rerun3",
+   "path": "backtest/outputs/wf_cpd_lite_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_csmom_top1000",
+   "path": "backtest/outputs/wf_csmom_top1000/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_csmom_top500",
+   "path": "backtest/outputs/wf_csmom_top500/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_csmom_top500_rerun3",
+   "path": "backtest/outputs/wf_csmom_top500_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_csmom_top750",
+   "path": "backtest/outputs/wf_csmom_top750/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_csmom_top750_rerun3",
+   "path": "backtest/outputs/wf_csmom_top750_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_csmom_volscaled",
+   "path": "backtest/outputs/wf_csmom_volscaled/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_csmom_volscaled_rerun3",
+   "path": "backtest/outputs/wf_csmom_volscaled_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "control_nogate",
+   "path": "backtest/outputs/wf_dma_ladder/control_nogate/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_both_ma100",
+   "path": "backtest/outputs/wf_dma_ladder/fixed_both_ma100/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_both_ma200",
+   "path": "backtest/outputs/wf_dma_ladder/fixed_both_ma200/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_both_ma50",
+   "path": "backtest/outputs/wf_dma_ladder/fixed_both_ma50/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_index_ma100",
+   "path": "backtest/outputs/wf_dma_ladder/fixed_index_ma100/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_index_ma200",
+   "path": "backtest/outputs/wf_dma_ladder/fixed_index_ma200/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_index_ma50",
+   "path": "backtest/outputs/wf_dma_ladder/fixed_index_ma50/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_stock_ma100",
+   "path": "backtest/outputs/wf_dma_ladder/fixed_stock_ma100/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_stock_ma200",
+   "path": "backtest/outputs/wf_dma_ladder/fixed_stock_ma200/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_stock_ma50",
+   "path": "backtest/outputs/wf_dma_ladder/fixed_stock_ma50/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_dma_ladder",
+   "path": "backtest/outputs/wf_dma_ladder/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "control_nogate",
+   "path": "backtest/outputs/wf_dma_ladder_lowvol/control_nogate/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_both_ma100",
+   "path": "backtest/outputs/wf_dma_ladder_lowvol/fixed_both_ma100/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_index_ma100",
+   "path": "backtest/outputs/wf_dma_ladder_lowvol/fixed_index_ma100/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_index_ma200",
+   "path": "backtest/outputs/wf_dma_ladder_lowvol/fixed_index_ma200/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_stock_ma200",
+   "path": "backtest/outputs/wf_dma_ladder_lowvol/fixed_stock_ma200/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_dma_ladder_lowvol",
+   "path": "backtest/outputs/wf_dma_ladder_lowvol/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "control_nogate",
+   "path": "backtest/outputs/wf_dma_ladder_lowvol_rerun3/control_nogate/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_both_ma100",
+   "path": "backtest/outputs/wf_dma_ladder_lowvol_rerun3/fixed_both_ma100/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_index_ma100",
+   "path": "backtest/outputs/wf_dma_ladder_lowvol_rerun3/fixed_index_ma100/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_index_ma200",
+   "path": "backtest/outputs/wf_dma_ladder_lowvol_rerun3/fixed_index_ma200/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_stock_ma200",
+   "path": "backtest/outputs/wf_dma_ladder_lowvol_rerun3/fixed_stock_ma200/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_dma_ladder_lowvol_rerun3",
+   "path": "backtest/outputs/wf_dma_ladder_lowvol_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "control_nogate",
+   "path": "backtest/outputs/wf_dma_ladder_rerun3/control_nogate/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_both_ma100",
+   "path": "backtest/outputs/wf_dma_ladder_rerun3/fixed_both_ma100/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_both_ma200",
+   "path": "backtest/outputs/wf_dma_ladder_rerun3/fixed_both_ma200/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_both_ma50",
+   "path": "backtest/outputs/wf_dma_ladder_rerun3/fixed_both_ma50/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_index_ma100",
+   "path": "backtest/outputs/wf_dma_ladder_rerun3/fixed_index_ma100/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_index_ma200",
+   "path": "backtest/outputs/wf_dma_ladder_rerun3/fixed_index_ma200/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_index_ma50",
+   "path": "backtest/outputs/wf_dma_ladder_rerun3/fixed_index_ma50/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_stock_ma100",
+   "path": "backtest/outputs/wf_dma_ladder_rerun3/fixed_stock_ma100/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_stock_ma200",
+   "path": "backtest/outputs/wf_dma_ladder_rerun3/fixed_stock_ma200/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_stock_ma50",
+   "path": "backtest/outputs/wf_dma_ladder_rerun3/fixed_stock_ma50/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_dma_ladder_rerun3",
+   "path": "backtest/outputs/wf_dma_ladder_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_dmn_stock",
+   "path": "backtest/outputs/wf_dmn_stock/summary.json",
+   "reason": "missing_artifact: walkforward v2 requires folds.csv",
+   "publication_status": "invalid"
+  },
+  {
+   "name": "wf_donchian_top500",
+   "path": "backtest/outputs/wf_donchian_top500/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_donchian_top500_rerun3",
+   "path": "backtest/outputs/wf_donchian_top500_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_donchian_top750",
+   "path": "backtest/outputs/wf_donchian_top750/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_donchian_top750_rerun3",
+   "path": "backtest/outputs/wf_donchian_top750_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_eqstack",
+   "path": "backtest/outputs/wf_eqstack/summary.json",
+   "reason": "missing_artifact: engine v2 requires trades.csv; missing_summary_keys: missing summary keys: cost_bps, sortino, cagr_gross_pct, total_cost_pct, cost_breakdown, slippage_bps, capital, rebalance_mode",
+   "publication_status": "invalid"
+  },
+  {
+   "name": "wf_eqstack_rerun3",
+   "path": "backtest/outputs/wf_eqstack_rerun3/summary.json",
+   "reason": "missing_artifact: engine v2 requires trades.csv; missing_summary_keys: missing summary keys: cost_bps, sortino, cagr_gross_pct, total_cost_pct, cost_breakdown, slippage_bps, capital, rebalance_mode",
+   "publication_status": "invalid"
+  },
+  {
+   "name": "wf_event_alloc_breakout",
+   "path": "backtest/outputs/wf_event_alloc_breakout/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_event_alloc_breakout_rerun3",
+   "path": "backtest/outputs/wf_event_alloc_breakout_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_event_alloc_stage2",
+   "path": "backtest/outputs/wf_event_alloc_stage2/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_event_alloc_stage2_rerun3",
+   "path": "backtest/outputs/wf_event_alloc_stage2_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_sec0_ma0",
+   "path": "backtest/outputs/wf_final_stack/fixed_sec0_ma0/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_sec0_ma200",
+   "path": "backtest/outputs/wf_final_stack/fixed_sec0_ma200/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_sec3_ma0",
+   "path": "backtest/outputs/wf_final_stack/fixed_sec3_ma0/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_sec3_ma200",
+   "path": "backtest/outputs/wf_final_stack/fixed_sec3_ma200/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_sec5_ma0",
+   "path": "backtest/outputs/wf_final_stack/fixed_sec5_ma0/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_final_stack",
+   "path": "backtest/outputs/wf_final_stack/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_sec0_ma200",
+   "path": "backtest/outputs/wf_final_stack_lowvol/fixed_sec0_ma200/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_sec3_ma0",
+   "path": "backtest/outputs/wf_final_stack_lowvol/fixed_sec3_ma0/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_sec5_ma0",
+   "path": "backtest/outputs/wf_final_stack_lowvol/fixed_sec5_ma0/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_final_stack_lowvol",
+   "path": "backtest/outputs/wf_final_stack_lowvol/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_sec0_ma200",
+   "path": "backtest/outputs/wf_final_stack_lowvol_rerun3/fixed_sec0_ma200/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_sec3_ma0",
+   "path": "backtest/outputs/wf_final_stack_lowvol_rerun3/fixed_sec3_ma0/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_sec5_ma0",
+   "path": "backtest/outputs/wf_final_stack_lowvol_rerun3/fixed_sec5_ma0/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_final_stack_lowvol_rerun3",
+   "path": "backtest/outputs/wf_final_stack_lowvol_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_sec0_ma0",
+   "path": "backtest/outputs/wf_final_stack_rerun3/fixed_sec0_ma0/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_sec0_ma200",
+   "path": "backtest/outputs/wf_final_stack_rerun3/fixed_sec0_ma200/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_sec3_ma0",
+   "path": "backtest/outputs/wf_final_stack_rerun3/fixed_sec3_ma0/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_sec3_ma200",
+   "path": "backtest/outputs/wf_final_stack_rerun3/fixed_sec3_ma200/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_sec5_ma0",
+   "path": "backtest/outputs/wf_final_stack_rerun3/fixed_sec5_ma0/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_final_stack_rerun3",
+   "path": "backtest/outputs/wf_final_stack_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "control_nogold",
+   "path": "backtest/outputs/wf_gold_overlay/control_nogold/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_gold0.4",
+   "path": "backtest/outputs/wf_gold_overlay/fixed_gold0.4/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_gold_overlay",
+   "path": "backtest/outputs/wf_gold_overlay/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_gold_overlay_ext",
+   "path": "backtest/outputs/wf_gold_overlay_ext/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_gold_overlay_ext_rerun3",
+   "path": "backtest/outputs/wf_gold_overlay_ext_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "control_nogold",
+   "path": "backtest/outputs/wf_gold_overlay_rerun3/control_nogold/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "fixed_gold0.4",
+   "path": "backtest/outputs/wf_gold_overlay_rerun3/fixed_gold0.4/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_gold_overlay_rerun3",
+   "path": "backtest/outputs/wf_gold_overlay_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_high52w",
+   "path": "backtest/outputs/wf_high52w/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_high52w_rerun3",
+   "path": "backtest/outputs/wf_high52w_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_hitpicks",
+   "path": "backtest/outputs/wf_hitpicks/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_hitpicks_rerun3",
+   "path": "backtest/outputs/wf_hitpicks_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_hitpicks_top500",
+   "path": "backtest/outputs/wf_hitpicks_top500/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_hitpicks_top500_rerun3",
+   "path": "backtest/outputs/wf_hitpicks_top500_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_hitpicks_top750",
+   "path": "backtest/outputs/wf_hitpicks_top750/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_hitpicks_top750_rerun3",
+   "path": "backtest/outputs/wf_hitpicks_top750_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_blend_mom121_gold40",
+   "path": "backtest/outputs/wf_leap_cagrfirst_blend_mom121_gold40/summary.json",
+   "reason": "missing_summary_keys: missing summary keys: cagr_gross_pct, cost_breakdown, cost_model, slippage_bps, capital, rebalance_mode",
+   "publication_status": "invalid"
+  },
+  {
+   "name": "wf_leap_cagrfirst_blend_mom121_gold40_rerun3",
+   "path": "backtest/outputs/wf_leap_cagrfirst_blend_mom121_gold40_rerun3/summary.json",
+   "reason": "missing_summary_keys: missing summary keys: cagr_gross_pct, cost_breakdown, cost_model, slippage_bps, capital, rebalance_mode",
+   "publication_status": "invalid"
+  },
+  {
+   "name": "wf_leap_cagrfirst_blend_momconc_calmar_gold40",
+   "path": "backtest/outputs/wf_leap_cagrfirst_blend_momconc_calmar_gold40/summary.json",
+   "reason": "missing_summary_keys: missing summary keys: cagr_gross_pct, cost_breakdown, cost_model, slippage_bps, capital, rebalance_mode",
+   "publication_status": "invalid"
+  },
+  {
+   "name": "wf_leap_cagrfirst_blend_momconc_calmar_gold40_rerun3",
+   "path": "backtest/outputs/wf_leap_cagrfirst_blend_momconc_calmar_gold40_rerun3/summary.json",
+   "reason": "missing_summary_keys: missing summary keys: cagr_gross_pct, cost_breakdown, cost_model, slippage_bps, capital, rebalance_mode",
+   "publication_status": "invalid"
+  },
+  {
+   "name": "wf_leap_cagrfirst_blend_rotconc_book8_gold40",
+   "path": "backtest/outputs/wf_leap_cagrfirst_blend_rotconc_book8_gold40/summary.json",
+   "reason": "missing_summary_keys: missing summary keys: cagr_gross_pct, cost_breakdown, cost_model, slippage_bps, capital, rebalance_mode",
+   "publication_status": "invalid"
+  },
+  {
+   "name": "wf_leap_cagrfirst_blend_rotconc_book8_gold40_rerun3",
+   "path": "backtest/outputs/wf_leap_cagrfirst_blend_rotconc_book8_gold40_rerun3/summary.json",
+   "reason": "missing_summary_keys: missing summary keys: cagr_gross_pct, cost_breakdown, cost_model, slippage_bps, capital, rebalance_mode",
+   "publication_status": "invalid"
+  },
+  {
+   "name": "wf_leap_cagrfirst_bull_sharpe_cash",
+   "path": "backtest/outputs/wf_leap_cagrfirst_bull_sharpe_cash/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_bull_sharpe_cash_rerun3",
+   "path": "backtest/outputs/wf_leap_cagrfirst_bull_sharpe_cash_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_bull_sharpe_nocash",
+   "path": "backtest/outputs/wf_leap_cagrfirst_bull_sharpe_nocash/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_bull_sharpe_nocash_rerun3",
+   "path": "backtest/outputs/wf_leap_cagrfirst_bull_sharpe_nocash_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_mom121_fixed",
+   "path": "backtest/outputs/wf_leap_cagrfirst_mom121_fixed/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_mom121_fixed_rerun3",
+   "path": "backtest/outputs/wf_leap_cagrfirst_mom121_fixed_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_mom_cagrguard",
+   "path": "backtest/outputs/wf_leap_cagrfirst_mom_cagrguard/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_mom_cagrguard_rerun3",
+   "path": "backtest/outputs/wf_leap_cagrfirst_mom_cagrguard_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_mom_calmar",
+   "path": "backtest/outputs/wf_leap_cagrfirst_mom_calmar/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_mom_calmar_rerun3",
+   "path": "backtest/outputs/wf_leap_cagrfirst_mom_calmar_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_momconc_cagrguard",
+   "path": "backtest/outputs/wf_leap_cagrfirst_momconc_cagrguard/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_momconc_cagrguard60",
+   "path": "backtest/outputs/wf_leap_cagrfirst_momconc_cagrguard60/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_momconc_cagrguard60_rerun3",
+   "path": "backtest/outputs/wf_leap_cagrfirst_momconc_cagrguard60_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_momconc_cagrguard_cash",
+   "path": "backtest/outputs/wf_leap_cagrfirst_momconc_cagrguard_cash/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_momconc_cagrguard_cash_rerun3",
+   "path": "backtest/outputs/wf_leap_cagrfirst_momconc_cagrguard_cash_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_momconc_cagrguard_rerun3",
+   "path": "backtest/outputs/wf_leap_cagrfirst_momconc_cagrguard_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_momconc_cagrguard_weekly",
+   "path": "backtest/outputs/wf_leap_cagrfirst_momconc_cagrguard_weekly/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_momconc_cagrguard_weekly_rerun3",
+   "path": "backtest/outputs/wf_leap_cagrfirst_momconc_cagrguard_weekly_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_momconc_calmar",
+   "path": "backtest/outputs/wf_leap_cagrfirst_momconc_calmar/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_momconc_calmar_rerun3",
+   "path": "backtest/outputs/wf_leap_cagrfirst_momconc_calmar_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_momconc_sharpe",
+   "path": "backtest/outputs/wf_leap_cagrfirst_momconc_sharpe/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_momconc_sharpe_rerun3",
+   "path": "backtest/outputs/wf_leap_cagrfirst_momconc_sharpe_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_momconc_sharpe_weekly",
+   "path": "backtest/outputs/wf_leap_cagrfirst_momconc_sharpe_weekly/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_momconc_sharpe_weekly_rerun3",
+   "path": "backtest/outputs/wf_leap_cagrfirst_momconc_sharpe_weekly_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_momskip_cagrguard",
+   "path": "backtest/outputs/wf_leap_cagrfirst_momskip_cagrguard/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_momskip_cagrguard_rerun3",
+   "path": "backtest/outputs/wf_leap_cagrfirst_momskip_cagrguard_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_momskip_calmar",
+   "path": "backtest/outputs/wf_leap_cagrfirst_momskip_calmar/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_momskip_calmar_rerun3",
+   "path": "backtest/outputs/wf_leap_cagrfirst_momskip_calmar_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_momskip_sharpe",
+   "path": "backtest/outputs/wf_leap_cagrfirst_momskip_sharpe/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_momskip_sharpe_rerun3",
+   "path": "backtest/outputs/wf_leap_cagrfirst_momskip_sharpe_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_rot_cagrguard",
+   "path": "backtest/outputs/wf_leap_cagrfirst_rot_cagrguard/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_rot_cagrguard_rerun3",
+   "path": "backtest/outputs/wf_leap_cagrfirst_rot_cagrguard_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_rot_calmar",
+   "path": "backtest/outputs/wf_leap_cagrfirst_rot_calmar/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_rot_calmar_rerun3",
+   "path": "backtest/outputs/wf_leap_cagrfirst_rot_calmar_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_rotconc_cagrguard",
+   "path": "backtest/outputs/wf_leap_cagrfirst_rotconc_cagrguard/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_rotconc_cagrguard60",
+   "path": "backtest/outputs/wf_leap_cagrfirst_rotconc_cagrguard60/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_rotconc_cagrguard60_rerun3",
+   "path": "backtest/outputs/wf_leap_cagrfirst_rotconc_cagrguard60_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_rotconc_cagrguard_cash",
+   "path": "backtest/outputs/wf_leap_cagrfirst_rotconc_cagrguard_cash/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_rotconc_cagrguard_cash_rerun3",
+   "path": "backtest/outputs/wf_leap_cagrfirst_rotconc_cagrguard_cash_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_rotconc_cagrguard_rerun3",
+   "path": "backtest/outputs/wf_leap_cagrfirst_rotconc_cagrguard_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_rotconc_calmar",
+   "path": "backtest/outputs/wf_leap_cagrfirst_rotconc_calmar/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_rotconc_calmar_rerun3",
+   "path": "backtest/outputs/wf_leap_cagrfirst_rotconc_calmar_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_rotconc_sharpe",
+   "path": "backtest/outputs/wf_leap_cagrfirst_rotconc_sharpe/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_leap_cagrfirst_rotconc_sharpe_rerun3",
+   "path": "backtest/outputs/wf_leap_cagrfirst_rotconc_sharpe_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "blend_cpd",
+   "path": "backtest/outputs/wf_leap_fastrev/blend_cpd/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "blend_cpd_keep10",
+   "path": "backtest/outputs/wf_leap_fastrev/blend_cpd_keep10/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "blend_cpd_monthly",
+   "path": "backtest/outputs/wf_leap_fastrev/blend_cpd_monthly/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "blend_static",
+   "path": "backtest/outputs/wf_leap_fastrev/blend_static/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "blend_static_free",
+   "path": "backtest/outputs/wf_leap_fastrev/blend_static_free/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "blend_static_keep10",
+   "path": "backtest/outputs/wf_leap_fastrev/blend_static_keep10/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "blend_static_monthly",
+   "path": "backtest/outputs/wf_leap_fastrev/blend_static_monthly/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "rev",
+   "path": "backtest/outputs/wf_leap_fastrev/rev/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "rev_monthly",
+   "path": "backtest/outputs/wf_leap_fastrev/rev_monthly/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "rot",
+   "path": "backtest/outputs/wf_leap_fastrev/rot/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "rot_keep10",
+   "path": "backtest/outputs/wf_leap_fastrev/rot_keep10/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "blend_cpd",
+   "path": "backtest/outputs/wf_leap_fastrev_rerun3/blend_cpd/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "blend_cpd_keep10",
+   "path": "backtest/outputs/wf_leap_fastrev_rerun3/blend_cpd_keep10/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "blend_cpd_monthly",
+   "path": "backtest/outputs/wf_leap_fastrev_rerun3/blend_cpd_monthly/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "blend_static",
+   "path": "backtest/outputs/wf_leap_fastrev_rerun3/blend_static/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "blend_static_free",
+   "path": "backtest/outputs/wf_leap_fastrev_rerun3/blend_static_free/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "blend_static_keep10",
+   "path": "backtest/outputs/wf_leap_fastrev_rerun3/blend_static_keep10/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "blend_static_monthly",
+   "path": "backtest/outputs/wf_leap_fastrev_rerun3/blend_static_monthly/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "rev",
+   "path": "backtest/outputs/wf_leap_fastrev_rerun3/rev/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "rev_monthly",
+   "path": "backtest/outputs/wf_leap_fastrev_rerun3/rev_monthly/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "rot",
+   "path": "backtest/outputs/wf_leap_fastrev_rerun3/rot/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "rot_keep10",
+   "path": "backtest/outputs/wf_leap_fastrev_rerun3/rot_keep10/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_ml_allocator",
+   "path": "backtest/outputs/wf_ml_allocator/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_ml_allocator_nogold",
+   "path": "backtest/outputs/wf_ml_allocator_nogold/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_ml_mix_timer",
+   "path": "backtest/outputs/wf_ml_mix_timer/summary.json",
+   "reason": "missing_summary_keys: missing summary keys: n_folds; missing_columns: missing required columns: test_end, test_start",
+   "publication_status": "invalid"
+  },
+  {
+   "name": "wf_ml_ranker",
+   "path": "backtest/outputs/wf_ml_ranker/summary.json",
+   "reason": "missing_artifact: walkforward v2 requires folds.csv",
+   "publication_status": "invalid"
+  },
+  {
+   "name": "wf_ml_ranker_v2",
+   "path": "backtest/outputs/wf_ml_ranker_v2/summary.json",
+   "reason": "missing_artifact: walkforward v2 requires folds.csv",
+   "publication_status": "invalid"
+  },
+  {
+   "name": "wf_ml_ranker_v2_lowvol",
+   "path": "backtest/outputs/wf_ml_ranker_v2_lowvol/summary.json",
+   "reason": "missing_artifact: walkforward v2 requires folds.csv",
+   "publication_status": "invalid"
+  },
+  {
+   "name": "wf_mlive_anti_chase",
+   "path": "backtest/outputs/wf_mlive_anti_chase/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_mlive_anti_chase_b10",
+   "path": "backtest/outputs/wf_mlive_anti_chase_b10/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_mlive_anti_chase_b10_rerun3",
+   "path": "backtest/outputs/wf_mlive_anti_chase_b10_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_mlive_anti_chase_rerun3",
+   "path": "backtest/outputs/wf_mlive_anti_chase_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_mlive_breadth",
+   "path": "backtest/outputs/wf_mlive_breadth/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_mlive_breadth_rerun3",
+   "path": "backtest/outputs/wf_mlive_breadth_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_mlive_core_satellite",
+   "path": "backtest/outputs/wf_mlive_core_satellite/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_mlive_core_satellite_rerun3",
+   "path": "backtest/outputs/wf_mlive_core_satellite_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_mlive_plain_control",
+   "path": "backtest/outputs/wf_mlive_plain_control/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_mlive_plain_control_b15",
+   "path": "backtest/outputs/wf_mlive_plain_control_b15/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_mlive_plain_control_b15_rerun3",
+   "path": "backtest/outputs/wf_mlive_plain_control_b15_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_mlive_plain_control_rerun3",
+   "path": "backtest/outputs/wf_mlive_plain_control_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_mlive_winner_trail",
+   "path": "backtest/outputs/wf_mlive_winner_trail/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_mlive_winner_trail_rerun3",
+   "path": "backtest/outputs/wf_mlive_winner_trail_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_mom_lowvol",
+   "path": "backtest/outputs/wf_mom_lowvol/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_mom_lowvol_capatch",
+   "path": "backtest/outputs/wf_mom_lowvol_capatch/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_mom_lowvol_capatch_rerun3",
+   "path": "backtest/outputs/wf_mom_lowvol_capatch_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_mom_lowvol_rerun3",
+   "path": "backtest/outputs/wf_mom_lowvol_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_momentum_band_501_750",
+   "path": "backtest/outputs/wf_momentum_band_501_750/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_momentum_band_501_750_rerun3",
+   "path": "backtest/outputs/wf_momentum_band_501_750_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_momentum_band_751_1000",
+   "path": "backtest/outputs/wf_momentum_band_751_1000/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_momentum_band_751_1000_rerun3",
+   "path": "backtest/outputs/wf_momentum_band_751_1000_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_momentum_full",
+   "path": "backtest/outputs/wf_momentum_full/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_momentum_full_rerun3",
+   "path": "backtest/outputs/wf_momentum_full_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_momentum_pit",
+   "path": "backtest/outputs/wf_momentum_pit/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_momentum_pit_rerun3",
+   "path": "backtest/outputs/wf_momentum_pit_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_momentum_top1000",
+   "path": "backtest/outputs/wf_momentum_top1000/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_momentum_top1000_rerun3",
+   "path": "backtest/outputs/wf_momentum_top1000_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_momentum_top500",
+   "path": "backtest/outputs/wf_momentum_top500/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_momentum_top500_rerun3",
+   "path": "backtest/outputs/wf_momentum_top500_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_momentum_top750",
+   "path": "backtest/outputs/wf_momentum_top750/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_momentum_top750_rerun3",
+   "path": "backtest/outputs/wf_momentum_top750_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_mtf_trend",
+   "path": "backtest/outputs/wf_mtf_trend/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_mtf_trend_rerun3",
+   "path": "backtest/outputs/wf_mtf_trend_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_mtf_trend_top500",
+   "path": "backtest/outputs/wf_mtf_trend_top500/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_mtf_trend_top500_rerun3",
+   "path": "backtest/outputs/wf_mtf_trend_top500_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_mtf_trend_top750",
+   "path": "backtest/outputs/wf_mtf_trend_top750/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_mtf_trend_top750_rerun3",
+   "path": "backtest/outputs/wf_mtf_trend_top750_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "lambda_0",
+   "path": "backtest/outputs/wf_omd_chains/lambda_0/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "lambda_0.25",
+   "path": "backtest/outputs/wf_omd_chains/lambda_0.25/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "lambda_0.5",
+   "path": "backtest/outputs/wf_omd_chains/lambda_0.5/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "lambda_0.75",
+   "path": "backtest/outputs/wf_omd_chains/lambda_0.75/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "lambda_1.0",
+   "path": "backtest/outputs/wf_omd_chains/lambda_1.0/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "regime",
+   "path": "backtest/outputs/wf_omd_chains/regime/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "static",
+   "path": "backtest/outputs/wf_omd_chains/static/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "static_papercost",
+   "path": "backtest/outputs/wf_omd_chains/static_papercost/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "static_tiesymbol",
+   "path": "backtest/outputs/wf_omd_chains/static_tiesymbol/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_ram15",
+   "path": "backtest/outputs/wf_ram15/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_ram15_band_501_750",
+   "path": "backtest/outputs/wf_ram15_band_501_750/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_ram15_band_501_750_rerun3",
+   "path": "backtest/outputs/wf_ram15_band_501_750_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_ram15_band_751_1000",
+   "path": "backtest/outputs/wf_ram15_band_751_1000/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_ram15_band_751_1000_rerun3",
+   "path": "backtest/outputs/wf_ram15_band_751_1000_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_ram15_rerun3",
+   "path": "backtest/outputs/wf_ram15_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_ram15_top1000",
+   "path": "backtest/outputs/wf_ram15_top1000/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_ram15_top1000_rerun3",
+   "path": "backtest/outputs/wf_ram15_top1000_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_ram15_top500",
+   "path": "backtest/outputs/wf_ram15_top500/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_ram15_top500_rerun3",
+   "path": "backtest/outputs/wf_ram15_top500_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_ram15_top750",
+   "path": "backtest/outputs/wf_ram15_top750/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_ram15_top750_rerun3",
+   "path": "backtest/outputs/wf_ram15_top750_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "ablation_mrfrac0.0",
+   "path": "backtest/outputs/wf_regime_stack/ablation_mrfrac0.0/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "ablation_mrfrac0.5",
+   "path": "backtest/outputs/wf_regime_stack/ablation_mrfrac0.5/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "control",
+   "path": "backtest/outputs/wf_regime_stack/control/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_regime_stack",
+   "path": "backtest/outputs/wf_regime_stack/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "ablation_mrfrac0.0",
+   "path": "backtest/outputs/wf_regime_stack_rerun3/ablation_mrfrac0.0/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "ablation_mrfrac0.5",
+   "path": "backtest/outputs/wf_regime_stack_rerun3/ablation_mrfrac0.5/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "control",
+   "path": "backtest/outputs/wf_regime_stack_rerun3/control/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_regime_stack_rerun3",
+   "path": "backtest/outputs/wf_regime_stack_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_relative_strength",
+   "path": "backtest/outputs/wf_relative_strength/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_relative_strength_rerun3",
+   "path": "backtest/outputs/wf_relative_strength_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_rotate3",
+   "path": "backtest/outputs/wf_rotate3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_rotate3_band_501_750",
+   "path": "backtest/outputs/wf_rotate3_band_501_750/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_rotate3_band_501_750_rerun3",
+   "path": "backtest/outputs/wf_rotate3_band_501_750_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_rotate3_band_751_1000",
+   "path": "backtest/outputs/wf_rotate3_band_751_1000/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_rotate3_band_751_1000_rerun3",
+   "path": "backtest/outputs/wf_rotate3_band_751_1000_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_rotate3_capatch",
+   "path": "backtest/outputs/wf_rotate3_capatch/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_rotate3_capatch_rerun3",
+   "path": "backtest/outputs/wf_rotate3_capatch_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_rotate3_rerun3",
+   "path": "backtest/outputs/wf_rotate3_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_rotate3_top1000",
+   "path": "backtest/outputs/wf_rotate3_top1000/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_rotate3_top1000_rerun3",
+   "path": "backtest/outputs/wf_rotate3_top1000_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_rotate3_top500",
+   "path": "backtest/outputs/wf_rotate3_top500/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_rotate3_top500_carepair2",
+   "path": "backtest/outputs/wf_rotate3_top500_carepair2/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_rotate3_top500_rerun3",
+   "path": "backtest/outputs/wf_rotate3_top500_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_rotate3_top750",
+   "path": "backtest/outputs/wf_rotate3_top750/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_rotate3_top750_rerun3",
+   "path": "backtest/outputs/wf_rotate3_top750_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_smoke",
+   "path": "backtest/outputs/wf_smoke/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swing_breakout",
+   "path": "backtest/outputs/wf_swing_breakout/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swing_breakout_rerun3",
+   "path": "backtest/outputs/wf_swing_breakout_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swing_donchian_pit_reference",
+   "path": "backtest/outputs/wf_swing_donchian_pit_reference/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swing_donchian_pit_reference_rerun3",
+   "path": "backtest/outputs/wf_swing_donchian_pit_reference_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swing_episodic",
+   "path": "backtest/outputs/wf_swing_episodic/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swing_episodic_rerun3",
+   "path": "backtest/outputs/wf_swing_episodic_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swing_pullback",
+   "path": "backtest/outputs/wf_swing_pullback/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swing_pullback_rerun3",
+   "path": "backtest/outputs/wf_swing_pullback_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swing_stage2",
+   "path": "backtest/outputs/wf_swing_stage2/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swing_stage2_rerun3",
+   "path": "backtest/outputs/wf_swing_stage2_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swing_swingx",
+   "path": "backtest/outputs/wf_swing_swingx/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swing_swingx_rerun3",
+   "path": "backtest/outputs/wf_swing_swingx_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swing_vcp",
+   "path": "backtest/outputs/wf_swing_vcp/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swing_vcp_rerun3",
+   "path": "backtest/outputs/wf_swing_vcp_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swingm_breakout_leaderboard",
+   "path": "backtest/outputs/wf_swingm_breakout_leaderboard/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swingm_breakout_leaderboard_rerun3",
+   "path": "backtest/outputs/wf_swingm_breakout_leaderboard_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swingm_breakout_native",
+   "path": "backtest/outputs/wf_swingm_breakout_native/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swingm_breakout_native_rerun3",
+   "path": "backtest/outputs/wf_swingm_breakout_native_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swingm_flag_leaderboard",
+   "path": "backtest/outputs/wf_swingm_flag_leaderboard/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swingm_flag_leaderboard_rerun3",
+   "path": "backtest/outputs/wf_swingm_flag_leaderboard_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swingm_flag_native",
+   "path": "backtest/outputs/wf_swingm_flag_native/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swingm_flag_native_rerun3",
+   "path": "backtest/outputs/wf_swingm_flag_native_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swingm_gann_leaderboard",
+   "path": "backtest/outputs/wf_swingm_gann_leaderboard/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swingm_gann_leaderboard_rerun3",
+   "path": "backtest/outputs/wf_swingm_gann_leaderboard_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swingm_gann_native",
+   "path": "backtest/outputs/wf_swingm_gann_native/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swingm_gann_native_rerun3",
+   "path": "backtest/outputs/wf_swingm_gann_native_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swingm_kaufman_leaderboard",
+   "path": "backtest/outputs/wf_swingm_kaufman_leaderboard/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swingm_kaufman_leaderboard_rerun3",
+   "path": "backtest/outputs/wf_swingm_kaufman_leaderboard_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swingm_kaufman_native",
+   "path": "backtest/outputs/wf_swingm_kaufman_native/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swingm_kaufman_native_rerun3",
+   "path": "backtest/outputs/wf_swingm_kaufman_native_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swingm_mtf_leaderboard",
+   "path": "backtest/outputs/wf_swingm_mtf_leaderboard/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swingm_mtf_leaderboard_rerun3",
+   "path": "backtest/outputs/wf_swingm_mtf_leaderboard_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swingm_mtf_native",
+   "path": "backtest/outputs/wf_swingm_mtf_native/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swingm_mtf_native_rerun3",
+   "path": "backtest/outputs/wf_swingm_mtf_native_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swingm_mtfrs_leaderboard",
+   "path": "backtest/outputs/wf_swingm_mtfrs_leaderboard/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swingm_mtfrs_leaderboard_rerun3",
+   "path": "backtest/outputs/wf_swingm_mtfrs_leaderboard_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swingm_mtfrs_native",
+   "path": "backtest/outputs/wf_swingm_mtfrs_native/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swingm_mtfrs_native_rerun3",
+   "path": "backtest/outputs/wf_swingm_mtfrs_native_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swingm_taylor_leaderboard",
+   "path": "backtest/outputs/wf_swingm_taylor_leaderboard/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swingm_taylor_leaderboard_rerun3",
+   "path": "backtest/outputs/wf_swingm_taylor_leaderboard_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swingm_taylor_native",
+   "path": "backtest/outputs/wf_swingm_taylor_native/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_swingm_taylor_native_rerun3",
+   "path": "backtest/outputs/wf_swingm_taylor_native_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_trend_quality",
+   "path": "backtest/outputs/wf_trend_quality/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_trend_quality_rerun3",
+   "path": "backtest/outputs/wf_trend_quality_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_weighting_equal_weight",
+   "path": "backtest/outputs/wf_weighting_equal_weight/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_weighting_equal_weight_rerun3",
+   "path": "backtest/outputs/wf_weighting_equal_weight_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_weighting_inv_vol",
+   "path": "backtest/outputs/wf_weighting_inv_vol/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_weighting_inv_vol_rerun3",
+   "path": "backtest/outputs/wf_weighting_inv_vol_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_weighting_overlays",
+   "path": "backtest/outputs/wf_weighting_overlays/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_weighting_overlays_rerun3",
+   "path": "backtest/outputs/wf_weighting_overlays_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_weighting_rank_tilt",
+   "path": "backtest/outputs/wf_weighting_rank_tilt/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_weighting_rank_tilt_rerun3",
+   "path": "backtest/outputs/wf_weighting_rank_tilt_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_weighting_score_inv_vol",
+   "path": "backtest/outputs/wf_weighting_score_inv_vol/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_weighting_score_inv_vol_rerun3",
+   "path": "backtest/outputs/wf_weighting_score_inv_vol_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_weighting_score_tilt",
+   "path": "backtest/outputs/wf_weighting_score_tilt/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "wf_weighting_score_tilt_rerun3",
+   "path": "backtest/outputs/wf_weighting_score_tilt_rerun3/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "outputs",
+   "path": "backtest/studies/dmn_stock/outputs/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "outputs",
+   "path": "backtest/studies/ml_ranker/outputs/summary.json",
+   "reason": "complete legacy artifact omitted; pass --include-legacy to inventory it",
+   "publication_status": "legacy_unfinalized"
+  },
+  {
+   "name": "ctl_mom121_buf40",
+   "path": "backtest/studies/ml_ranker_v2/outputs/ctl_mom121_buf40/summary.json",
+   "reason": "missing_artifact: walkforward v2 requires folds.csv",
+   "publication_status": "invalid"
+  },
+  {
+   "name": "ctl_mom121_buf60",
+   "path": "backtest/studies/ml_ranker_v2/outputs/ctl_mom121_buf60/summary.json",
+   "reason": "missing_artifact: walkforward v2 requires folds.csv",
+   "publication_status": "invalid"
+  },
+  {
+   "name": "lowvol_v2_clf_n8",
+   "path": "backtest/studies/ml_ranker_v2/outputs/lowvol_v2_clf_n8/summary.json",
+   "reason": "missing_artifact: walkforward v2 requires folds.csv",
+   "publication_status": "invalid"
+  },
+  {
+   "name": "lowvol_v2_rank_n8",
+   "path": "backtest/studies/ml_ranker_v2/outputs/lowvol_v2_rank_n8/summary.json",
+   "reason": "missing_artifact: walkforward v2 requires folds.csv",
+   "publication_status": "invalid"
+  }
+ ]
+}

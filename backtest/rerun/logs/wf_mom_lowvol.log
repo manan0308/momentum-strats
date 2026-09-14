@@ -1,0 +1,26 @@
+# wf_mom_lowvol
+# cwd: /Users/mananagarwal/Desktop/consolidated momentum/backtest
+# argv: python3 wf_csmom_variants.py --family mom_lowvol --out outputs/wf_mom_lowvol_rerun3
+# started: 2026-08-02T03:47:20+00:00
+
+loading 1075 PIT symbols from dhan (2012-01-01 -> 2026-07-24)
+  store: 1023 symbols  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+  sessions 2014-01-01 -> 2026-07-24 (3108), eligible names/day: min 0 median 463 max 500
+6 parameter combos x 10 folds (expanding train from 2014-01-01, 12m tests, objective sharpe)
+  fold 1/10 [2017-01-01..2017-12-31]: chose n25_median (train sharpe 1.61) -> OOS +44.4%
+  fold 2/10 [2018-01-01..2018-12-31]: chose n25_median (train sharpe 2.07) -> OOS -8.4%
+  fold 3/10 [2019-01-01..2019-12-31]: chose n8_median (train sharpe 1.59) -> OOS +7.6%
+  fold 4/10 [2020-01-01..2020-12-31]: chose n8_median (train sharpe 1.47) -> OOS +36.0%
+  fold 5/10 [2021-01-01..2021-12-31]: chose n8_median (train sharpe 1.40) -> OOS +91.7%
+  fold 6/10 [2022-01-01..2022-12-31]: chose n8_median (train sharpe 1.61) -> OOS +16.6%
+  fold 7/10 [2023-01-01..2023-12-31]: chose n8_median (train sharpe 1.53) -> OOS +47.0%
+  fold 8/10 [2024-01-01..2024-12-31]: chose n8_median (train sharpe 1.62) -> OOS +41.5%
+  fold 9/10 [2025-01-01..2025-12-31]: chose n8_median (train sharpe 1.66) -> OOS +15.5%
+  fold 10/10 [2026-01-01..2026-07-24]: chose n8_median (train sharpe 1.55) -> OOS +8.7%
+hindsight reference: best single parameter set over the whole span
+  n8_median: CAGR 31.4976%  Sharpe 1.466  MaxDD -35.6149%
+
+Stitched OOS 2017-01-02 -> 2026-07-24: CAGR 28.89%  Sharpe 1.44  MaxDD -35.6%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 41.28%  Sharpe 1.88  MaxDD -21.1%
+wrote outputs/wf_mom_lowvol_rerun3  (65s)
+cache: 151 cross-sections computed, 6270 reused

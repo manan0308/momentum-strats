@@ -1,0 +1,31 @@
+{
+  "artifact_contract_version": 2,
+  "artifacts": [
+    {
+      "path": "config.json",
+      "sha256": "4dd856b2195f14fbf1b8d9e6aaf1f4c5951201e30bdd95b8518f078395176b74",
+      "size_bytes": 16448
+    },
+    {
+      "path": "equity_curve.csv",
+      "sha256": "e503737725f9f30ca01db44dee3bf7d4c38583ad23e78f03c406bef6c7b07186",
+      "size_bytes": 106150
+    },
+    {
+      "path": "folds.csv",
+      "sha256": "143defb1c4fe400d804605d208d662676fd88d7e8106987906c4f73666f13afb",
+      "size_bytes": 1774
+    },
+    {
+      "path": "summary.json",
+      "sha256": "12178c4776bcde295e6a801c17f4f6ca87dc9190f8130c945324d73455fe691a",
+      "size_bytes": 14431
+    }
+  ],
+  "contract": "consolidated-momentum.run-artifacts",
+  "metadata": {
+    "publication": "joint-walkforward-study"
+  },
+  "producer": "backtest/studies/wf_champion_nested.py",
+  "run_type": "study_aggregate"
+}

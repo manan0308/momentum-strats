@@ -1,0 +1,441 @@
+{
+  "run_dir": "/Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/wf_swing_swingx",
+  "label": "fable_swing_swingx_walkforward (portfolio-walkforward)",
+  "generated_at_utc": "2026-07-29T17:56:46+00:00",
+  "rolling_window": 63,
+  "capital": 1000000.0,
+  "rebalance": "Event-driven",
+  "strategy": {
+    "label": "fable_swing_swingx_walkforward (portfolio-walkforward)",
+    "start": "2017-01-02",
+    "end": "2026-07-24",
+    "n_observations": 2360,
+    "years": 9.555099247091034,
+    "total_return_pct": 38.52335336100634,
+    "cagr_pct": 3.469238639109773,
+    "ann_volatility_pct": 22.654007843882624,
+    "sharpe": 0.26867327253911855,
+    "sortino": 0.35264993871737804,
+    "max_drawdown_pct": -45.98439963411279,
+    "max_dd_peak": "2018-01-11",
+    "max_dd_trough": "2020-07-16",
+    "max_dd_recovery": "2024-01-02",
+    "max_dd_recovery_days": 1265.0,
+    "calmar": 0.07544381717960222,
+    "best_month_pct": 25.925167183314368,
+    "worst_month_pct": -13.356140957103657,
+    "positive_months_pct": 47.82608695652174,
+    "n_months": 115
+  },
+  "strategy_gross": null,
+  "benchmarks": {
+    "NIFTY500": {
+      "label": "NIFTY500",
+      "start": "2017-01-02",
+      "end": "2026-07-24",
+      "n_observations": 2360,
+      "years": 9.555099247091034,
+      "total_return_pct": 227.21599428775434,
+      "cagr_pct": 13.208908852635993,
+      "ann_volatility_pct": 16.31365760875978,
+      "sharpe": 0.8587669587323041,
+      "sortino": 1.1632916720023174,
+      "max_drawdown_pct": -38.30235109253165,
+      "max_dd_peak": "2020-01-17",
+      "max_dd_trough": "2020-03-23",
+      "max_dd_recovery": "2020-11-09",
+      "max_dd_recovery_days": 231.0,
+      "calmar": 0.3448589571101164,
+      "best_month_pct": 14.523171472469354,
+      "worst_month_pct": -24.24521305103372,
+      "positive_months_pct": 61.73913043478261,
+      "n_months": 115
+    },
+    "NIFTY_MIDCAP150": {
+      "label": "NIFTY_MIDCAP150",
+      "start": "2017-01-02",
+      "end": "2026-07-24",
+      "n_observations": 2360,
+      "years": 9.555099247091034,
+      "total_return_pct": 374.4974795540589,
+      "cagr_pct": 17.698802593478604,
+      "ann_volatility_pct": 17.764964122180814,
+      "sharpe": 1.0263514621400482,
+      "sortino": 1.3695758762238872,
+      "max_drawdown_pct": -44.22524651399423,
+      "max_dd_peak": "2018-01-08",
+      "max_dd_trough": "2020-03-23",
+      "max_dd_recovery": "2020-12-01",
+      "max_dd_recovery_days": 253.0,
+      "calmar": 0.4001968103869846,
+      "best_month_pct": 14.795140653147953,
+      "worst_month_pct": -28.405831739961762,
+      "positive_months_pct": 65.21739130434783,
+      "n_months": 115
+    },
+    "NIFTY_SMALLCAP250": {
+      "label": "NIFTY_SMALLCAP250",
+      "start": "2019-01-14",
+      "end": "2026-07-24",
+      "n_observations": 1859,
+      "years": 7.523613963039014,
+      "total_return_pct": 236.10601894286586,
+      "cagr_pct": 17.4834024263546,
+      "ann_volatility_pct": 19.90188840511524,
+      "sharpe": 0.927096582942971,
+      "sortino": 1.2138042548090677,
+      "max_drawdown_pct": -46.3143040642611,
+      "max_dd_peak": "2019-04-16",
+      "max_dd_trough": "2020-03-24",
+      "max_dd_recovery": "2020-11-27",
+      "max_dd_recovery_days": 248.0,
+      "calmar": 0.3774946591466942,
+      "best_month_pct": 17.0959761205729,
+      "worst_month_pct": -33.72869252025957,
+      "positive_months_pct": 60.43956043956044,
+      "n_months": 91
+    }
+  },
+  "costs": {
+    "breakdown_rs": null,
+    "total_rs": null,
+    "total_cost_pct": null,
+    "cost_model": "groww"
+  },
+  "monthly_returns_pct": {
+    "2017": {
+      "Jan": -2.362546668577037,
+      "Feb": 5.810704747789619,
+      "Mar": 0.12990373308228165,
+      "Apr": 7.413914820790324,
+      "May": 2.674485735501153,
+      "Jun": -5.448724472995203,
+      "Jul": 8.945361485285574,
+      "Aug": -3.101431810669719,
+      "Sep": 0.7659667328821396,
+      "Oct": 18.329689058061494,
+      "Nov": 2.5786565627356595,
+      "Dec": 1.409066298553352,
+      "Year": 41.24328720561037
+    },
+    "2018": {
+      "Jan": -7.124883162337159,
+      "Feb": -5.32204902131369,
+      "Mar": -8.313099907014331,
+      "Apr": 4.290003761149808,
+      "May": -7.605274503883441,
+      "Jun": -4.138417636867842,
+      "Jul": 0.5749883630436825,
+      "Aug": 4.776142738675815,
+      "Sep": -6.635995772933734,
+      "Oct": -2.198681494802013,
+      "Nov": 0.0,
+      "Dec": 0.0,
+      "Year": -28.34169260015521
+    },
+    "2019": {
+      "Jan": 0.0,
+      "Feb": 0.0,
+      "Mar": 3.523887095387579,
+      "Apr": -2.0963582105697043,
+      "May": -4.8533092357275205,
+      "Jun": -7.416337016827201,
+      "Jul": -6.14669195393115,
+      "Aug": 0.0,
+      "Sep": -1.2098513027867464,
+      "Oct": 7.820634734464327,
+      "Nov": -5.215874505445961,
+      "Dec": 4.510753754920693,
+      "Year": -11.584346737982543
+    },
+    "2020": {
+      "Jan": 10.5245761597047,
+      "Feb": -2.7333134592295916,
+      "Mar": -10.18806656060589,
+      "Apr": 0.0,
+      "May": -0.23194601925697889,
+      "Jun": -6.8552025547895745,
+      "Jul": 5.294651803124872,
+      "Aug": -0.5027503253970611,
+      "Sep": 6.688604454249414,
+      "Oct": -0.36807450370858197,
+      "Nov": 8.752100890082959,
+      "Dec": 3.7792547052344805,
+      "Year": 12.768883107883067
+    },
+    "2021": {
+      "Jan": -8.19899544389916,
+      "Feb": 24.95446842475799,
+      "Mar": 3.5901469031045297,
+      "Apr": 5.984828803554443,
+      "May": 3.517979913435454,
+      "Jun": -3.5462797719370887,
+      "Jul": -1.937823588020593,
+      "Aug": -4.276072036970224,
+      "Sep": -0.418886779381511,
+      "Oct": -8.446178310710618,
+      "Nov": 3.4255177454599606,
+      "Dec": 5.08742665295423,
+      "Year": 16.963431863565436
+    },
+    "2022": {
+      "Jan": -1.9648929320556952,
+      "Feb": -12.815790058289078,
+      "Mar": 3.037846931853605,
+      "Apr": 7.737651849766025,
+      "May": -13.356140957103657,
+      "Jun": -1.180756406493888,
+      "Jul": 0.647030273722593,
+      "Aug": 9.124105505766277,
+      "Sep": -2.533191894776776,
+      "Oct": 6.353272519580799,
+      "Nov": 6.219873058462078,
+      "Dec": 0.7166158778689091,
+      "Year": -1.0537763908933684
+    },
+    "2023": {
+      "Jan": -3.778749494639755,
+      "Feb": -12.193994782518324,
+      "Mar": -3.355223983556388,
+      "Apr": 8.788965192830943,
+      "May": -1.5490971999400194,
+      "Jun": 11.811169220962348,
+      "Jul": 6.77708184119985,
+      "Aug": 3.859479080930961,
+      "Sep": 2.826579290931841,
+      "Oct": -4.021467476171359,
+      "Nov": 13.529508015106018,
+      "Dec": 1.2742890294351161,
+      "Year": 23.048118639909944
+    },
+    "2024": {
+      "Jan": 25.925167183314368,
+      "Feb": -11.002692911961843,
+      "Mar": -6.714887436042094,
+      "Apr": 5.7780932610358215,
+      "May": 0.5157827216937028,
+      "Jun": -9.849041602883823,
+      "Jul": 7.92512176845015,
+      "Aug": -0.4532842218122002,
+      "Sep": 2.7899893676944787,
+      "Oct": -3.80559506743009,
+      "Nov": 6.343112041424903,
+      "Dec": 4.664437654159781,
+      "Year": 18.48427355575748
+    },
+    "2025": {
+      "Jan": -10.349291038446228,
+      "Feb": 0.0,
+      "Mar": 0.0,
+      "Apr": -5.8862719288976795,
+      "May": 6.531175627858099,
+      "Jun": 1.2102214763447527,
+      "Jul": -5.734805360800399,
+      "Aug": 1.1859016329634375,
+      "Sep": -2.788640599046166,
+      "Oct": 5.425977934323312,
+      "Nov": -7.3240990571401765,
+      "Dec": 0.7274175950078732,
+      "Year": -16.984660935572816
+    },
+    "2026": {
+      "Jan": -6.881796331670998,
+      "Feb": 7.105219185228351,
+      "Mar": -5.9904961587498695,
+      "Apr": 9.16041965163943,
+      "May": 8.561929972964899,
+      "Jun": -7.44081368877284,
+      "Jul": -4.709946609573523,
+      "Aug": null,
+      "Sep": null,
+      "Oct": null,
+      "Nov": null,
+      "Dec": null,
+      "Year": -1.999828717246177
+    }
+  },
+  "trade_stats": null,
+  "summary_json": {
+    "strategy": "fable_swing_swingx_walkforward",
+    "mode": "portfolio-walkforward",
+    "start": "2017-01-02",
+    "end": "2026-07-24",
+    "universe": "pit_nifty500;turnover>=1cr/63d",
+    "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+    "cost_model": "groww",
+    "cost_bps": 10.0,
+    "slippage_bps": 5.0,
+    "capital": 1000000.0,
+    "rebalance": "event",
+    "n_trades": null,
+    "win_rate_pct": null,
+    "profit_factor": null,
+    "exposure_avg": null,
+    "n_folds": 10,
+    "grid": "nday=60,100;gate=0.35,0.40;target_r=2,3",
+    "select_by": "sharpe",
+    "train_start": "2014-01-01",
+    "first_test_start": "2017-01-01",
+    "test_months": 12,
+    "glitch_filter": false,
+    "n_glitch_dropped": 0,
+    "chosen_params_by_fold": [
+      {
+        "fold": 1,
+        "test_start": "2017-01-01",
+        "nday": 100.0,
+        "gate": 0.4,
+        "target_r": 3.0
+      },
+      {
+        "fold": 2,
+        "test_start": "2018-01-01",
+        "nday": 60.0,
+        "gate": 0.4,
+        "target_r": 3.0
+      },
+      {
+        "fold": 3,
+        "test_start": "2019-01-01",
+        "nday": 60.0,
+        "gate": 0.4,
+        "target_r": 3.0
+      },
+      {
+        "fold": 4,
+        "test_start": "2020-01-01",
+        "nday": 60.0,
+        "gate": 0.4,
+        "target_r": 3.0
+      },
+      {
+        "fold": 5,
+        "test_start": "2021-01-01",
+        "nday": 60.0,
+        "gate": 0.4,
+        "target_r": 3.0
+      },
+      {
+        "fold": 6,
+        "test_start": "2022-01-01",
+        "nday": 60.0,
+        "gate": 0.4,
+        "target_r": 3.0
+      },
+      {
+        "fold": 7,
+        "test_start": "2023-01-01",
+        "nday": 60.0,
+        "gate": 0.4,
+        "target_r": 3.0
+      },
+      {
+        "fold": 8,
+        "test_start": "2024-01-01",
+        "nday": 60.0,
+        "gate": 0.4,
+        "target_r": 3.0
+      },
+      {
+        "fold": 9,
+        "test_start": "2025-01-01",
+        "nday": 100.0,
+        "gate": 0.4,
+        "target_r": 3.0
+      },
+      {
+        "fold": 10,
+        "test_start": "2026-01-01",
+        "nday": 100.0,
+        "gate": 0.4,
+        "target_r": 3.0
+      }
+    ],
+    "param_stability": {
+      "distinct_combos_chosen": 2,
+      "nday_values": [
+        100.0,
+        60.0
+      ],
+      "gate_values": [
+        0.4
+      ],
+      "target_r_values": [
+        3.0
+      ]
+    },
+    "oos_fold_returns_pct": [
+      41.24,
+      -28.34,
+      -11.58,
+      12.77,
+      16.96,
+      -1.05,
+      23.05,
+      18.48,
+      -16.98,
+      -2.0
+    ],
+    "oos_fold_hit_rate_pct": 50.0,
+    "cagr_pct": 3.4692,
+    "sharpe": 0.2687,
+    "sortino": 0.3526,
+    "max_drawdown_pct": -45.9844,
+    "calmar": 0.0754,
+    "subslice": {
+      "start": "2020-07-01",
+      "end": "2026-07-24",
+      "cagr_pct": 9.3702,
+      "sharpe": 0.4952,
+      "sortino": 0.652,
+      "max_drawdown_pct": -31.6303,
+      "calmar": 0.2962
+    },
+    "full_period_reference": {
+      "note": "in-sample: parameters picked with full knowledge of the whole period",
+      "params": {
+        "nday": 100.0,
+        "gate": 0.4,
+        "target_r": 3.0
+      },
+      "start": "2014-01-01",
+      "end": "2026-07-24",
+      "cagr_pct": 10.2971,
+      "sharpe": 0.5569,
+      "sortino": 0.7498,
+      "max_drawdown_pct": -44.5325,
+      "calmar": 0.2312
+    },
+    "family": "fable_swing",
+    "sleeve": "swingx",
+    "source": "strategies/fable15/engine/09_swingx.py",
+    "mode_note": "event-driven replay, not a rebalanced book: entries at t+1 open, stop/target/time exits, 10 concurrent slots, risk-sized",
+    "slots": 10,
+    "sizing": {
+      "mode": "risk",
+      "risk_per_trade_pct": 1.5,
+      "max_weight": 0.15
+    },
+    "exit_policy": {
+      "sw_py_exit": "stop 2.5xATR, chandelier 3.0-3.5xATR, PANIC trail 1.5xATR below 0.30 breadth",
+      "engine_stop_atr": 2.5,
+      "engine_max_hold_days": 60,
+      "engine_max_stop_pct": 0.25,
+      "gap_low_stop": false,
+      "not_represented_by_engine": [
+        "chandelier trail",
+        "PANIC trail tightening below 0.30 breadth"
+      ]
+    },
+    "signals_built": {
+      "nday60_gate0.35": 11962,
+      "nday60_gate0.4": 11528,
+      "nday100_gate0.35": 11142,
+      "nday100_gate0.4": 10794
+    },
+    "cache": {
+      "signal_lists_built": 4,
+      "reused": 94
+    }
+  }
+}

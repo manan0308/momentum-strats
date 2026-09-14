@@ -1,0 +1,46 @@
+{
+  "study": "leap_voltarget",
+  "mechanism": "position = sigma_target / sigma_hat (Zohren deck p5, eq 1)",
+  "blend_weights": {
+    "equity": 0.55,
+    "gold": 0.4,
+    "cash": 0.05
+  },
+  "blend_cost_bps": 10.0,
+  "blend_rebalance": "monthly, decision at month-end close, executed next close",
+  "cash_rate": 0.065,
+  "vol_span": 60,
+  "vol_lag_sessions": 1,
+  "leverage_floor": 0.5,
+  "leverage_cap": 2.0,
+  "sigma_target_grid": [
+    0.12,
+    0.15,
+    0.18,
+    0.22
+  ],
+  "selection_metric": "calmar (ties to the lower target)",
+  "train_start": "2017-01-01",
+  "blind_start": "2020-01-01",
+  "window": [
+    "2017-02-01",
+    "2026-07-24"
+  ],
+  "financing": {
+    "futures": {
+      "rate": 0.055,
+      "resize_bps": 2.0,
+      "roll_bps": 2.0,
+      "label": "NIFTY futures overlay (5.5% basis + 2bps roll)"
+    },
+    "mtf": {
+      "rate": 0.12,
+      "resize_bps": 15.0,
+      "roll_bps": 0.0,
+      "label": "MTF broker funding (12% flat)"
+    }
+  },
+  "equity_source": "backtest/outputs/wf_rotate3/equity_curve.csv (blind walk-forward OOS)",
+  "gold_source": "data/db/indices.parquet ETF_GOLDBEES",
+  "capital": 1000000.0
+}

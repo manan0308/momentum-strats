@@ -1,0 +1,220 @@
+{
+  "strategy": "hitpicks_walkforward",
+  "mode": "portfolio-walkforward",
+  "start": "2017-01-02",
+  "end": "2026-07-24",
+  "universe": "pit_nifty500;turnover>=1cr/63d",
+  "universe_note": "curated 264-name hitpicks list deliberately NOT applied; see module docstring",
+  "price_source": "/Users/mananagarwal/Desktop/consolidated momentum/data/pit/pit_nifty500_package/prices/dhan spliced with /Users/mananagarwal/Desktop/consolidated momentum/data/equities_csv after 2026-04-24",
+  "cost_model": "groww",
+  "cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "capital": 1000000.0,
+  "rebalance": "weekly",
+  "n_trades": null,
+  "win_rate_pct": null,
+  "profit_factor": null,
+  "exposure_avg": null,
+  "n_folds": 10,
+  "grid": "min_score=6,7,8;n_sectors_allowed=8,10,12",
+  "select_by": "sharpe",
+  "train_start": "2014-01-01",
+  "first_test_start": "2017-01-01",
+  "test_months": 12,
+  "glitch_filter": false,
+  "n_glitch_dropped": 0,
+  "n_sectors_classified": 11,
+  "sector_coverage": [
+    {
+      "year": 2014,
+      "eligible": 413,
+      "unclassified": 119,
+      "unclassified_pct": 28.8
+    },
+    {
+      "year": 2015,
+      "eligible": 376,
+      "unclassified": 89,
+      "unclassified_pct": 23.7
+    },
+    {
+      "year": 2016,
+      "eligible": 409,
+      "unclassified": 95,
+      "unclassified_pct": 23.2
+    },
+    {
+      "year": 2017,
+      "eligible": 457,
+      "unclassified": 93,
+      "unclassified_pct": 20.4
+    },
+    {
+      "year": 2018,
+      "eligible": 461,
+      "unclassified": 82,
+      "unclassified_pct": 17.8
+    },
+    {
+      "year": 2019,
+      "eligible": 439,
+      "unclassified": 57,
+      "unclassified_pct": 13.0
+    },
+    {
+      "year": 2020,
+      "eligible": 458,
+      "unclassified": 35,
+      "unclassified_pct": 7.6
+    },
+    {
+      "year": 2021,
+      "eligible": 478,
+      "unclassified": 30,
+      "unclassified_pct": 6.3
+    },
+    {
+      "year": 2022,
+      "eligible": 488,
+      "unclassified": 25,
+      "unclassified_pct": 5.1
+    },
+    {
+      "year": 2023,
+      "eligible": 493,
+      "unclassified": 14,
+      "unclassified_pct": 2.8
+    },
+    {
+      "year": 2024,
+      "eligible": 496,
+      "unclassified": 9,
+      "unclassified_pct": 1.8
+    },
+    {
+      "year": 2025,
+      "eligible": 499,
+      "unclassified": 3,
+      "unclassified_pct": 0.6
+    },
+    {
+      "year": 2026,
+      "eligible": 500,
+      "unclassified": 0,
+      "unclassified_pct": 0.0
+    }
+  ],
+  "chosen_params_by_fold": [
+    {
+      "fold": 1,
+      "test_start": "2017-01-01",
+      "min_score": 8,
+      "n_sectors_allowed": 8
+    },
+    {
+      "fold": 2,
+      "test_start": "2018-01-01",
+      "min_score": 8,
+      "n_sectors_allowed": 8
+    },
+    {
+      "fold": 3,
+      "test_start": "2019-01-01",
+      "min_score": 8,
+      "n_sectors_allowed": 10
+    },
+    {
+      "fold": 4,
+      "test_start": "2020-01-01",
+      "min_score": 8,
+      "n_sectors_allowed": 10
+    },
+    {
+      "fold": 5,
+      "test_start": "2021-01-01",
+      "min_score": 8,
+      "n_sectors_allowed": 10
+    },
+    {
+      "fold": 6,
+      "test_start": "2022-01-01",
+      "min_score": 8,
+      "n_sectors_allowed": 10
+    },
+    {
+      "fold": 7,
+      "test_start": "2023-01-01",
+      "min_score": 8,
+      "n_sectors_allowed": 10
+    },
+    {
+      "fold": 8,
+      "test_start": "2024-01-01",
+      "min_score": 8,
+      "n_sectors_allowed": 10
+    },
+    {
+      "fold": 9,
+      "test_start": "2025-01-01",
+      "min_score": 8,
+      "n_sectors_allowed": 10
+    },
+    {
+      "fold": 10,
+      "test_start": "2026-01-01",
+      "min_score": 8,
+      "n_sectors_allowed": 10
+    }
+  ],
+  "param_stability": {
+    "distinct_combos_chosen": 2,
+    "min_score_values": [
+      8
+    ],
+    "n_sectors_allowed_values": [
+      8,
+      10
+    ]
+  },
+  "oos_fold_returns_pct": [
+    27.77,
+    -25.69,
+    -4.75,
+    28.27,
+    42.76,
+    -7.77,
+    25.05,
+    3.56,
+    -14.25,
+    -9.32
+  ],
+  "oos_fold_hit_rate_pct": 50.0,
+  "cagr_pct": 4.6087,
+  "sharpe": 0.3633,
+  "sortino": 0.4978,
+  "max_drawdown_pct": -39.9398,
+  "calmar": 0.1154,
+  "subslice": {
+    "start": "2020-07-01",
+    "end": "2026-07-24",
+    "cagr_pct": 8.8608,
+    "sharpe": 0.6178,
+    "sortino": 0.8441,
+    "max_drawdown_pct": -32.7164,
+    "calmar": 0.2708
+  },
+  "full_period_reference": {
+    "note": "in-sample: parameters picked with full knowledge of the whole period",
+    "params": {
+      "min_score": 8,
+      "n_sectors_allowed": 10
+    },
+    "start": "2014-01-01",
+    "end": "2026-07-24",
+    "cagr_pct": 11.6664,
+    "sharpe": 0.7241,
+    "sortino": 1.0124,
+    "max_drawdown_pct": -35.024,
+    "calmar": 0.3331
+  }
+}

@@ -1,0 +1,83 @@
+loading PIT panel ...
+  1023 symbols, 3358 sessions 2013-01-01 -> 2026-07-24  {'primary_only': 147, 'spliced': 876, 'tail_only': 0, 'missing': 52}
+building DMN channels (paper slide 18) ...
+  tensor (3358, 1023, 12) (165 MB), channels ['nret_1', 'nret_21', 'nret_63', 'nret_126', 'nret_252', 'macd_8_24', 'macd_16_48', 'macd_32_96', 'cpd21_severity', 'cpd21_location', 'cpd63_severity', 'cpd63_location']
+  gated pool: min 5 median 105 max 221 names/day
+  115 monthly decision dates 2017-01-31 -> 2026-07-24
+walk-forward: 10 folds, seeds (0, 1, 2), train cost 20 bps/|dw|
+  fold 2017: train 285 val 52 test 12 (trained through 2016-12-30)
+  fold 2018: train 390 val 71 test 12 (trained through 2017-12-29)
+  fold 2019: train 495 val 89 test 12 (trained through 2018-12-31)
+  fold 2020: train 598 val 108 test 12 (trained through 2019-12-30)
+  fold 2021: train 705 val 126 test 12 (trained through 2020-12-30)
+  fold 2022: train 810 val 145 test 12 (trained through 2021-12-30)
+  fold 2023: train 915 val 164 test 12 (trained through 2022-12-29)
+  fold 2024: train 1020 val 182 test 12 (trained through 2023-12-28)
+  fold 2025: train 1126 val 201 test 12 (trained through 2024-12-31)
+  fold 2026: train 1232 val 219 test 7 (trained through 2025-12-30)
+    fold 2017 seed 0: 9 epochs, best val Sharpe 0.080 @ epoch 0
+    fold 2017 seed 1: 9 epochs, best val Sharpe 0.082 @ epoch 0
+    fold 2017 seed 2: 9 epochs, best val Sharpe 0.092 @ epoch 0
+    fold 2018 seed 0: 9 epochs, best val Sharpe 3.874 @ epoch 0
+    fold 2018 seed 1: 13 epochs, best val Sharpe 3.950 @ epoch 4
+    fold 2018 seed 2: 9 epochs, best val Sharpe 3.880 @ epoch 0
+    fold 2019 seed 0: 16 epochs, best val Sharpe 0.129 @ epoch 7
+    fold 2019 seed 1: 30 epochs, best val Sharpe 0.102 @ epoch 21
+    fold 2019 seed 2: 29 epochs, best val Sharpe 0.206 @ epoch 20
+    fold 2020 seed 0: 24 epochs, best val Sharpe 0.990 @ epoch 15
+    fold 2020 seed 1: 17 epochs, best val Sharpe 0.759 @ epoch 8
+    fold 2020 seed 2: 9 epochs, best val Sharpe 0.591 @ epoch 0
+    fold 2021 seed 0: 22 epochs, best val Sharpe 1.061 @ epoch 13
+    fold 2021 seed 1: 16 epochs, best val Sharpe 0.789 @ epoch 7
+    fold 2021 seed 2: 11 epochs, best val Sharpe 0.656 @ epoch 2
+    fold 2022 seed 0: 9 epochs, best val Sharpe 4.173 @ epoch 0
+    fold 2022 seed 1: 10 epochs, best val Sharpe 4.193 @ epoch 1
+    fold 2022 seed 2: 9 epochs, best val Sharpe 4.154 @ epoch 0
+    fold 2023 seed 0: 9 epochs, best val Sharpe 1.043 @ epoch 0
+    fold 2023 seed 1: 9 epochs, best val Sharpe 1.068 @ epoch 0
+    fold 2023 seed 2: 9 epochs, best val Sharpe 1.069 @ epoch 0
+    fold 2024 seed 0: 9 epochs, best val Sharpe 2.525 @ epoch 0
+    fold 2024 seed 1: 11 epochs, best val Sharpe 2.600 @ epoch 2
+    fold 2024 seed 2: 12 epochs, best val Sharpe 2.587 @ epoch 3
+    fold 2025 seed 0: 21 epochs, best val Sharpe 2.698 @ epoch 12
+    fold 2025 seed 1: 11 epochs, best val Sharpe 2.585 @ epoch 2
+    fold 2025 seed 2: 11 epochs, best val Sharpe 2.538 @ epoch 2
+    fold 2026 seed 0: 17 epochs, best val Sharpe 0.477 @ epoch 8
+    fold 2026 seed 1: 24 epochs, best val Sharpe 0.568 @ epoch 15
+    fold 2026 seed 2: 16 epochs, best val Sharpe 0.460 @ epoch 7
+running books through the engine ...
+  dmn_ensemble       [groww ] CAGR  19.97%  Sharpe 1.178  MaxDD  -36.0%
+  dmn_ensemble       [stress] CAGR  19.54%  Sharpe 1.156  MaxDD  -36.0%
+  dmn_rank_top8_ew   [groww ] CAGR  27.04%  Sharpe 1.346  MaxDD  -39.2%
+  dmn_rank_top8_ew   [stress] CAGR  25.50%  Sharpe 1.282  MaxDD  -40.2%
+  ctrl_ew_top8       [groww ] CAGR  27.55%  Sharpe 1.325  MaxDD  -35.6%
+  ctrl_ew_top8       [stress] CAGR  26.20%  Sharpe 1.272  MaxDD  -36.7%
+  ctrl_ew_top30      [groww ] CAGR  17.81%  Sharpe 1.090  MaxDD  -37.7%
+  ctrl_ew_top30      [stress] CAGR  17.55%  Sharpe 1.077  MaxDD  -37.5%
+  ctrl_ivol_top30    [groww ] CAGR  17.35%  Sharpe 1.077  MaxDD  -38.3%
+  ctrl_ivol_top30    [stress] CAGR  17.10%  Sharpe 1.064  MaxDD  -38.1%
+  check_mom_lowvol8  [groww ] CAGR  29.84%  Sharpe 1.389  MaxDD  -35.7%
+  check_mom_lowvol8  [stress] CAGR  28.46%  Sharpe 1.336  MaxDD  -36.7%
+  dmn_seed0          [groww ] CAGR  21.49%  Sharpe 1.235  MaxDD  -34.0%
+  dmn_seed0          [stress] CAGR  20.93%  Sharpe 1.208  MaxDD  -34.1%
+  dmn_seed1          [groww ] CAGR  19.89%  Sharpe 1.150  MaxDD  -37.2%
+  dmn_seed1          [stress] CAGR  19.40%  Sharpe 1.126  MaxDD  -37.2%
+  dmn_seed2          [groww ] CAGR  18.35%  Sharpe 1.098  MaxDD  -37.3%
+  dmn_seed2          [stress] CAGR  17.97%  Sharpe 1.079  MaxDD  -37.3%
+
+HARNESS CHECK -- mom_lowvol top-8 rebuilt inside this study
+  published  CAGR 28.89%  Sharpe 1.438  MaxDD -35.64%
+  rebuilt    CAGR 29.84%  Sharpe 1.389  MaxDD -35.72%
+  -> OK: CAGR gap 0.95 pp (tolerance 1.5), drawdown gap 0.08 pp (tolerance 1.0)
+
+diagnostics ...
+
+==============================================================================
+dmn_ensemble       CAGR  19.97%  Sharpe 1.178  MaxDD  -36.0%
+dmn_rank_top8_ew   CAGR  27.04%  Sharpe 1.346  MaxDD  -39.2%
+ctrl_ew_top8       CAGR  27.55%  Sharpe 1.325  MaxDD  -35.6%
+ctrl_ew_top30      CAGR  17.81%  Sharpe 1.090  MaxDD  -37.7%
+ctrl_ivol_top30    CAGR  17.35%  Sharpe 1.077  MaxDD  -38.3%
+concentration: mean L1-from-uniform 0.337, effective N 24.4 of 30, max weight 0.069
+seed Sharpe range 0.137 (1.235, 1.150, 1.098)
+wrote /Users/mananagarwal/Desktop/consolidated momentum/backtest/dmn_stock/outputs and /Users/mananagarwal/Desktop/consolidated momentum/backtest/outputs/wf_dmn_stock  (616s)

@@ -1,0 +1,21 @@
+loading 2295 ever-members of top1000 (top500+501_750+751_1000) from all_market_adjusted.parquet
+  store: 2295 symbols with bars in window
+  eligible names/day: min 580 median 984 max 1000
+  sessions 2016-01-01 -> 2026-07-24 (2610)
+9 parameter combos x 9 folds (expanding train from 2016-01-01, 12m tests)
+  fold 1/9 [2018-01-01..2018-12-31]: chose w6m0.5_n10 (train sharpe 1.79) -> OOS -11.5%
+  fold 2/9 [2019-01-01..2019-12-31]: chose w6m0.5_n10 (train sharpe 1.10) -> OOS +10.8%
+  fold 3/9 [2020-01-01..2020-12-31]: chose w6m0.5_n10 (train sharpe 0.95) -> OOS +21.3%
+  fold 4/9 [2021-01-01..2021-12-31]: chose w6m0.5_n20 (train sharpe 1.10) -> OOS +33.3%
+  fold 5/9 [2022-01-01..2022-12-31]: chose w6m0.9_n15 (train sharpe 1.25) -> OOS -25.8%
+  fold 6/9 [2023-01-01..2023-12-31]: chose w6m0.7_n20 (train sharpe 0.90) -> OOS +41.6%
+  fold 7/9 [2024-01-01..2024-12-31]: chose w6m0.7_n20 (train sharpe 1.05) -> OOS +30.2%
+  fold 8/9 [2025-01-01..2025-12-31]: chose w6m0.7_n20 (train sharpe 1.13) -> OOS -10.2%
+  fold 9/9 [2026-01-01..2026-07-24]: chose w6m0.9_n15 (train sharpe 0.94) -> OOS +16.9%
+hindsight reference: best single parameter set over the whole span
+  w6m0.7_n20: CAGR 20.2168%  Sharpe 0.9284  MaxDD -43.6322%
+
+Stitched OOS 2018-01-01 -> 2026-07-24: CAGR 10.07%  Sharpe 0.54  MaxDD -48.4%
+Sub-slice 2020-07-01 -> 2026-07-24: CAGR 18.60%  Sharpe 0.86  MaxDD -41.6%
+wrote outputs/wf_ram15_top1000  (37s)
+total 42s
