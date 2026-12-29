@@ -11,6 +11,53 @@ also installable directly into this repository.
 > Research software only. Historical results are hypothetical, dividends are
 > excluded, and nothing here is investment advice.
 
+## Explore the historical backtests
+
+[Open the interactive explorer](https://www.mananagarwal.in/ai-tinkering/backtests/)
+or run it on your machine. The five files in [explorer/site](explorer/site/)
+contain the published daily portfolio values and do not require a market data
+download, a broker account or a separate application server.
+
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1 --directory explorer/site
+```
+
+Open [the local explorer](http://127.0.0.1:8000/) and choose two strategies.
+Select **All sizes** to compare liquidity universes. The chart tracks ₹100
+from the first close in your selected period. Change the dates to recompute
+returns and risk, inspect calendar returns or switch to drawdowns. You can
+download the daily comparison and the filtered strategy table as CSV.
+
+The archive spans 3,598 common trading sessions from 2 January 2012 through
+24 July 2026. It contains 15 G15 matrix runs using information available at
+each decision, three repaired Weinstein Stage 2 runs and one G16 Top 500
+equity-and-gold study. Three additional multi-timeframe studies used sector
+labels with hindsight. The explorer keeps those studies out of the rankings
+and displays them only when requested.
+
+All 22 runs use the same historical window, 15 walk-forward folds, Groww-style
+charges and five basis points of slippage. The Top 500, 750 and 1,000
+universes rank stocks by liquidity. These portfolios exclude dividends
+and full market-impact constraints. Researchers repeatedly inspected this
+window. It cannot provide independent confirmation of future performance.
+
+### Rebuild and verify the explorer
+
+```sh
+python3 explorer/build.py
+python3 -m unittest discover -s explorer -p 'test_explorer.py' -v
+```
+
+The builder uses only the Python standard library. It checks the SHA-256
+digests of the selected run summaries and equity curves against their
+artifact manifests, verifies alignment across daily calendars and compares
+three full-period measures with the published reports. It packages daily
+strategy net asset values rounded to ten decimal places, without individual
+security prices or trade logs. The browser calculations use the
+[shared metrics conventions](backtest/metrics_contract.py). Periods shorter
+than 365 days show total return in place of CAGR. Installing Node enables
+an additional test of all 22 browser calculations against the reports.
+
 ## What is included
 
 - Sixteen strategy definitions and one stable strategy registry.

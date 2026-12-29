@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Momentum backtests · Indian equities</title>
+<link rel="stylesheet" href="./style.css">
+<script src="./history.js" defer></script>
+<script src="./metrics.js" defer></script>
+<script src="./app.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 31 22" width="31" height="22" aria-hidden="true"><path d="M1 17L9 11L15 15L28 2" stroke="#176054" stroke-width="3" fill="none"/><path d="M1 8L9 4L15 10L28 17" stroke="#ad5226" stroke-width="3" fill="none"/></svg>
+      Momentum Strats
+    </div>
+    <a href="https://github.com/manan0308/momentum-strats/blob/main/results/TOP_STRATEGIES_MATRIX.md">Research report ↗</a>
+  </header>
+  <section class="intro">
+    <div class="eyebrow">Indian equities · 2 Jan 2012 – 24 Jul 2026</div>
+    <h1>Momentum backtests</h1>
+    <p>Compare growth and drawdowns across liquidity-ranked stock universes. These historical portfolios include trading costs and exclude dividends. Researchers used this period to develop the strategies.</p>
+  </section>
+  <noscript>Enable JavaScript to compare the archived daily backtests.</noscript>
+  <section aria-label="Filters" class="filters">
+    <label>Universe
+      <select id="universe"><option value="">All sizes</option><option value="500">Top 500</option><option value="750">Top 750</option><option value="1000" selected>Top 1,000</option></select>
+    </label>
+    <label>From<input id="start" type="date" required></label>
+    <label>Through<input id="end" type="date" required></label>
+    <div class="group" id="periods" role="group" aria-label="Choose a trailing period">
+      <button data-years="1">1Y</button><button data-years="3">3Y</button><button data-years="5">5Y</button><button data-years="10">10Y</button><button data-years="0">All</button>
+    </div>
+  </section>
+  <div id="error" role="alert" hidden></div>
+  <div class="subfilters">
+    <span id="window"></span>
+    <label class="check"><input type="checkbox" id="diagnostic">Include hindsight studies</label>
+  </div>
+  <p class="warning" id="warning" hidden>Multi-timeframe strength uses static sector labels outside the historical coverage. This can introduce future information. Those runs appear separately from the ranking.</p>
+  <section class="pair" aria-label="Strategies in comparison">
+    <article class="a">
+      <div class="pick"><b>A</b><select id="A" aria-label="Strategy A"></select></div>
+      <dl id="statsA"></dl>
+    </article>
+    <article class="b">
+      <div class="pick"><b>B</b><select id="B" aria-label="Strategy B"></select></div>
+      <dl id="statsB"></dl>
+    </article>
+  </section>
+  <section aria-label="Daily portfolio comparison">
+    <div class="row graphhead">
+      <h2 id="graphTitle">Growth of ₹100</h2>
+      <div class="group" id="modes" role="group" aria-label="Chart display">
+        <button data-mode="growth" aria-pressed="true">Growth</button>
+        <button data-mode="log" aria-pressed="false">Log scale</button>
+        <button data-mode="loss" aria-pressed="false">Drawdown</button>
+      </div>
+    </div>
+    <div id="plot">
+      <canvas id="graph" tabindex="0" role="img" aria-label="Daily strategy chart. Use left and right arrow keys to inspect trading dates."></canvas>
+      <div id="tip" hidden></div>
+    </div>
+    <div class="row chartfoot">
+      <span id="chartNote"></span>
+      <button class="link" id="downloadPair">Download daily curves ↓</button>
+    </div>
+    <details id="annual">
+      <summary>Calendar returns and strategy rules</summary>
+      <div class="notes"><p class="a" id="ruleA"></p><p class="b" id="ruleB"></p></div>
+      <div class="scroll"><table id="years"><thead></thead><tbody></tbody></table></div>
+      <p>Returns compound from each preceding year’s final close, starting at the selected first close. The first and last years may be partial.</p>
+    </details>
+  </section>
+  <section class="ranking">
+    <div class="row"><h2>Strategy results</h2><button class="link" id="downloadRanks">Download results ↓</button></div>
+    <div class="row sortrow">
+      <p id="rankNote"></p>
+      <label class="inline">Sort by
+        <select id="order">
+          <option value="cagr">CAGR</option><option value="total">Total return</option>
+          <option value="sharpe">Sharpe</option><option value="dd">Smallest drawdown</option>
+          <option value="vol">Lowest volatility</option>
+        </select>
+      </label>
+    </div>
+    <div class="scroll">
+      <table id="ranking">
+        <thead><tr><th>Strategy</th><th>Universe</th><th>Return</th><th>CAGR</th><th>Sharpe</th><th>Max drawdown</th><th>Volatility</th><th>Compare</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="note">Click a strategy name to inspect the source run. Select A or B to add it to the chart. Stage 2 uses the repaired 150-day moving-average exit. Equity + gold is a separate Top 500 allocation study.</p>
+  </section>
+  <details class="method">
+    <summary>How to read these backtests</summary>
+    <p>The results follow continuous portfolios over 15 walk-forward test periods. Each used earlier data to select parameters. Repeated inspection makes these research results unsuitable as independent validation. They are hypothetical and cannot predict future returns.</p>
+    <p>Top 500, 750 and 1,000 are point-in-time liquidity universes. Nifty index membership is a different screen. The models include Groww-style fees and five basis points of slippage. They exclude dividends and do not model full liquidity and market-impact constraints.</p>
+    <p>The chart starts at ₹100 on the selected first session. CAGR annualises the growth over elapsed days using 365.25 days a year. For periods shorter than a year, only the total return is shown in place of CAGR. Sharpe divides mean daily return by its sample standard deviation and annualises by √252 at a zero risk-free rate. Volatility is annualised by the same factor. Drawdown measures the decline from the highest close reached so far within the selected dates.</p>
+    <p>The nested equity and gold study selected no gold in 14 test periods and 20% in the final partial period. Its result cannot be attributed to a fixed gold weight.</p>
+    <p><a href="https://github.com/manan0308/momentum-strats/blob/main/results/TOP_STRATEGIES_MATRIX.md">Common-window matrix</a> · <a href="https://github.com/manan0308/momentum-strats/blob/main/results/reports/CHAMPION_NESTED_G16_REPORT.md">Nested gold study</a> · <a href="https://github.com/manan0308/momentum-strats/blob/main/backtest/metrics_contract.py">Metric definitions</a></p>
+  </details>
+  <footer>Historical research only. No live prices, trading or investment advice.</footer>
+</main>
+</body>
+</html>
