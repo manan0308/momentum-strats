@@ -103,6 +103,7 @@ class Suite:
 SUITES: Final[tuple[Suite, ...]] = (
     Suite("harness", PYTEST, "tests/test_run_tests.py",
           note="runner inventory, selection, and harness contracts"),
+    Suite("explorer", PYTEST, "explorer/test_explorer.py"),
     Suite("backtest", PYTEST, "backtest/tests"),
     Suite("pipeline", PYTEST, "backtest/pipeline/tests",
           note="the drop-in pipeline: contract, adapters, equivalence with the studies"),

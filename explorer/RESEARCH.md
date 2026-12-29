@@ -21,30 +21,56 @@ All paths and terminal commands assume the repository root.
 Unsupported Top 1,500 artifacts, disposable caches, raw provider downloads and
 superseded bulky output directories are not included.
 
-## Working with the original environment
+## Install the research tools
 
-The historical lock in [requirements.txt](../requirements.txt) records the
-versions used for the published research. Several versions have since
-received security advisories, including PyArrow, requests, pytest, pypdf,
-Torch and DuckDB. Review and update dependencies before creating a fresh
-environment. Do not use the historical lock on a public server or process
-untrusted data with it. Keep any reproduction of the exact environment
-isolated. The [browser explorer](../README.md) needs none of these packages.
+Use Python 3.12.9 and a clean virtual environment. The [requirements](../requirements.txt)
+include PyTorch for the ML studies and the Modal client for local worker
+contract tests. Those tests can check the frozen data pointer without
+starting a cloud job.
 
-The optional [Modal worker](../modal_backtests.py) also pins historical
-PyArrow and requests releases. Update and validate the image separately
-before starting a cloud job. A cloud account and paid compute are optional.
-
-The original repository harness expects Python 3.12.9. With a reviewed
-research environment active, run these commands from the repository root
-to install the [frozen dataset](https://github.com/manan0308/india-nifty-momentum-backtest/releases/tag/data-20260812)
-and test the full engine. The installer verifies the release archive and
-the generation manifest. The full engine needs additional disk space.
-
-```bash
-python3 scripts/install_dataset.py
-./momentum test
+```sh
+python3.12 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m pip check
+./momentum test -k explorer
 ```
+
+Most engine tests additionally require the
+[frozen dataset](https://github.com/manan0308/india-nifty-momentum-backtest/releases/tag/data-20260812).
+Use a `tar` installation that can unpack Zstandard archives. The installer
+checks the release archive and each generation file. To reuse a downloaded
+archive, pass `--archive path/to/file.tar.zst` to the installer.
+
+```sh
+python scripts/install_dataset.py
+python scripts/install_dataset.py --verify-only
+mkdir -p work/test-scratch
+export TMPDIR="$PWD/work/test-scratch"
+./momentum test --list
+./momentum test -k pipeline
+```
+
+The scratch directory keeps test artifacts out of system paths such as
+`/tmp`, which the publication checks deliberately reject as staging areas.
+
+Run `./momentum test` for the complete suite, including the local web server
+and optional network tests. The screener suite checks network availability
+and may request market data. Use the suite selector for targeted checks.
+The runner uses each suite’s native harness, including script-based ML tests.
+
+## Reproducing the published research
+
+The [original dependency pins](https://github.com/manan0308/momentum-strats/blob/9b68b486039a3b0c5ede46bbaeeb0a48c747a266/requirements.txt)
+and [original Modal image](https://github.com/manan0308/momentum-strats/blob/9b68b486039a3b0c5ede46bbaeeb0a48c747a266/modal_backtests.py)
+document the historical environment. Several of those package versions now
+have security advisories. Use the current requirements for fresh installs.
+
+The published curves and reports were preserved. Updated numerical libraries
+can affect subsequent runs. Verify any reproductions independently before
+comparing them with the archived reports. The optional cloud worker needs
+a separate Modal account and may incur charges. The browser explorer needs
+none of these dependencies.
 
 ## Run strategies
 

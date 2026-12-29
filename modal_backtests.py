@@ -114,11 +114,11 @@ image = (
     .pip_install(
         "pandas==2.2.3",
         "numpy==2.1.3",
-        "pyarrow==22.0.0",
+        "pyarrow==23.0.1",
         "matplotlib==3.10.8",
         "scipy==1.16.3",
         "scikit-learn==1.8.0",
-        "requests==2.32.5",
+        "requests==2.33.0",
         "python-dateutil==2.9.0.post0",
     )
     .add_local_dir(
@@ -127,6 +127,8 @@ image = (
         copy=True,
         ignore=[
             ".git/**",
+            ".venv/**",
+            "work/**",
             "data/**",
             "backtest/outputs/**",
             "results/**",

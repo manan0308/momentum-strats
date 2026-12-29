@@ -61,9 +61,13 @@ python3 explorer/build.py
 python3 -m unittest discover -s explorer -p 'test_explorer.py' -v
 ```
 
-See the [full research engine guide](explorer/RESEARCH.md) for the strategy
-catalogue, frozen dataset, original commands and evidence behind the reports.
-The original [Python dependency lock](requirements.txt) and
-[optional Modal worker image](modal_backtests.py) preserve historical versions
-with known security advisories. Review and update those dependencies before
-any fresh install or cloud run. The explorer and its builder use neither.
+## Work with the research engine
+
+The [research guide](explorer/RESEARCH.md) covers the Python 3.12 setup,
+the frozen dataset, strategy commands and evidence behind the reports.
+The current [dependencies](requirements.txt) and [Modal worker](modal_backtests.py)
+include maintenance updates. The published results are unchanged. For
+historical provenance, see the original
+[dependency pins](https://github.com/manan0308/momentum-strats/blob/9b68b486039a3b0c5ede46bbaeeb0a48c747a266/requirements.txt)
+and [worker definition](https://github.com/manan0308/momentum-strats/blob/9b68b486039a3b0c5ede46bbaeeb0a48c747a266/modal_backtests.py).
+Those archived versions have known security advisories.

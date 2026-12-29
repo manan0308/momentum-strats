@@ -13,7 +13,7 @@ import pytest
 
 
 REPO = Path(__file__).resolve().parents[1]
-IGNORED_INVENTORY_ROOTS = {".git", "work"}
+IGNORED_INVENTORY_ROOTS = {".git", ".venv", "work"}
 SPEC = importlib.util.spec_from_file_location("repo_run_tests", REPO / "run_tests.py")
 assert SPEC and SPEC.loader
 RUNNER = importlib.util.module_from_spec(SPEC)
@@ -113,6 +113,6 @@ def test_reproducible_environment_is_pinned() -> None:
         for line in (REPO / "requirements.txt").read_text().splitlines()
         if line.split("#", 1)[0].strip()
     ]
-    assert "pytest==8.4.2" in lines
+    assert "pytest==9.0.3" in lines
     assert all("==" in line for line in lines), f"unpinned requirements: {lines}"
     assert RUNNER.environment_error() is None
