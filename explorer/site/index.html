@@ -32,22 +32,22 @@
     <label>From<input id="start" type="date" required></label>
     <label>Through<input id="end" type="date" required></label>
     <div class="group" id="periods" role="group" aria-label="Choose a trailing period">
-      <button data-years="1">1Y</button><button data-years="3">3Y</button><button data-years="5">5Y</button><button data-years="10">10Y</button><button data-years="0">All</button>
+      <button data-years="1" aria-label="Trailing year">1Y</button><button data-years="3" aria-label="Trailing 3 years">3Y</button><button data-years="5" aria-label="Trailing 5 years">5Y</button><button data-years="10" aria-label="Trailing 10 years">10Y</button><button data-years="0">All</button>
     </div>
   </section>
   <div id="error" role="alert" hidden></div>
   <div class="subfilters">
-    <span id="window"></span>
+    <span id="window" role="status"></span>
     <label class="check"><input type="checkbox" id="diagnostic">Include hindsight studies</label>
   </div>
   <p class="warning" id="warning" hidden>Multi-timeframe strength uses static sector labels outside the historical coverage. This can introduce future information. Those runs appear separately from the ranking.</p>
   <section class="pair" aria-label="Strategies in comparison">
     <article class="a">
-      <div class="pick"><b>A</b><select id="A" aria-label="Strategy A"></select></div>
+      <div class="pick"><b>A</b><div class="picker"><span id="nameA" aria-hidden="true"></span><select id="A" aria-label="Strategy A"></select></div></div>
       <dl id="statsA"></dl>
     </article>
     <article class="b">
-      <div class="pick"><b>B</b><select id="B" aria-label="Strategy B"></select></div>
+      <div class="pick"><b>B</b><div class="picker"><span id="nameB" aria-hidden="true"></span><select id="B" aria-label="Strategy B"></select></div></div>
       <dl id="statsB"></dl>
     </article>
   </section>
@@ -61,8 +61,16 @@
       </div>
     </div>
     <div id="plot">
-      <canvas id="graph" tabindex="0" role="img" aria-label="Daily strategy chart. Use left and right arrow keys to inspect trading dates."></canvas>
+      <canvas id="graph" tabindex="0" role="slider" aria-labelledby="graphTitle" aria-describedby="hint" aria-valuemin="0" aria-orientation="horizontal"></canvas>
       <div id="tip" hidden></div>
+    </div>
+    <div class="inspect">
+      <p id="hint">Tap the chart or use the arrow keys to inspect a trading day.</p>
+      <div class="group" id="step" role="group" aria-label="Inspect trading days">
+        <button id="previous" aria-label="Previous trading day" aria-controls="graph">‹</button>
+        <button id="next" aria-label="Next trading day" aria-controls="graph">›</button>
+      </div>
+      <span class="sr-only" id="readout" role="status"></span>
     </div>
     <div class="row chartfoot">
       <span id="chartNote"></span>
@@ -71,7 +79,10 @@
     <details id="annual">
       <summary>Calendar returns and strategy rules</summary>
       <div class="notes"><p class="a" id="ruleA"></p><p class="b" id="ruleB"></p></div>
-      <div class="scroll"><table id="years"><thead></thead><tbody></tbody></table></div>
+      <table id="years" aria-label="Calendar returns">
+        <thead><tr><th scope="col">Year</th><th scope="col">A</th><th scope="col">B</th></tr></thead>
+        <tbody></tbody>
+      </table>
       <p>Returns compound from each preceding year’s final close, starting at the selected first close. The first and last years may be partial.</p>
     </details>
   </section>
@@ -88,12 +99,12 @@
       </label>
     </div>
     <div class="scroll">
-      <table id="ranking">
+      <table id="ranking" aria-label="Strategy results">
         <thead><tr><th>Strategy</th><th>Universe</th><th>Return</th><th>CAGR</th><th>Sharpe</th><th>Max drawdown</th><th>Volatility</th><th>Compare</th></tr></thead>
         <tbody></tbody>
       </table>
     </div>
-    <p class="note">Click a strategy name to inspect the source run. Select A or B to add it to the chart. Stage 2 uses the repaired 150-day moving-average exit. Equity + gold is a separate Top 500 allocation study.</p>
+    <p class="note">Select a strategy name to inspect the source run. Select A or B to add it to the chart. Stage 2 uses the repaired 150-day moving-average exit. Equity + gold is a separate Top 500 allocation study.</p>
   </section>
   <details class="method">
     <summary>How to read these backtests</summary>

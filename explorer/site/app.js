@@ -62,7 +62,10 @@ function refresh(){
 function pick(pos,id,scroll=false){
   if(selection[1-pos]===id)selection[1-pos]=selection[pos];
   selection[pos]=id;compare();
-  if(scroll)document.querySelector(".pair").scrollIntoView({block:"start"});
+  if(scroll){
+    $(letters[pos]).focus({preventScroll:true});
+    document.querySelector(".pair").scrollIntoView({block:"start"});
+  }
 }
 for(const id of ["universe","diagnostic"])$(id).onchange=refresh;
 letters.forEach((id,pos)=>$(id).onchange=()=>pick(pos,+$(id).value));
@@ -70,6 +73,7 @@ const pair=()=>selection.map(id=>items.find(x=>x.id===id));
 function compare(){
   pair().forEach((r,i)=>{
     const id=letters[i];$(id).value=r.id;
+    $("name"+id).textContent=name(r.run);
     const metrics=$("stats"+id);metrics.replaceChildren();
     const tiles=[["Final ₹",num(r.growth.at(-1))],
       r.cagr===null?["Return",percent(r.total)]:["CAGR",percent(r.cagr)],
@@ -77,23 +81,23 @@ function compare(){
     for(const [label,value] of tiles){
       const tile=document.createElement("div");tile.append(create("dt",label),create("dd",value));metrics.append(tile);
     }
-    $("rule"+id).textContent=id+" · "+r.run.description+" Deepest drawdown on "+when(r.trough)+".";
+    $("rule"+id).textContent=id+" · "+name(r.run)+". "+r.run.description+" Deepest drawdown on "+when(r.trough)+".";
   });
   renderYears();renderRanking();cursor=null;draw();
 }
 function renderYears() {
   const table=$("years"),annual=pair().map(group=>calendar(group,dates,first,last));
-  table.tHead.replaceChildren();table.tBodies[0].replaceChildren();
-  const head=table.tHead.insertRow();
-  head.append(create("th","Strategy"));
-  for(const year of annual[0].keys())head.append(create("th",year));
-  annual.forEach((series,pos)=>{
-    const row=table.tBodies[0].insertRow();
-    row.insertCell().textContent=letters[pos];
-    for(const change of series.values()){
-      const td=row.insertCell();td.textContent=percent(change);td.style.color=change>=0?colors[0]:colors[1];
+  const body=table.tBodies[0];body.replaceChildren();
+  for(const year of annual[0].keys()){
+    const row=body.insertRow();
+    row.insertCell().textContent=year;
+    for(const series of annual){
+      const change=series.get(year);
+      const td=row.insertCell();
+      td.textContent=percent(change);
+      td.style.color=change>=0?colors[0]:colors[1];
     }
-  });
+  }
 }
 function renderRanking(){
   const by=$("order").value;
@@ -111,10 +115,12 @@ function renderRanking(){
     const tr=table.insertRow(),active=selection.indexOf(r.id);
     if(active>=0)tr.className="chosen "+letters[active].toLowerCase();
     const link=create("a",r.run.name);link.href=source+r.run.directory;
+    link.setAttribute("aria-label",name(r.run)+" source run");
     tr.insertCell().append(link);tr.insertCell().textContent="Top "+num(r.run.size,0);
     for(const [label,key] of [["Return","total"],["CAGR","cagr"],["Sharpe","sharpe"],["Max fall","dd"],["Vol.","vol"]]){
-      const cell=tr.insertCell();cell.dataset.short=label;
-      cell.textContent=key==="sharpe"?num(r[key]):percent(r[key]);
+      const cell=tr.insertCell(),text=key==="sharpe"?num(r[key]):percent(r[key]);
+      const title=create("span",label);title.className="metric-label";
+      cell.append(title,text);
     }
     const actions=tr.insertCell();
     letters.forEach((letter,i)=>{
@@ -165,7 +171,8 @@ function draw(){
     c.strokeStyle="#dbe2df";c.lineWidth=1;c.beginPath();c.moveTo(left,yy);c.lineTo(w-right,yy);c.stroke();
   }
   c.textBaseline="bottom";c.textAlign="center";
-  const ticks=Math.min(m,Math.max(1,Math.floor(width/108)));
+  // Endpoint labels extend inward. Reserve an extra label's width.
+  const ticks=Math.min(m,Math.max(1,Math.floor(width/100)-1));
   for(let j=0;j<=ticks;j++){
     const i=Math.round(j*m/ticks);
     c.textAlign=j===0?"left":j===ticks?"right":"center";
@@ -175,6 +182,11 @@ function draw(){
     c.beginPath();c.strokeStyle=colors[j];c.lineWidth=1.8;c.lineJoin="round";
     s.forEach((n,i)=>{if(i)c.lineTo(x(i),y(n));else c.moveTo(x(i),y(n));});c.stroke();
   });
+  canvas.setAttribute("aria-valuemax",String(m));
+  canvas.setAttribute("aria-valuenow",String(cursor??m));
+  const at=cursor??m;
+  const readout=when(first+at)+" · "+series.map((s,j)=>letters[j]+" "+(isLoss?percent(s[at]):rupee(s[at]))).join(" · ");
+  canvas.setAttribute("aria-valuetext",readout);
   tip.hidden=cursor===null;
   if(cursor!==null){
     const xx=x(cursor);
@@ -188,21 +200,38 @@ function draw(){
     tip.style.top="9px";tip.style.left=Math.max(1,Math.min(w-tip.offsetWidth,xx>w/2?xx-tip.offsetWidth-10:xx+10))+"px";
   }
 }
-canvas.onpointermove=e=>{
+canvas.onpointerdown=canvas.onpointermove=e=>{
   const width=canvas.clientWidth-left-right;
   cursor=Math.round((last-first)*Math.max(0,Math.min(1,(e.clientX-canvas.getBoundingClientRect().left-left)/width)));
   draw();
 };
-canvas.onpointerleave=canvas.onblur=()=>{cursor=null;draw();};
-canvas.onkeydown=e=>{
-  if(!["ArrowLeft","ArrowRight","Home","End","Escape"].includes(e.key))return;
-  e.preventDefault();
-  if(e.key==="Escape")cursor=null;
-  else if(e.key==="Home")cursor=0;
-  else if(e.key==="End")cursor=last-first;
-  else cursor=Math.max(0,Math.min(last-first,(cursor??0)+(e.key==="ArrowLeft"?-1:1)));
-  draw();
+canvas.onpointerleave=e=>{
+  if(e.pointerType==="mouse"&&document.activeElement!==canvas){cursor=null;draw();}
 };
+document.addEventListener("pointerdown",e=>{
+  if(cursor!==null&&!e.target.closest("#graph,#step")){cursor=null;draw();}
+});
+function inspect(key){
+  if(key==="Escape")cursor=null;
+  else if(key==="Home")cursor=0;
+  else if(key==="End")cursor=last-first;
+  else {
+    const previous=key==="ArrowLeft"||key==="ArrowDown";
+    cursor=cursor===null?(previous?last-first:0):
+      Math.max(0,Math.min(last-first,cursor+(previous?-1:1)));
+  }
+  draw();
+}
+canvas.onkeydown=e=>{
+  if(!["ArrowLeft","ArrowRight","ArrowUp","ArrowDown","Home","End","Escape"].includes(e.key))return;
+  e.preventDefault();inspect(e.key);
+};
+for(const [id,key] of [["previous","ArrowLeft"],["next","ArrowRight"]]){
+  $(id).onclick=()=>{
+    inspect(key);
+    $("readout").textContent=canvas.getAttribute("aria-valuetext");
+  };
+}
 document.querySelectorAll("[data-mode]").forEach(b=>b.onclick=()=>{
   mode=b.dataset.mode;cursor=null;
   document.querySelectorAll("[data-mode]").forEach(k=>k.setAttribute("aria-pressed",String(k===b)));draw();

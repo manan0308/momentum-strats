@@ -1,4 +1,6 @@
-# Tested lock for Python 3.12.9 (also pinned in .python-version).
+# Historical research lock for Python 3.12.9. Some pins now have advisories.
+# The explorer needs none of these packages. See explorer/RESEARCH.md
+# before creating a fresh environment or running the original engine.
 pandas==2.2.3
 numpy==2.1.3
 pyarrow==22.0.0
