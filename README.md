@@ -1,12 +1,28 @@
 # Momentum Strats
 
-**[Open the backtest explorer](https://www.mananagarwal.in/ai-tinkering/backtests/)** · [All apps](https://www.mananagarwal.in/apps/)
+**[Open the backtest explorer](https://www.mananagarwal.in/ai-tinkering/backtests/)** · [AI Projects](https://www.mananagarwal.in/ai-tinkering/)
 
 How much did ₹100 grow under two Indian equity momentum strategies, and how
 far did each portfolio fall along the way? Compare **19 ranked historical
 runs** over **3,598 trading sessions from 2 January 2012 to 24 July 2026**.
 The browser uses published daily portfolio values. You need no account, data
 download or broker connection.
+
+## What happened after 24 July?
+
+The **NSE indices** panel tracks 110 trading sessions from the
+[24 July 2026 close](https://archives.nseindia.com/content/indices/ind_close_all_24072026.csv)
+to the [1 January 2027 close](https://archives.nseindia.com/content/indices/ind_close_all_01012027.csv).
+It covers Nifty500 Momentum 50, Nifty 500, Nifty200 Momentum 30, Nifty 50
+and Nifty India Internet. The 1-day, 21-day and full-window price returns
+exclude dividends. Max fall uses every closing high in this period.
+
+All 22 backtests still end on 24 July. The
+[research protocol](explorer/RESEARCH.md#read-before-quoting-a-result)
+requires a strategy to be registered before its first test session.
+The proposed test period [began on 27 July before registration](results/record/ENGINE_V2_MIGRATION.md),
+so the index returns provide market context only. They cannot verify
+how any strategy performed after 24 July.
 
 ## Compare two strategies
 
@@ -60,6 +76,22 @@ to enable the browser calculation check for all 22 portfolios.
 python3 explorer/build.py
 python3 -m unittest discover -s explorer -p 'test_explorer.py' -v
 ```
+
+To verify the separate market panel, use Python 3.10 or later and a cache
+outside the public site. The [report list](explorer/market.sha256) pins
+111 NSE files, including the baseline close. The command checks each
+file’s hash, index dates, high and low bounds, and daily changes against
+the preceding close before comparing the table with the page.
+
+```sh
+python3 explorer/market.py work/index-reports --fetch --check
+```
+
+Omit `--fetch` to reuse a complete offline cache. Omit `--check` to
+rebuild just the market section from that edition. To review a later
+edition, extend the dated checksums, review the end date and session count
+in [market.py](explorer/market.py), then run both sets of checks. This
+process leaves the original strategy curves and rankings untouched.
 
 ## Work with the research engine
 

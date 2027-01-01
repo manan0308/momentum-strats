@@ -171,3 +171,55 @@ footer{margin-top:25px;border-top:1px solid var(--line);padding-top:15px}
  #ranking td:first-child{font-size:15px}
  #ranking td:last-child{margin-right:3px}
 }
+
+/* NSE follow-up is independent of the selectable historical portfolios. */
+.market{border-block:1px solid var(--line);padding:0;margin:0 0 20px}
+.market summary{
+  display:grid;grid-template-columns:1fr auto auto auto;column-gap:clamp(22px,4vw,60px);
+  align-items:center;list-style:none;padding:13px 0;font-size:14px;font-weight:500
+}
+.market summary::-webkit-details-marker{display:none}
+.market summary span:first-child{font-weight:650}
+.market time{display:block;font-weight:400;color:var(--muted);font-size:13px}
+.market summary strong{margin-left:5px;font-size:16px}
+.market summary .market-toggle,.market a{color:var(--ma-colour,var(--a));font-weight:600}
+.market summary .market-toggle::after{
+  content:"";display:inline-block;vertical-align:3px;
+  width:7px;height:7px;border:2px solid currentColor;border-left:none;border-top:none;
+  margin:0 4px 0 10px;transform:rotate(45deg)
+}
+.market[open] .market-toggle::after{transform:rotate(225deg);vertical-align:0}
+.market summary:hover .market-toggle{text-decoration:underline;text-underline-offset:3px}
+.market summary+p{margin-top:0}
+.market table{margin:15px auto}
+.market tbody th{
+  font:600 14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  text-transform:none;letter-spacing:0;background:transparent;color:var(--ink)
+}
+.market td span{display:none}
+.market .sources{display:flex;align-items:center;flex-wrap:wrap;column-gap:20px;font-size:14px;color:var(--muted);padding:4px 0}
+@media(max-width:900px){
+  .market summary{grid-template-columns:1fr auto;gap:7px 12px}
+  .market .market-toggle{grid-area:1/2;justify-self:end}
+  .market summary span:nth-child(3){justify-self:end}
+}
+@media(max-width:630px){
+  .market summary{grid-template-columns:minmax(0,1fr) auto;gap:3px;font-size:14px}
+  .market summary span:first-child{margin-bottom:5px}
+  .market summary span:nth-child(2),.market summary span:nth-child(3){
+    grid-column:1/-1;display:flex;justify-content:space-between;align-items:baseline;width:100%
+  }
+  .market .sources span{width:100%;margin-top:7px}
+  .market table,.market tbody{display:block}
+  .market thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .market tr{display:grid;grid-template-columns:1fr 1fr 1.14fr 1fr;padding:9px 0;border-bottom:1px solid var(--line)}
+  .market tr:first-child{border-top:1px solid var(--line)}
+  .market tbody th{grid-column:1/-1;border:0;padding:0 0 4px}
+  .market td{padding:0;border:0}
+  .market td:nth-child(2){text-align:left}
+  .market td span{display:block;font-size:12px;color:var(--muted)}
+}
+@media(max-width:385px){
+  .market summary span:first-child{grid-column:1/-1}
+  .market summary .market-toggle{grid-area:initial;grid-column:1/-1;margin-top:5px;justify-self:start}
+}

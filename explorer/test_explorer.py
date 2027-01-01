@@ -7,6 +7,8 @@ import unittest
 from pathlib import Path
 
 import build
+import market
+from decimal import Decimal
 
 SITE = Path(__file__).parent / "site"
 
@@ -64,6 +66,42 @@ process.stdout.write(JSON.stringify(results));
                 self.assertIsNone(metrics["shortSharpe"])
                 if run["kind"] == "allocation":
                     self.assertAlmostEqual(metrics["subset"], 31.1449, places=4)
+
+
+
+class MarketTests(unittest.TestCase):
+    def test_report_window_and_separation(self):
+        entries = market.ledger()
+        self.assertEqual(len(entries) - 1, 110)
+        self.assertEqual(entries[0][0].isoformat(), build.extract()["dates"][-1])
+        html = (SITE / "index.html").read_text()
+        panel = html.split(market.BEGIN)[1].split(market.FINISH)[0]
+        self.assertIn(f'datetime="{entries[-1][0]}"', panel)
+        self.assertIn("110 trading sessions", panel)
+        self.assertIn("separate from the strategy results", panel)
+        self.assertEqual(panel.count('<th scope="row">'), len(market.INDICES))
+        for name in market.INDICES:
+            self.assertIn(f'<th scope="row">{name}</th>', panel)
+        for day, _ in (entries[0], entries[-1]):
+            self.assertIn(market.source(day), panel)
+
+    def test_rolling_window_and_maximum_drawdown(self):
+        values = [Decimal(v) for v in [100, 120] + [108]*20 + [135]]
+        self.assertEqual(market.stats(values), ["+25.00%", "+12.50%", "+35.00%", "−10.00%"])
+
+    def test_guard_against_invalid_market_reports(self):
+        header = "Index Name,Index Date,Low Index Value,Closing Index Value,High Index Value,Points Change"
+        rows = [f"{name},01-01-2027,98,101,103,1" for name in market.INDICES]
+        previous = dict.fromkeys(market.INDICES, Decimal(100))
+        def parse(content):
+            raw = "\n".join([header] + content).encode()
+            return market.report(raw, market.END, previous)
+        self.assertEqual(parse(rows), dict.fromkeys(market.INDICES, Decimal(101)))
+        for bad in (rows[:-1], rows + rows[:1], [rows[0].replace("2027", "2026")] + rows[1:],
+                    [rows[0].replace(",101,", ",104,")] + rows[1:],
+                    [rows[0].replace(",101,", ",99,")] + rows[1:]):
+            with self.assertRaises(ValueError):
+                parse(bad)
 
 
 if __name__ == "__main__":

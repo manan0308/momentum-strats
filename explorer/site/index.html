@@ -22,8 +22,31 @@
   <section class="intro">
     <div class="eyebrow">Indian equities · 2 Jan 2012 – 24 Jul 2026</div>
     <h1>Momentum backtests</h1>
-    <p>Compare growth and drawdowns across liquidity-ranked stock universes. These historical portfolios include trading costs and exclude dividends. Researchers used this period to develop the strategies.</p>
+    <p>What would ₹100 have grown to? Pick two strategies to compare returns and the biggest drops along the way. I’ve included trading costs and left out dividends.</p>
   </section>
+  <!-- market:start -->
+  <details class="market" id="market">
+    <summary>
+      <span>NSE indices since 24 Jul 2026 <time datetime="2027-01-01">through 1 Jan 2027</time></span>
+      <span>Nifty500 Momentum 50 <strong>+0.11%</strong></span>
+      <span>Nifty 500 <strong>+3.05%</strong></span>
+      <span class="market-toggle">All five indices</span>
+    </summary>
+    <p>I stopped the backtests on 24 Jul 2026. Here’s how five NSE indices moved over the next 110 trading sessions. These returns are separate from the strategy results below.</p>
+    <table aria-label="NSE price indices from the 24 Jul 2026 close through 1 Jan 2027">
+      <thead><tr><th scope="col">NSE price index</th><th scope="col">1 day</th><th scope="col">21 days</th><th scope="col">Since 24 Jul</th><th scope="col">Max fall</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Nifty500 Momentum 50</th><td><span aria-hidden="true">1 day</span>+0.10%</td><td><span aria-hidden="true">21 days</span>−4.81%</td><td><span aria-hidden="true">Since 24 Jul</span>+0.11%</td><td><span aria-hidden="true">Max fall</span>−12.60%</td></tr>
+        <tr><th scope="row">Nifty 500</th><td><span aria-hidden="true">1 day</span>−0.13%</td><td><span aria-hidden="true">21 days</span>−1.83%</td><td><span aria-hidden="true">Since 24 Jul</span>+3.05%</td><td><span aria-hidden="true">Max fall</span>−9.98%</td></tr>
+        <tr><th scope="row">Nifty200 Momentum 30</th><td><span aria-hidden="true">1 day</span>−0.10%</td><td><span aria-hidden="true">21 days</span>−3.07%</td><td><span aria-hidden="true">Since 24 Jul</span>−1.88%</td><td><span aria-hidden="true">Max fall</span>−13.41%</td></tr>
+        <tr><th scope="row">Nifty 50</th><td><span aria-hidden="true">1 day</span>−0.14%</td><td><span aria-hidden="true">21 days</span>−1.54%</td><td><span aria-hidden="true">Since 24 Jul</span>+6.35%</td><td><span aria-hidden="true">Max fall</span>−10.26%</td></tr>
+        <tr><th scope="row">Nifty India Internet</th><td><span aria-hidden="true">1 day</span>+0.35%</td><td><span aria-hidden="true">21 days</span>+4.44%</td><td><span aria-hidden="true">Since 24 Jul</span>+17.11%</td><td><span aria-hidden="true">Max fall</span>−14.57%</td></tr>
+      </tbody>
+    </table>
+    <p>Returns use closing prices and exclude dividends. Days count trading sessions. Max fall measures the steepest drop from a previous closing high since 24 Jul 2026.</p>
+    <div class="sources"><span>NSE daily reports</span> <a href="https://archives.nseindia.com/content/indices/ind_close_all_24072026.csv">24 Jul 2026 ↗</a> <a href="https://archives.nseindia.com/content/indices/ind_close_all_01012027.csv">1 Jan 2027 ↗</a></div>
+  </details>
+  <!-- market:end -->
   <noscript>Enable JavaScript to compare the archived daily backtests.</noscript>
   <section aria-label="Filters" class="filters">
     <label>Universe
@@ -108,6 +131,7 @@
   </section>
   <details class="method">
     <summary>How to read these backtests</summary>
+    <p>The backtests end on 24 July 2026. I didn’t register an independent test before the next session. The plan calls for at least 252 trading sessions after registration, so the later index returns can’t validate these strategies.</p>
     <p>The results follow continuous portfolios over 15 walk-forward test periods. Each used earlier data to select parameters. Repeated inspection makes these research results unsuitable as independent validation. They are hypothetical and cannot predict future returns.</p>
     <p>Top 500, 750 and 1,000 are point-in-time liquidity universes. Nifty index membership is a different screen. The models include Groww-style fees and five basis points of slippage. They exclude dividends and do not model full liquidity and market-impact constraints.</p>
     <p>The chart starts at ₹100 on the selected first session. CAGR annualises the growth over elapsed days using 365.25 days a year. For periods shorter than a year, only the total return is shown in place of CAGR. Sharpe divides mean daily return by its sample standard deviation and annualises by √252 at a zero risk-free rate. Volatility is annualised by the same factor. Drawdown measures the decline from the highest close reached so far within the selected dates.</p>
